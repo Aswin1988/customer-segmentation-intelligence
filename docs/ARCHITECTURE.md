@@ -6,8 +6,11 @@ preprocessing and unsupervised models -> evaluation -> profiling and migration -
 M0 provides the experiment configuration and CLI. M1 adds the generator, CSV schemas, and
 bundle validator under src/customer_segmentation. M1.1 adds an effective-dated order history
 and a cutoff projection for order status and recognized value. Monthly audits reconcile the
-projection with the signed settlement and refund journal. Later milestones add the feature,
-model, evaluation and intelligence layers.
+projection with the signed settlement and refund journal. M2 projects cumulative features
+from the validated bundle at exclusive cutoffs and applies one reusable set of RFM cutpoints
+and ordered segment rules. M2 reconciles customer balances against the signed journal and
+segment totals before publishing the CSV bundle. Later milestones add model, evaluation
+and intelligence layers.
 
 ## Reproducibility and evaluation
 

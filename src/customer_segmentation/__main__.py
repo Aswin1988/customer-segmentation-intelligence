@@ -1,4 +1,4 @@
-"""Inspect experiment settings or generate and validate synthetic datasets."""
+"""Generate, validate and segment synthetic customer datasets."""
 import argparse
 import json
 from dataclasses import asdict
@@ -8,6 +8,7 @@ from pathlib import Path
 from customer_segmentation import __version__
 from customer_segmentation.config import ExperimentConfig
 from customer_segmentation.generator import generate
+from customer_segmentation.pipeline import run_snapshots
 from customer_segmentation.validation import validate
 
 
@@ -33,10 +34,19 @@ def main() -> None:
     generation.add_argument("--output-dir", type=Path, default=Path("data/synthetic/m1"))
     validation = commands.add_parser("validate", help="validate a synthetic CSV bundle")
     validation.add_argument("--output-dir", type=Path, default=Path("data/synthetic/m1"))
+    snapshots = commands.add_parser("snapshot", help="build point-in-time customer features and RFM")
+    snapshots.add_argument("--input-dir", type=Path, default=Path("data/synthetic/m1"))
+    snapshots.add_argument("--output-dir", type=Path, default=Path("data/processed/m2"))
+    snapshots.add_argument("--cutoff", action="append", default=[], metavar="UTC_TIMESTAMP")
+    snapshots.add_argument("--monthly", action="store_true", help="include monthly and final cutoffs")
+    snapshots.add_argument("--thresholds", type=Path, help="threshold JSON or earlier M2 manifest")
     args = parser.parse_args()
     try:
         if args.command == "validate":
             result = validate(args.output_dir)
+        elif args.command == "snapshot":
+            result = run_snapshots(args.input_dir, args.output_dir, cutoffs=args.cutoff,
+                                   monthly=args.monthly, thresholds_path=args.thresholds)
         else:
             count = args.customers
             if count is None:

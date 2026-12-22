@@ -3,7 +3,7 @@
 An educational, reproducible Python project for moving from transactional and event-level
 customer data to interpretable segments and testable marketing decisions.
 
-**Current milestone: M1.1 (point-in-time transaction history).** All data is fictional.
+**Current milestone: M2 (point-in-time features and rule-based RFM).** All data is fictional.
 Never use employer data, PII, or credentials in this repository.
 
 ## Quick start
@@ -27,6 +27,16 @@ python -m customer_segmentation validate
 The default output is data/synthetic/m1. Choose a new directory with --output-dir for another run.
 See [M1 data generation](docs/M1_DATA_GENERATION.md) for the full run, schema and validation report.
 Optional uv workflow: `uv sync` and `uv run python -m unittest discover -s tests -v`.
+
+Build monthly feature snapshots and RFM segments from the generated bundle:
+
+```console
+python -m customer_segmentation snapshot --monthly
+```
+
+The snapshot command writes to `data/processed/m2` by default. See the
+[M2 feature report](docs/M2_FEATURE_ENGINEERING.md) and [RFM rules](docs/M2_RFM_SEGMENTATION.md)
+for cutoff options, threshold reuse and validation results.
 
 ## Design
 
