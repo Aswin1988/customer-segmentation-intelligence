@@ -76,6 +76,14 @@ def main() -> None:
     marketing.add_argument("--model", action="append",
                            choices=("rfm", "exposure/kmeans/k4", "exposure/gmm/k3"))
     marketing.add_argument("--settings", type=Path, help="JSON overrides for M5 settings")
+    migration = commands.add_parser("migrate", help="build M6 monthly migration intelligence")
+    migration.add_argument("--input-dir", type=Path, default=Path("data/synthetic/m1"))
+    migration.add_argument("--output-dir", type=Path, default=Path("reports/m6"))
+    migration.add_argument("--calibration-cutoff", help="monthly UTC cutoff with 180 export days")
+    migration.add_argument("--m2-dir", type=Path, help="monthly cumulative features for GMM replay")
+    migration.add_argument("--m4-dir", type=Path, help="matching M4 model evidence")
+    migration.add_argument("--seed", type=int, default=argparse.SUPPRESS,
+                           help="seed for the new rolling models")
     args = parser.parse_args()
     try:
         if args.command == "validate":
@@ -94,6 +102,12 @@ def main() -> None:
                         if args.settings is not None else {})
             result = run_marketing(args.input_dir, args.output_dir, m4_dir=args.m4_dir,
                                    models=args.model or MODELS, configuration=settings)
+        elif args.command == "migrate":
+            from customer_segmentation.migration import run_migration
+
+            result = run_migration(args.input_dir, args.output_dir,
+                                   calibration_cutoff=args.calibration_cutoff,
+                                   m2_dir=args.m2_dir, m4_dir=args.m4_dir, seed=args.seed)
         else:
             count = args.customers
             if count is None:

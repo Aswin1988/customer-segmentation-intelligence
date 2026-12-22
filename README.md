@@ -3,7 +3,7 @@
 An educational, reproducible Python project for moving from transactional and event-level
 customer data to interpretable segments and testable marketing decisions.
 
-**Current milestone: M5 (marketing intelligence).** All data is fictional.
+**Current milestone: M6 (dynamic segmentation and migration).** All data is fictional.
 Never use employer data, PII, or credentials in this repository.
 
 ## Quick start
@@ -69,6 +69,17 @@ python -m customer_segmentation marketing --m4-dir reports/m4
 Use `--model rfm` for a rules-only run. The command writes to `reports/m5` by
 default. See the [M5 marketing intelligence report](docs/M5_MARKETING_INTELLIGENCE.md)
 for eligibility decisions, benchmark results and experiment assumptions.
+
+Build monthly 90- and 180-day features, frozen rolling models, transition and
+revenue bridges, warnings, and static charts. Supply matching M2 and M4 bundles
+to include the cumulative GMM replay.
+
+```console
+python -m customer_segmentation migrate --input-dir data/synthetic/m1 --m2-dir data/processed/m2 --m4-dir reports/m4
+```
+
+The default output is `reports/m6`. The fixture and full benchmarks, calibration
+options and artifact definitions are in the [M6 report](docs/M6_DYNAMIC_SEGMENTATION.md).
 
 ## Design
 
