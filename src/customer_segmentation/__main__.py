@@ -40,6 +40,28 @@ def main() -> None:
     snapshots.add_argument("--cutoff", action="append", default=[], metavar="UTC_TIMESTAMP")
     snapshots.add_argument("--monthly", action="store_true", help="include monthly and final cutoffs")
     snapshots.add_argument("--thresholds", type=Path, help="threshold JSON or earlier M2 manifest")
+    clustering = commands.add_parser("cluster", help="compare ML models on M2 snapshots")
+    clustering.add_argument("--input-dir", type=Path, default=Path("data/processed/m2"))
+    clustering.add_argument("--output-dir", type=Path, default=Path("reports/m3"))
+    clustering.add_argument("--train-cutoff", help="earlier UTC cutoff for temporal evaluation")
+    clustering.add_argument("--seed", type=int, default=argparse.SUPPRESS)
+    clustering.add_argument("--stability-seed", action="append", type=int)
+    clustering.add_argument("--cluster-count", action="append", type=int)
+    clustering.add_argument(
+        "--algorithm", action="append",
+        choices=("kmeans", "minibatch", "gmm", "agglomerative", "dbscan", "hdbscan"),
+    )
+    clustering.add_argument("--representation", action="append",
+                            choices=("cumulative", "exposure"))
+    clustering.add_argument("--sample-limit", type=int, default=1500)
+    clustering.add_argument("--temporal-k", type=int, default=4)
+    clustering.add_argument("--threads", type=int, default=1)
+    clustering.add_argument("--upper-quantile", type=float, default=0.99)
+    clustering.add_argument("--correlation-limit", type=float, default=0.90)
+    clustering.add_argument("--min-exposure-days", type=float, default=30)
+    clustering.add_argument("--no-log", action="store_true")
+    clustering.add_argument("--no-scale", action="store_true")
+    clustering.add_argument("--algorithm-options", type=Path, help="JSON overrides by algorithm")
     args = parser.parse_args()
     try:
         if args.command == "validate":
@@ -47,6 +69,8 @@ def main() -> None:
         elif args.command == "snapshot":
             result = run_snapshots(args.input_dir, args.output_dir, cutoffs=args.cutoff,
                                    monthly=args.monthly, thresholds_path=args.thresholds)
+        elif args.command == "cluster":
+            result = cluster(args)
         else:
             count = args.customers
             if count is None:
@@ -59,6 +83,32 @@ def main() -> None:
     except (OSError, ValueError, OverflowError) as exc:
         parser.error(str(exc))
     print(json.dumps(result, default=str, indent=2))
+
+
+def cluster(args):
+    from customer_segmentation.preprocessing import TransformConfig
+    from customer_segmentation.segmentation import Experiment, run_segmentation
+
+    defaults = Experiment()
+    secondary = args.stability_seed
+    if secondary is None:
+        secondary = [(args.seed + offset) % 2**32 for offset in (1, 2)]
+    experiment = Experiment(
+        seeds=(args.seed, *secondary),
+        cluster_counts=tuple(args.cluster_count or defaults.cluster_counts),
+        algorithms=tuple(args.algorithm or defaults.algorithms),
+        representations=tuple(args.representation or defaults.representations),
+        sample_limit=args.sample_limit, temporal_k=args.temporal_k, threads=args.threads,
+        transform=TransformConfig(
+            log=not args.no_log, scale=not args.no_scale, upper_quantile=args.upper_quantile,
+            correlation_limit=args.correlation_limit, min_exposure_days=args.min_exposure_days,
+        ),
+    )
+    options = None
+    if args.algorithm_options is not None:
+        options = json.loads(args.algorithm_options.read_text(encoding="utf-8"))
+    return run_segmentation(args.input_dir, args.output_dir, experiment,
+                            train_cutoff=args.train_cutoff, options=options)
 
 
 if __name__ == "__main__":

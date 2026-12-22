@@ -3,7 +3,7 @@
 An educational, reproducible Python project for moving from transactional and event-level
 customer data to interpretable segments and testable marketing decisions.
 
-**Current milestone: M2 (point-in-time features and rule-based RFM).** All data is fictional.
+**Current milestone: M3 (unsupervised customer segmentation).** All data is fictional.
 Never use employer data, PII, or credentials in this repository.
 
 ## Quick start
@@ -37,6 +37,17 @@ python -m customer_segmentation snapshot --monthly
 The snapshot command writes to `data/processed/m2` by default. See the
 [M2 feature report](docs/M2_FEATURE_ENGINEERING.md) and [RFM rules](docs/M2_RFM_SEGMENTATION.md)
 for cutoff options, threshold reuse and validation results.
+
+Compare the six clustering algorithms on the final snapshot and run a chronological
+evaluation for models with native prediction:
+
+```console
+python -m customer_segmentation cluster --train-cutoff 2025-10-01T00:00:00Z
+```
+
+The cluster command writes to `reports/m3` by default. See the
+[M3 implementation report](docs/M3_ML_SEGMENTATION.md) for the modeling inputs, metrics,
+profile interpretation and benchmark reproduction commands.
 
 ## Design
 
