@@ -3,9 +3,8 @@
 An educational, reproducible Python project for moving from transactional and event-level
 customer data to interpretable segments and testable marketing decisions.
 
-**Current milestone: M0 — repository foundation.** No data generator or segmentation model
-has been implemented yet. All planned data will be synthetic; never use employer data,
-PII, or credentials in this repository.
+**Current milestone: M1.1 (point-in-time transaction history).** All data is fictional.
+Never use employer data, PII, or credentials in this repository.
 
 ## Quick start
 
@@ -17,7 +16,16 @@ python -m customer_segmentation --customers 20000 --seed 42
 python -m unittest discover -s tests -v
 ```
 
-The CLI only validates and displays the planned experiment configuration at M0.
+With no subcommand, the CLI displays the original M0 configuration. To generate and validate
+a 100-customer fixture:
+
+```console
+python -m customer_segmentation generate --small-fixture
+python -m customer_segmentation validate
+```
+
+The default output is data/synthetic/m1. Choose a new directory with --output-dir for another run.
+See [M1 data generation](docs/M1_DATA_GENERATION.md) for the full run, schema and validation report.
 Optional uv workflow: `uv sync` and `uv run python -m unittest discover -s tests -v`.
 
 ## Design

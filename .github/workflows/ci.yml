@@ -22,3 +22,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: CLI smoke test
         run: python -m customer_segmentation --customers 50 --seed 42
+      - name: Generate synthetic fixture
+        run: python -m customer_segmentation generate --small-fixture --output-dir data/synthetic/ci
+      - name: Validate synthetic fixture
+        run: python -m customer_segmentation validate --output-dir data/synthetic/ci

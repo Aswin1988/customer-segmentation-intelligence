@@ -1,3 +1,3 @@
 # Data
 Synthetic data only. Output CSVs and intermediate artifacts are ignored by Git.
-Raw/processed/synthetic folders are reserved for later milestones.
+M1 writes CSV bundles and manifests under data/synthetic/ by default.
