@@ -3,7 +3,7 @@
 An educational, reproducible Python project for moving from transactional and event-level
 customer data to interpretable segments and testable marketing decisions.
 
-**Current milestone: M3 (unsupervised customer segmentation).** All data is fictional.
+**Current milestone: M5 (marketing intelligence).** All data is fictional.
 Never use employer data, PII, or credentials in this repository.
 
 ## Quick start
@@ -58,6 +58,17 @@ python -m customer_segmentation evaluate --train-cutoff 2025-10-01T00:00:00Z
 Use `--small-fixture` with the 100-customer input. The evaluation writes to `reports/m4`.
 See the [M4 evaluation report](docs/M4_MODEL_EVALUATION.md) for the stability tests,
 temporal diagnostics, and model trade-offs.
+
+Build reconciled profiles, opportunities, experiment plans and scenario analyses
+using the matching M4 evidence bundle.
+
+```console
+python -m customer_segmentation marketing --m4-dir reports/m4
+```
+
+Use `--model rfm` for a rules-only run. The command writes to `reports/m5` by
+default. See the [M5 marketing intelligence report](docs/M5_MARKETING_INTELLIGENCE.md)
+for eligibility decisions, benchmark results and experiment assumptions.
 
 ## Design
 
