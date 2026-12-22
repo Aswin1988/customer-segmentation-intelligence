@@ -236,4 +236,3 @@ def profile(model, labels, rows, posterior, rules):
             sum(row["recognized_revenue_paise"] for row in profiles) != total_revenue):
         raise ValueError(f"population or revenue reconciliation failed for {model}")
     return profiles, proposals
-
