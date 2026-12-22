@@ -9,8 +9,12 @@ and a cutoff projection for order status and recognized value. Monthly audits re
 projection with the signed settlement and refund journal. M2 projects cumulative features
 from the validated bundle at exclusive cutoffs and applies one reusable set of RFM cutpoints
 and ordered segment rules. M2 reconciles customer balances against the signed journal and
-segment totals before publishing the CSV bundle. Later milestones add model, evaluation
-and intelligence layers.
+segment totals before publishing the CSV bundle. M3 verifies the M2 feature and RFM
+inputs, creates independent fitted discovery and temporal preprocessing pipelines,
+fits six clustering algorithms, and stages metrics, reconciled profiles and PCA
+artifacts in a reproducibility bundle. The clustering CLI keeps experiment orchestration
+in `segmentation.py`, feature transformations in `preprocessing.py`, model construction
+in `modeling.py` and scores and profiles in `evaluation.py`.
 
 ## Reproducibility and evaluation
 
