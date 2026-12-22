@@ -3,8 +3,11 @@
 Data generator -> validation -> point-in-time feature snapshots -> rule baseline ->
 preprocessing and unsupervised models -> evaluation -> profiling and migration -> dashboard.
 
-M0 includes only the reusable experiment config and CLI. Extend src/customer_segmentation
-with generator, features, models, evaluation and intelligence packages as each milestone begins.
+M0 provides the experiment configuration and CLI. M1 adds the generator, CSV schemas, and
+bundle validator under src/customer_segmentation. M1.1 adds an effective-dated order history
+and a cutoff projection for order status and recognized value. Monthly audits reconcile the
+projection with the signed settlement and refund journal. Later milestones add the feature,
+model, evaluation and intelligence layers.
 
 ## Reproducibility and evaluation
 
