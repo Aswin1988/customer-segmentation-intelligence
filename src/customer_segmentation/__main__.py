@@ -68,6 +68,14 @@ def main() -> None:
     evaluation.add_argument("--train-cutoff", help="populated UTC cutoff before evaluation months")
     evaluation.add_argument("--small-fixture", action="store_true")
     evaluation.add_argument("--settings", type=Path, help="JSON overrides for M4 settings")
+    marketing = commands.add_parser("marketing", help="build M5 marketing intelligence",
+                                    aliases=["marketing-intelligence"])
+    marketing.add_argument("--input-dir", type=Path, default=Path("data/processed/m2"))
+    marketing.add_argument("--output-dir", type=Path, default=Path("reports/m5"))
+    marketing.add_argument("--m4-dir", type=Path, help="matching M4 evaluation bundle for ML")
+    marketing.add_argument("--model", action="append",
+                           choices=("rfm", "exposure/kmeans/k4", "exposure/gmm/k3"))
+    marketing.add_argument("--settings", type=Path, help="JSON overrides for M5 settings")
     args = parser.parse_args()
     try:
         if args.command == "validate":
@@ -79,6 +87,13 @@ def main() -> None:
             result = cluster(args)
         elif args.command == "evaluate":
             result = evaluate(args)
+        elif args.command in ("marketing", "marketing-intelligence"):
+            from customer_segmentation.marketing import MODELS, run_marketing
+
+            settings = (json.loads(args.settings.read_text(encoding="utf-8"))
+                        if args.settings is not None else {})
+            result = run_marketing(args.input_dir, args.output_dir, m4_dir=args.m4_dir,
+                                   models=args.model or MODELS, configuration=settings)
         else:
             count = args.customers
             if count is None:
