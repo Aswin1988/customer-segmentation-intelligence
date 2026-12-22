@@ -114,7 +114,8 @@ def screen_candidate(model, status, reference, temporal, expected, runs, repetit
                 failures=failures, valid_runs=run_counts)
 
 
-def replay(model, train, final, manifest, comparison, temporal, runs, expected, screen):
+def fit_replay(model, train, manifest):
+    """Reconstruct the original candidate from its declared training snapshot."""
     settings = Settings(**manifest["configuration"])
     transform = TransformConfig(**manifest["transform"])
     candidate = next(candidate for candidate in shortlist() if identifier(candidate) == model)
@@ -133,6 +134,15 @@ def replay(model, train, final, manifest, comparison, temporal, runs, expected, 
     metadata = fitted.pipeline.named_steps["behavior"].metadata()
     if json_cell(metadata) != json_cell(fitted_metadata["preprocessing"]):
         raise ValueError(f"fitted preprocessing differs from M4 for {model}")
+    return fitted, transform, settings, split, candidate
+
+
+def replay(model, train, final, manifest, comparison, temporal, runs, expected, screen, *,
+           replay_fit=None):
+    fitted, transform, settings, split, candidate = (
+        fit_replay(model, train, manifest) if replay_fit is None else replay_fit
+    )
+    start = manifest["observation_start"]
     values, labels = fitted.predict(final.matrix(start, "exposure", transform))
     posterior = None
     if model == MODELS[2] and fitted.model is not None:

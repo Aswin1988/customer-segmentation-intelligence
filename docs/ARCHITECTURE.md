@@ -16,6 +16,16 @@ artifacts in a reproducibility bundle. The clustering CLI keeps experiment orche
 in `segmentation.py`, feature transformations in `preprocessing.py`, model construction
 in `modeling.py` and scores and profiles in `evaluation.py`.
 
+M4 adds held-out and temporal candidate evidence. M5 verifies and replays that
+evidence for business profiles and experiment design. M6 starts from the validated
+synthetic export. `rolling.py` projects event-time activity and the order lifecycle,
+and independently reconciles signed journal movements to recognized balances.
+`migration_models.py` fits the two rolling specifications at one declared
+calibration cutoff and applies them unchanged from then on. The optional cumulative
+GMM uses the M4/M5 replay path and verified M2 features. `migration_metrics.py`
+reconciles model histories and consecutive UTC periods. `migration.py` streams
+CSV outputs and stages them with aggregate SVGs and a deterministic manifest.
+
 ## Reproducibility and evaluation
 
 - Use seeded independent random generators and a reproducible data manifest.
