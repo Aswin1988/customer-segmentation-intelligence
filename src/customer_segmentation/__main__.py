@@ -62,6 +62,12 @@ def main() -> None:
     clustering.add_argument("--no-log", action="store_true")
     clustering.add_argument("--no-scale", action="store_true")
     clustering.add_argument("--algorithm-options", type=Path, help="JSON overrides by algorithm")
+    evaluation = commands.add_parser("evaluate", help="run the M4 model evaluation")
+    evaluation.add_argument("--input-dir", type=Path, default=Path("data/processed/m2"))
+    evaluation.add_argument("--output-dir", type=Path, default=Path("reports/m4"))
+    evaluation.add_argument("--train-cutoff", help="populated UTC cutoff before evaluation months")
+    evaluation.add_argument("--small-fixture", action="store_true")
+    evaluation.add_argument("--settings", type=Path, help="JSON overrides for M4 settings")
     args = parser.parse_args()
     try:
         if args.command == "validate":
@@ -71,6 +77,8 @@ def main() -> None:
                                    monthly=args.monthly, thresholds_path=args.thresholds)
         elif args.command == "cluster":
             result = cluster(args)
+        elif args.command == "evaluate":
+            result = evaluate(args)
         else:
             count = args.customers
             if count is None:
@@ -109,6 +117,20 @@ def cluster(args):
         options = json.loads(args.algorithm_options.read_text(encoding="utf-8"))
     return run_segmentation(args.input_dir, args.output_dir, experiment,
                             train_cutoff=args.train_cutoff, options=options)
+
+
+def evaluate(args):
+    from customer_segmentation.m4 import Settings, fixture_settings, run_evaluation
+
+    defaults = fixture_settings() if args.small_fixture else Settings()
+    overrides = {} if args.settings is None else json.loads(args.settings.read_text(encoding="utf-8"))
+    if not isinstance(overrides, dict) or overrides.keys() - asdict(defaults).keys():
+        raise ValueError("expected a JSON object with supported M4 settings")
+    try:
+        settings = Settings(**(asdict(defaults) | overrides))
+    except TypeError as exc:
+        raise ValueError("invalid M4 setting types") from exc
+    return run_evaluation(args.input_dir, args.output_dir, settings, train_cutoff=args.train_cutoff)
 
 
 if __name__ == "__main__":

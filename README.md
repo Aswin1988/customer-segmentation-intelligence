@@ -49,6 +49,16 @@ The cluster command writes to `reports/m3` by default. See the
 [M3 implementation report](docs/M3_ML_SEGMENTATION.md) for the modeling inputs, metrics,
 profile interpretation and benchmark reproduction commands.
 
+Evaluate the M4 shortlist on the monthly snapshots:
+
+```console
+python -m customer_segmentation evaluate --train-cutoff 2025-10-01T00:00:00Z
+```
+
+Use `--small-fixture` with the 100-customer input. The evaluation writes to `reports/m4`.
+See the [M4 evaluation report](docs/M4_MODEL_EVALUATION.md) for the stability tests,
+temporal diagnostics, and model trade-offs.
+
 ## Design
 
 - Baseline: rule-based segmentation and RFM with explicit time windows.
