@@ -26,6 +26,16 @@ GMM uses the M4/M5 replay path and verified M2 features. `migration_metrics.py`
 reconciles model histories and consecutive UTC periods. `migration.py` streams
 CSV outputs and stages them with aggregate SVGs and a deterministic manifest.
 
+M7 adds a read-only Streamlit dashboard under `src/customer_segmentation/dashboard/` with
+entry point `app/streamlit_app.py`. The dashboard never invokes the analytical pipeline on
+interaction or startup. `dashboard/data.py` verifies bundle manifest schema versions, SHA-256
+checksums, sizes, headers, and cross-bundle lineage before serving cached, column-projected
+CSV slices. `dashboard/analytics.py` performs integer-paise balance and bridge reconciliation
+plus calibration-cutoff filtering. `dashboard/marketing_pages.py` calls M5's
+`ExperimentDesign` and `Scenario` directly for sample-size and break-even calculations.
+`dashboard_demo.py` is an explicit, separate command for generating a bounded 100-customer
+local demo bundle under `reports/dashboard-demo`.
+
 ## Reproducibility and evaluation
 
 - Use seeded independent random generators and a reproducible data manifest.

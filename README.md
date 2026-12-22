@@ -3,7 +3,7 @@
 An educational, reproducible Python project for moving from transactional and event-level
 customer data to interpretable segments and testable marketing decisions.
 
-**Current milestone: M6 (dynamic segmentation and migration).** All data is fictional.
+**Current milestone: M7 (interactive Streamlit dashboard).** All data is fictional.
 Never use employer data, PII, or credentials in this repository.
 
 ## Quick start
@@ -81,6 +81,25 @@ python -m customer_segmentation migrate --input-dir data/synthetic/m1 --m2-dir d
 The default output is `reports/m6`. The fixture and full benchmarks, calibration
 options and artifact definitions are in the [M6 report](docs/M6_DYNAMIC_SEGMENTATION.md).
 
+### Interactive dashboard (M7)
+
+Prepare the bounded 100-customer demo bundle explicitly (the dashboard never generates data
+or runs the analytical pipeline on startup), then launch the Streamlit app:
+
+```console
+uv sync --locked
+uv run --locked python -m customer_segmentation.dashboard_demo
+uv run --locked streamlit run app/streamlit_app.py
+```
+
+The dashboard reads verified M1–M6 manifests across ten pages (Executive Overview, Data
+Explorer and Quality, RFM Segmentation, Machine Learning Segmentation, Model Evaluation,
+Customer Migration, Marketing Intelligence, Experiment Planner, Customer Explorer, and
+Methodology and Documentation). Supply a custom catalog JSON via `CSI_DASHBOARD_CONFIG` to
+point at alternate verified report directories. See the
+[M7 interactive dashboard guide](docs/M7_INTERACTIVE_DASHBOARD.md) for architecture,
+screenshots, benchmarks, validation results, and deployment prerequisites.
+
 ## Design
 
 - Baseline: rule-based segmentation and RFM with explicit time windows.
@@ -88,7 +107,7 @@ options and artifact definitions are in the [M6 report](docs/M6_DYNAMIC_SEGMENTA
 - Evaluation: silhouette, Davies–Bouldin, stability under seed/resampling, population coverage,
   business interpretability and out-of-time validation.
 - Intelligence: profiles, migration, targeting hypotheses and experiment design.
-- Application: Streamlit explorer only after verified analysis.
+- Application: read-only Streamlit explorer over verified manifests and cached CSV slices.
 
 See [roadmap](docs/ROADMAP.md), [data contract](docs/DATA_CONTRACT.md) and
 [architecture and safeguards](docs/ARCHITECTURE.md).
