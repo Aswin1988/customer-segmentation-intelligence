@@ -241,7 +241,7 @@ def write_pca_chart(path, coordinates, labels, explained, title):
         parts.append(f'<circle cx="695" cy="{y}" r="4" fill="{color}"/>'
                      f'<text x="709" y="{y + 5}" font-family="sans-serif">{name}</text>')
     parts.append("</svg>")
-    path.write_text("\n".join(parts), encoding="utf-8")
+    path.write_bytes("\n".join(parts).encode("utf-8"))
 
 
 def run_stage(bundle, writers, stage, representation, train, evaluation, start,
@@ -307,8 +307,8 @@ def run_stage(bundle, writers, stage, representation, train, evaluation, start,
 
 
 def write_json(path, payload):
-    path.write_text(json.dumps(payload, indent=2, sort_keys=True, allow_nan=False) + "\n",
-                    encoding="utf-8")
+    payload_bytes = (json.dumps(payload, indent=2, sort_keys=True, allow_nan=False) + "\n").encode("utf-8")
+    path.write_bytes(payload_bytes)
 
 
 def run_segmentation(input_dir, output_dir, experiment=Experiment(), *,

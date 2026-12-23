@@ -190,3 +190,24 @@ class DeploymentReadinessTests(unittest.TestCase):
             cfg.write_text(json.dumps({"Custom": {"m2": "alt"}}), encoding="utf-8")
             with patch.dict(os.environ, {"CSI_DASHBOARD_CONFIG": str(cfg)}):
                 self.assertEqual(list(catalog()), ["Custom"])
+
+    def test_byte_exact_git_artifact_contract_and_lf_writers(self):
+        import numpy as np
+
+        from customer_segmentation.segmentation import write_json, write_pca_chart
+
+        attributes = (ROOT / ".gitattributes").read_text(encoding="utf-8")
+        self.assertIn("deployment/demo-bundle/** -text", attributes)
+        bundle_root = ROOT / "deployment" / "demo-bundle"
+        for artifact in sorted(p for p in bundle_root.rglob("*") if p.is_file()):
+            self.assertNotIn(b"\r", artifact.read_bytes(), str(artifact.relative_to(ROOT)))
+
+        with tempfile.TemporaryDirectory() as directory:
+            json_path = Path(directory) / "sample.json"
+            write_json(json_path, {"alpha": 1, "beta": [2, 3]})
+            self.assertNotIn(b"\r", json_path.read_bytes())
+            self.assertTrue(json_path.read_bytes().endswith(b"\n"))
+            svg_path = Path(directory) / "sample.svg"
+            write_pca_chart(svg_path, np.array([[0.0, 0.0], [1.0, 1.0]]),
+                            [0, 1], [0.5, 0.25], "Title")
+            self.assertNotIn(b"\r", svg_path.read_bytes())

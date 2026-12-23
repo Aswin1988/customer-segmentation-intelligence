@@ -43,7 +43,7 @@ environments remain strictly Git-ignored (`data/raw/*`, `data/processed/*`,
 
 Per owner approval (**Option B**), only the bounded, deterministic **100-customer**
 synthetic demo fixture is packaged under `deployment/demo-bundle/` (**67 files**,
-**3,884,956 bytes / 3.70 MiB**). It was generated via:
+**3,882,829 bytes / 3.70 MiB**, pure LF bytes with zero `\r\n`). It was generated via:
 
 ```console
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --locked python -m customer_segmentation.dashboard_demo --output-dir deployment/demo-bundle
@@ -96,7 +96,7 @@ venv):
 | Check / Metric | Measured result |
 | --- | ---: |
 | Cold Streamlit server startup to `/_stcore/health` (HTTP `200`) | `1.742 s` |
-| Packaged demo bundle size (`67` files, `raw`+`m2`–`m6`) | `3,884,956 bytes` (`3.70 MiB`) |
+| Packaged demo bundle size (`67` files, `raw`+`m2`–`m6`, LF byte-exact) | `3,882,829 bytes` (`3.70 MiB`) |
 | First verified load (`Executive Overview`, single-pass hashing) | `1.666 s` |
 | Peak working set memory (all 10 pages + interactive checks) | `226.45 MiB` |
 | Page render times (cached median across 3 reruns) | `0.005 s`–`0.190 s` |
@@ -114,7 +114,28 @@ Interactive checks verified in the clean checkout:
 - **Local paths / usernames:** 0 remaining findings (local Windows account name removed from `docs/M7_INTERACTIVE_DASHBOARD.md`).
 - **Committed venvs / large datasets / reports:** 0 findings; all tracked files > 100 KiB are the 7 desktop PNG screenshots (`167–197 KiB` each) and `uv.lock` (`132 KiB`).
 - **Internal Markdown links:** 25 checked, 0 broken.
-- **CI matrix (`.github/workflows/ci.yml`):** Covers `ubuntu-latest` and `windows-latest` × Python `3.12` and `3.13` (`uv lock --check`, `uv sync --locked`, full unittest suite, CLI smoke test, fixture generate/validate).
+- **CI matrix (`.github/workflows/ci.yml`):** Covers `ubuntu-latest` and `windows-latest` × Python `3.12` and `3.13` with `fail-fast: false` (`uv lock --check`, `uv sync --locked`, full unittest suite, CLI smoke test, fixture generate/validate).
+
+## Cross-platform line-ending fix (PR #8 Ubuntu CI)
+
+- **Root cause:** On Windows, `segmentation.write_json()` and `write_pca_chart()` used
+  `Path.write_text(..., encoding="utf-8")` without `newline="\n"`, writing CRLF bytes
+  (`\r\n`). When committed without `.gitattributes`, Git normalized `m4/manifest.json` from
+  CRLF to LF in the object store, shifting its SHA-256 on Ubuntu from `f3fb4a7e...` to
+  `890c7d29...` and triggering `ReportError: M5 ML eligibility requires its exact M4 manifest.`
+- **Fix:**
+  1. Added `.gitattributes` marking `deployment/demo-bundle/** -text` so Git stores and
+     checks out the fixture byte-for-byte on every OS.
+  2. Updated `write_json()` and `write_pca_chart()` in
+     `src/customer_segmentation/segmentation.py` to write deterministic UTF-8 LF bytes via
+     `write_bytes(...)`, matching `generator.py`, `pipeline.py`, and `migration_charts.py`.
+  3. Regenerated the entire 100-customer bundle cleanly in staging and verified all 41
+     manifest table entries, cross-bundle lineage, exact `100` customers, `200,031,065`
+     paise balance, zero `\r` bytes across all 67 files, and byte-exact staged Git blobs
+     (`m4/manifest.json` SHA-256: `1d64209e710867de9bdebc11d64090f3ff781f07616f58c13a3b5859618866a7`).
+  4. Added `fail-fast: false` to `.github/workflows/ci.yml` and added regression test
+     `test_byte_exact_git_artifact_contract_and_lf_writers` in `tests/test_m8.py`.
+  5. Verified via an isolated `git write-tree` + `git archive` export (full 75-test suite).
 - **License:** **MIT License** added in [LICENSE](../LICENSE) (`Copyright (c) 2026 Aswini Kumar Palo`) and referenced in `pyproject.toml` and `CITATION.cff`.
 - **Repository visibility:** Unchanged.
 

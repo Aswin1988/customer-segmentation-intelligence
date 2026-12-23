@@ -432,7 +432,7 @@
     "subsample_repetitions": 3,
     "threads": 1
   },
-  "elapsed_seconds": 3.350516799953766,
+  "elapsed_seconds": 2.254638900049031,
   "evaluation_cutoffs": [
     "2025-11-01T00:00:00Z",
     "2025-12-01T00:00:00Z",
@@ -502,8 +502,8 @@
       "sha256": "7d344235ef52a01c7dabbe2503285462193d0d41fbd6a2e69b3ea35996f65b8b"
     },
     "model_comparison.csv": {
-      "bytes": 21802,
-      "sha256": "7cc462bee442c789374a6f88a5d0e04514c858b4c434a9d282c1b02dfb7bd1e4"
+      "bytes": 21804,
+      "sha256": "cc192242eec0d4f21cdcbf4636095fac438a265c763a281c0eeb3d9911a2ad33"
     },
     "stability_metrics.csv": {
       "bytes": 17486,
