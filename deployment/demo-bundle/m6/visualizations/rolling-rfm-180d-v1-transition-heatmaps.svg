@@ -1,0 +1,789 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="1795" viewBox="0 0 990 1795" role="img" aria-labelledby="heading description" font-family="system-ui, sans-serif">
+<title id="heading">Monthly transition heatmaps</title>
+<desc id="description">Counts in cells. Shading shows the share of each origin row. Blank rows have no customers.</desc>
+<rect width="990" height="1795" fill="white"/>
+<text x="22" y="31" font-size="20" text-anchor="start" fill="#182733">Monthly transition heatmaps</text>
+<text x="22" y="53" font-size="13" text-anchor="start" fill="#182733">Counts in cells. Shading shows the share of each origin row. Blank rows have no customers.</text>
+<text x="22" y="90" font-size="15" text-anchor="start" fill="#182733">2025-07-01 to 2025-08-01</text>
+<text x="234" y="113" font-size="10" text-anchor="start" fill="#182733">1. no_window_pu</text>
+<text x="326" y="113" font-size="10" text-anchor="start" fill="#182733">2. lapsed_windo</text>
+<text x="418" y="113" font-size="10" text-anchor="start" fill="#182733">3. recent_acqui</text>
+<text x="510" y="113" font-size="10" text-anchor="start" fill="#182733">4. high_rfm_rep</text>
+<text x="602" y="113" font-size="10" text-anchor="start" fill="#182733">5. other_repeat</text>
+<text x="694" y="113" font-size="10" text-anchor="start" fill="#182733">6. other_single</text>
+<text x="786" y="113" font-size="10" text-anchor="start" fill="#182733">7. unassigned</text>
+<text x="878" y="113" font-size="10" text-anchor="start" fill="#182733">8. absent</text>
+<text x="224" y="139" font-size="12" text-anchor="end" fill="#182733">1. no_window_purchase</text>
+<rect x="234" y="123" width="90" height="22" fill="rgb(56,112,146)"><title>no_window_purchase to no_window_purchase: 25 (96.2%)</title></rect>
+<text x="279" y="138" text-anchor="middle" font-size="11" fill="white">25</text>
+<rect x="326" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="138" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="138" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="138" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="138" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="123" width="90" height="22" fill="rgb(237,244,248)"><title>no_window_purchase to other_single_order: 1 (3.8%)</title></rect>
+<text x="739" y="138" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="786" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="138" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="138" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="163" font-size="12" text-anchor="end" fill="#182733">2. lapsed_window_purchase</text>
+<rect x="234" y="147" width="90" height="22" fill="rgb(210,224,233)"><title>lapsed_window_purchase to no_window_purchase: 3 (17.6%)</title></rect>
+<text x="279" y="162" text-anchor="middle" font-size="11" fill="#182733">3</text>
+<rect x="326" y="147" width="90" height="22" fill="rgb(141,174,194)"><title>lapsed_window_purchase to lapsed_window_purchase: 9 (52.9%)</title></rect>
+<text x="371" y="162" text-anchor="middle" font-size="11" fill="#182733">9</text>
+<rect x="418" y="147" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="162" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="147" width="90" height="22" fill="rgb(222,232,239)"><title>lapsed_window_purchase to high_rfm_repeat: 2 (11.8%)</title></rect>
+<text x="555" y="162" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="602" y="147" width="90" height="22" fill="rgb(210,224,233)"><title>lapsed_window_purchase to other_repeat: 3 (17.6%)</title></rect>
+<text x="647" y="162" text-anchor="middle" font-size="11" fill="#182733">3</text>
+<rect x="694" y="147" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="162" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="147" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="162" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="147" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="162" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="187" font-size="12" text-anchor="end" fill="#182733">3. recent_acquisition_single_order</text>
+<rect x="234" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="186" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="186" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="186" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="186" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="186" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="171" width="90" height="22" fill="rgb(48,107,142)"><title>recent_acquisition_single_order to other_single_order: 2 (100.0%)</title></rect>
+<text x="739" y="186" text-anchor="middle" font-size="11" fill="white">2</text>
+<rect x="786" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="186" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to absent: 0 (0.0%)</title></rect>
+<text x="923" y="186" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="211" font-size="12" text-anchor="end" fill="#182733">4. high_rfm_repeat</text>
+<rect x="234" y="195" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="210" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="195" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="210" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="195" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="210" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="195" width="90" height="22" fill="rgb(114,154,179)"><title>high_rfm_repeat to high_rfm_repeat: 8 (66.7%)</title></rect>
+<text x="555" y="210" text-anchor="middle" font-size="11" fill="white">8</text>
+<rect x="602" y="195" width="90" height="22" fill="rgb(179,202,215)"><title>high_rfm_repeat to other_repeat: 4 (33.3%)</title></rect>
+<text x="647" y="210" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="694" y="195" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="210" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="195" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="210" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="195" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="210" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="235" font-size="12" text-anchor="end" fill="#182733">5. other_repeat</text>
+<rect x="234" y="219" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="234" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="219" width="90" height="22" fill="rgb(215,227,235)"><title>other_repeat to lapsed_window_purchase: 2 (15.4%)</title></rect>
+<text x="371" y="234" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="418" y="219" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="234" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="219" width="90" height="22" fill="rgb(184,205,218)"><title>other_repeat to high_rfm_repeat: 4 (30.8%)</title></rect>
+<text x="555" y="234" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="602" y="219" width="90" height="22" fill="rgb(139,173,193)"><title>other_repeat to other_repeat: 7 (53.8%)</title></rect>
+<text x="647" y="234" text-anchor="middle" font-size="11" fill="#182733">7</text>
+<rect x="694" y="219" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="234" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="219" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="234" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="219" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="234" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="259" font-size="12" text-anchor="end" fill="#182733">6. other_single_order</text>
+<rect x="234" y="243" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="258" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="243" width="90" height="22" fill="rgb(206,221,230)"><title>other_single_order to lapsed_window_purchase: 2 (20.0%)</title></rect>
+<text x="371" y="258" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="418" y="243" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="258" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="243" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="258" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="243" width="90" height="22" fill="rgb(166,192,208)"><title>other_single_order to other_repeat: 4 (40.0%)</title></rect>
+<text x="647" y="258" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="694" y="243" width="90" height="22" fill="rgb(166,192,208)"><title>other_single_order to other_single_order: 4 (40.0%)</title></rect>
+<text x="739" y="258" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="786" y="243" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="258" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="243" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to absent: 0 (0.0%)</title></rect>
+<text x="923" y="258" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="283" font-size="12" text-anchor="end" fill="#182733">7. unassigned</text>
+<rect x="234" y="267" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to no_window_purchase: 0</title></rect>
+<rect x="326" y="267" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="267" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="267" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="267" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_repeat: 0</title></rect>
+<rect x="694" y="267" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_single_order: 0</title></rect>
+<rect x="786" y="267" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to unassigned: 0</title></rect>
+<rect x="878" y="267" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to absent: 0</title></rect>
+<text x="224" y="307" font-size="12" text-anchor="end" fill="#182733">8. absent</text>
+<rect x="234" y="291" width="90" height="22" fill="rgb(48,107,142)"><title>absent to no_window_purchase: 2 (100.0%)</title></rect>
+<text x="279" y="306" text-anchor="middle" font-size="11" fill="white">2</text>
+<rect x="326" y="291" width="90" height="22" fill="rgb(245,249,252)"><title>absent to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="306" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="291" width="90" height="22" fill="rgb(245,249,252)"><title>absent to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="306" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="291" width="90" height="22" fill="rgb(245,249,252)"><title>absent to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="306" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="291" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="306" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="291" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="306" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="291" width="90" height="22" fill="rgb(245,249,252)"><title>absent to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="306" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="291" width="90" height="22" fill="rgb(245,249,252)"><title>absent to absent: 0 (0.0%)</title></rect>
+<text x="923" y="306" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="22" y="375" font-size="15" text-anchor="start" fill="#182733">2025-08-01 to 2025-09-01</text>
+<text x="234" y="398" font-size="10" text-anchor="start" fill="#182733">1. no_window_pu</text>
+<text x="326" y="398" font-size="10" text-anchor="start" fill="#182733">2. lapsed_windo</text>
+<text x="418" y="398" font-size="10" text-anchor="start" fill="#182733">3. recent_acqui</text>
+<text x="510" y="398" font-size="10" text-anchor="start" fill="#182733">4. high_rfm_rep</text>
+<text x="602" y="398" font-size="10" text-anchor="start" fill="#182733">5. other_repeat</text>
+<text x="694" y="398" font-size="10" text-anchor="start" fill="#182733">6. other_single</text>
+<text x="786" y="398" font-size="10" text-anchor="start" fill="#182733">7. unassigned</text>
+<text x="878" y="398" font-size="10" text-anchor="start" fill="#182733">8. absent</text>
+<text x="224" y="424" font-size="12" text-anchor="end" fill="#182733">1. no_window_purchase</text>
+<rect x="234" y="408" width="90" height="22" fill="rgb(68,121,153)"><title>no_window_purchase to no_window_purchase: 27 (90.0%)</title></rect>
+<text x="279" y="423" text-anchor="middle" font-size="11" fill="white">27</text>
+<rect x="326" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="423" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="423" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="423" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="423" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="408" width="90" height="22" fill="rgb(225,235,241)"><title>no_window_purchase to other_single_order: 3 (10.0%)</title></rect>
+<text x="739" y="423" text-anchor="middle" font-size="11" fill="#182733">3</text>
+<rect x="786" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="423" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="423" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="448" font-size="12" text-anchor="end" fill="#182733">2. lapsed_window_purchase</text>
+<rect x="234" y="432" width="90" height="22" fill="rgb(215,227,235)"><title>lapsed_window_purchase to no_window_purchase: 2 (15.4%)</title></rect>
+<text x="279" y="447" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="326" y="432" width="90" height="22" fill="rgb(139,173,193)"><title>lapsed_window_purchase to lapsed_window_purchase: 7 (53.8%)</title></rect>
+<text x="371" y="447" text-anchor="middle" font-size="11" fill="#182733">7</text>
+<rect x="418" y="432" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="447" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="432" width="90" height="22" fill="rgb(230,238,244)"><title>lapsed_window_purchase to high_rfm_repeat: 1 (7.7%)</title></rect>
+<text x="555" y="447" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="602" y="432" width="90" height="22" fill="rgb(215,227,235)"><title>lapsed_window_purchase to other_repeat: 2 (15.4%)</title></rect>
+<text x="647" y="447" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="694" y="432" width="90" height="22" fill="rgb(230,238,244)"><title>lapsed_window_purchase to other_single_order: 1 (7.7%)</title></rect>
+<text x="739" y="447" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="786" y="432" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="447" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="432" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="447" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="472" font-size="12" text-anchor="end" fill="#182733">3. recent_acquisition_single_order</text>
+<rect x="234" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to no_window_purchase: 0</title></rect>
+<rect x="326" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to other_repeat: 0</title></rect>
+<rect x="694" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to other_single_order: 0</title></rect>
+<rect x="786" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to unassigned: 0</title></rect>
+<rect x="878" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to absent: 0</title></rect>
+<text x="224" y="496" font-size="12" text-anchor="end" fill="#182733">4. high_rfm_repeat</text>
+<rect x="234" y="480" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="495" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="480" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="495" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="480" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="495" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="480" width="90" height="22" fill="rgb(118,158,181)"><title>high_rfm_repeat to high_rfm_repeat: 9 (64.3%)</title></rect>
+<text x="555" y="495" text-anchor="middle" font-size="11" fill="white">9</text>
+<rect x="602" y="480" width="90" height="22" fill="rgb(175,198,213)"><title>high_rfm_repeat to other_repeat: 5 (35.7%)</title></rect>
+<text x="647" y="495" text-anchor="middle" font-size="11" fill="#182733">5</text>
+<rect x="694" y="480" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="495" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="480" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="495" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="480" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="495" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="520" font-size="12" text-anchor="end" fill="#182733">5. other_repeat</text>
+<rect x="234" y="504" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="519" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="504" width="90" height="22" fill="rgb(223,233,240)"><title>other_repeat to lapsed_window_purchase: 2 (11.1%)</title></rect>
+<text x="371" y="519" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="418" y="504" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="519" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="504" width="90" height="22" fill="rgb(212,225,234)"><title>other_repeat to high_rfm_repeat: 3 (16.7%)</title></rect>
+<text x="555" y="519" text-anchor="middle" font-size="11" fill="#182733">3</text>
+<rect x="602" y="504" width="90" height="22" fill="rgb(114,154,179)"><title>other_repeat to other_repeat: 12 (66.7%)</title></rect>
+<text x="647" y="519" text-anchor="middle" font-size="11" fill="white">12</text>
+<rect x="694" y="504" width="90" height="22" fill="rgb(234,241,246)"><title>other_repeat to other_single_order: 1 (5.6%)</title></rect>
+<text x="739" y="519" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="786" y="504" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="519" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="504" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="519" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="544" font-size="12" text-anchor="end" fill="#182733">6. other_single_order</text>
+<rect x="234" y="528" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="543" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="528" width="90" height="22" fill="rgb(217,229,236)"><title>other_single_order to lapsed_window_purchase: 1 (14.3%)</title></rect>
+<text x="371" y="543" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="418" y="528" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="543" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="528" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="543" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="528" width="90" height="22" fill="rgb(189,208,221)"><title>other_single_order to other_repeat: 2 (28.6%)</title></rect>
+<text x="647" y="543" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="694" y="528" width="90" height="22" fill="rgb(132,168,189)"><title>other_single_order to other_single_order: 4 (57.1%)</title></rect>
+<text x="739" y="543" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="786" y="528" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="543" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="528" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to absent: 0 (0.0%)</title></rect>
+<text x="923" y="543" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="568" font-size="12" text-anchor="end" fill="#182733">7. unassigned</text>
+<rect x="234" y="552" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to no_window_purchase: 0</title></rect>
+<rect x="326" y="552" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="552" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="552" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="552" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_repeat: 0</title></rect>
+<rect x="694" y="552" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_single_order: 0</title></rect>
+<rect x="786" y="552" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to unassigned: 0</title></rect>
+<rect x="878" y="552" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to absent: 0</title></rect>
+<text x="224" y="592" font-size="12" text-anchor="end" fill="#182733">8. absent</text>
+<rect x="234" y="576" width="90" height="22" fill="rgb(48,107,142)"><title>absent to no_window_purchase: 6 (100.0%)</title></rect>
+<text x="279" y="591" text-anchor="middle" font-size="11" fill="white">6</text>
+<rect x="326" y="576" width="90" height="22" fill="rgb(245,249,252)"><title>absent to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="591" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="576" width="90" height="22" fill="rgb(245,249,252)"><title>absent to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="591" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="576" width="90" height="22" fill="rgb(245,249,252)"><title>absent to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="591" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="576" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="591" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="576" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="591" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="576" width="90" height="22" fill="rgb(245,249,252)"><title>absent to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="591" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="576" width="90" height="22" fill="rgb(245,249,252)"><title>absent to absent: 0 (0.0%)</title></rect>
+<text x="923" y="591" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="22" y="660" font-size="15" text-anchor="start" fill="#182733">2025-09-01 to 2025-10-01</text>
+<text x="234" y="683" font-size="10" text-anchor="start" fill="#182733">1. no_window_pu</text>
+<text x="326" y="683" font-size="10" text-anchor="start" fill="#182733">2. lapsed_windo</text>
+<text x="418" y="683" font-size="10" text-anchor="start" fill="#182733">3. recent_acqui</text>
+<text x="510" y="683" font-size="10" text-anchor="start" fill="#182733">4. high_rfm_rep</text>
+<text x="602" y="683" font-size="10" text-anchor="start" fill="#182733">5. other_repeat</text>
+<text x="694" y="683" font-size="10" text-anchor="start" fill="#182733">6. other_single</text>
+<text x="786" y="683" font-size="10" text-anchor="start" fill="#182733">7. unassigned</text>
+<text x="878" y="683" font-size="10" text-anchor="start" fill="#182733">8. absent</text>
+<text x="224" y="709" font-size="12" text-anchor="end" fill="#182733">1. no_window_purchase</text>
+<rect x="234" y="693" width="90" height="22" fill="rgb(82,131,161)"><title>no_window_purchase to no_window_purchase: 29 (82.9%)</title></rect>
+<text x="279" y="708" text-anchor="middle" font-size="11" fill="white">29</text>
+<rect x="326" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="708" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="708" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="708" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="708" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="693" width="90" height="22" fill="rgb(211,225,233)"><title>no_window_purchase to other_single_order: 6 (17.1%)</title></rect>
+<text x="739" y="708" text-anchor="middle" font-size="11" fill="#182733">6</text>
+<rect x="786" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="708" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="708" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="733" font-size="12" text-anchor="end" fill="#182733">2. lapsed_window_purchase</text>
+<rect x="234" y="717" width="90" height="22" fill="rgb(146,178,197)"><title>lapsed_window_purchase to no_window_purchase: 5 (50.0%)</title></rect>
+<text x="279" y="732" text-anchor="middle" font-size="11" fill="#182733">5</text>
+<rect x="326" y="717" width="90" height="22" fill="rgb(186,206,219)"><title>lapsed_window_purchase to lapsed_window_purchase: 3 (30.0%)</title></rect>
+<text x="371" y="732" text-anchor="middle" font-size="11" fill="#182733">3</text>
+<rect x="418" y="717" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="732" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="717" width="90" height="22" fill="rgb(225,235,241)"><title>lapsed_window_purchase to high_rfm_repeat: 1 (10.0%)</title></rect>
+<text x="555" y="732" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="602" y="717" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="732" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="717" width="90" height="22" fill="rgb(225,235,241)"><title>lapsed_window_purchase to other_single_order: 1 (10.0%)</title></rect>
+<text x="739" y="732" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="786" y="717" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="732" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="717" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="732" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="757" font-size="12" text-anchor="end" fill="#182733">3. recent_acquisition_single_order</text>
+<rect x="234" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to no_window_purchase: 0</title></rect>
+<rect x="326" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to other_repeat: 0</title></rect>
+<rect x="694" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to other_single_order: 0</title></rect>
+<rect x="786" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to unassigned: 0</title></rect>
+<rect x="878" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to absent: 0</title></rect>
+<text x="224" y="781" font-size="12" text-anchor="end" fill="#182733">4. high_rfm_repeat</text>
+<rect x="234" y="765" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="780" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="765" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="780" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="765" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="780" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="765" width="90" height="22" fill="rgb(109,151,176)"><title>high_rfm_repeat to high_rfm_repeat: 9 (69.2%)</title></rect>
+<text x="555" y="780" text-anchor="middle" font-size="11" fill="white">9</text>
+<rect x="602" y="765" width="90" height="22" fill="rgb(184,205,218)"><title>high_rfm_repeat to other_repeat: 4 (30.8%)</title></rect>
+<text x="647" y="780" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="694" y="765" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="780" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="765" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="780" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="765" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="780" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="805" font-size="12" text-anchor="end" fill="#182733">5. other_repeat</text>
+<rect x="234" y="789" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="804" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="789" width="90" height="22" fill="rgb(198,215,226)"><title>other_repeat to lapsed_window_purchase: 5 (23.8%)</title></rect>
+<text x="371" y="804" text-anchor="middle" font-size="11" fill="#182733">5</text>
+<rect x="418" y="789" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="804" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="789" width="90" height="22" fill="rgb(198,215,226)"><title>other_repeat to high_rfm_repeat: 5 (23.8%)</title></rect>
+<text x="555" y="804" text-anchor="middle" font-size="11" fill="#182733">5</text>
+<rect x="602" y="789" width="90" height="22" fill="rgb(142,175,194)"><title>other_repeat to other_repeat: 11 (52.4%)</title></rect>
+<text x="647" y="804" text-anchor="middle" font-size="11" fill="#182733">11</text>
+<rect x="694" y="789" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="804" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="789" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="804" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="789" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="804" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="829" font-size="12" text-anchor="end" fill="#182733">6. other_single_order</text>
+<rect x="234" y="813" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="828" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="813" width="90" height="22" fill="rgb(157,186,203)"><title>other_single_order to lapsed_window_purchase: 4 (44.4%)</title></rect>
+<text x="371" y="828" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="418" y="813" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="828" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="813" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="828" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="813" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="828" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="813" width="90" height="22" fill="rgb(136,170,191)"><title>other_single_order to other_single_order: 5 (55.6%)</title></rect>
+<text x="739" y="828" text-anchor="middle" font-size="11" fill="#182733">5</text>
+<rect x="786" y="813" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="828" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="813" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to absent: 0 (0.0%)</title></rect>
+<text x="923" y="828" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="853" font-size="12" text-anchor="end" fill="#182733">7. unassigned</text>
+<rect x="234" y="837" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to no_window_purchase: 0</title></rect>
+<rect x="326" y="837" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="837" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="837" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="837" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_repeat: 0</title></rect>
+<rect x="694" y="837" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_single_order: 0</title></rect>
+<rect x="786" y="837" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to unassigned: 0</title></rect>
+<rect x="878" y="837" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to absent: 0</title></rect>
+<text x="224" y="877" font-size="12" text-anchor="end" fill="#182733">8. absent</text>
+<rect x="234" y="861" width="90" height="22" fill="rgb(48,107,142)"><title>absent to no_window_purchase: 5 (100.0%)</title></rect>
+<text x="279" y="876" text-anchor="middle" font-size="11" fill="white">5</text>
+<rect x="326" y="861" width="90" height="22" fill="rgb(245,249,252)"><title>absent to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="876" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="861" width="90" height="22" fill="rgb(245,249,252)"><title>absent to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="876" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="861" width="90" height="22" fill="rgb(245,249,252)"><title>absent to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="876" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="861" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="876" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="861" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="876" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="861" width="90" height="22" fill="rgb(245,249,252)"><title>absent to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="876" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="861" width="90" height="22" fill="rgb(245,249,252)"><title>absent to absent: 0 (0.0%)</title></rect>
+<text x="923" y="876" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="22" y="945" font-size="15" text-anchor="start" fill="#182733">2025-10-01 to 2025-11-01</text>
+<text x="234" y="968" font-size="10" text-anchor="start" fill="#182733">1. no_window_pu</text>
+<text x="326" y="968" font-size="10" text-anchor="start" fill="#182733">2. lapsed_windo</text>
+<text x="418" y="968" font-size="10" text-anchor="start" fill="#182733">3. recent_acqui</text>
+<text x="510" y="968" font-size="10" text-anchor="start" fill="#182733">4. high_rfm_rep</text>
+<text x="602" y="968" font-size="10" text-anchor="start" fill="#182733">5. other_repeat</text>
+<text x="694" y="968" font-size="10" text-anchor="start" fill="#182733">6. other_single</text>
+<text x="786" y="968" font-size="10" text-anchor="start" fill="#182733">7. unassigned</text>
+<text x="878" y="968" font-size="10" text-anchor="start" fill="#182733">8. absent</text>
+<text x="224" y="994" font-size="12" text-anchor="end" fill="#182733">1. no_window_purchase</text>
+<rect x="234" y="978" width="90" height="22" fill="rgb(99,143,170)"><title>no_window_purchase to no_window_purchase: 29 (74.4%)</title></rect>
+<text x="279" y="993" text-anchor="middle" font-size="11" fill="white">29</text>
+<rect x="326" y="978" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="993" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="978" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="993" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="978" width="90" height="22" fill="rgb(240,245,249)"><title>no_window_purchase to high_rfm_repeat: 1 (2.6%)</title></rect>
+<text x="555" y="993" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="602" y="978" width="90" height="22" fill="rgb(240,245,249)"><title>no_window_purchase to other_repeat: 1 (2.6%)</title></rect>
+<text x="647" y="993" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="694" y="978" width="90" height="22" fill="rgb(205,220,229)"><title>no_window_purchase to other_single_order: 8 (20.5%)</title></rect>
+<text x="739" y="993" text-anchor="middle" font-size="11" fill="#182733">8</text>
+<rect x="786" y="978" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="993" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="978" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="993" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1018" font-size="12" text-anchor="end" fill="#182733">2. lapsed_window_purchase</text>
+<rect x="234" y="1002" width="90" height="22" fill="rgb(229,237,243)"><title>lapsed_window_purchase to no_window_purchase: 1 (8.3%)</title></rect>
+<text x="279" y="1017" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="326" y="1002" width="90" height="22" fill="rgb(114,154,179)"><title>lapsed_window_purchase to lapsed_window_purchase: 8 (66.7%)</title></rect>
+<text x="371" y="1017" text-anchor="middle" font-size="11" fill="white">8</text>
+<rect x="418" y="1002" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1017" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1002" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="1017" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="1002" width="90" height="22" fill="rgb(196,214,224)"><title>lapsed_window_purchase to other_repeat: 3 (25.0%)</title></rect>
+<text x="647" y="1017" text-anchor="middle" font-size="11" fill="#182733">3</text>
+<rect x="694" y="1002" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="1017" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="1002" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1017" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1002" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1017" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1042" font-size="12" text-anchor="end" fill="#182733">3. recent_acquisition_single_order</text>
+<rect x="234" y="1026" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to no_window_purchase: 0</title></rect>
+<rect x="326" y="1026" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="1026" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="1026" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="1026" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to other_repeat: 0</title></rect>
+<rect x="694" y="1026" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to other_single_order: 0</title></rect>
+<rect x="786" y="1026" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to unassigned: 0</title></rect>
+<rect x="878" y="1026" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to absent: 0</title></rect>
+<text x="224" y="1066" font-size="12" text-anchor="end" fill="#182733">4. high_rfm_repeat</text>
+<rect x="234" y="1050" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="1065" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="1050" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="1065" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="1050" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1065" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1050" width="90" height="22" fill="rgb(74,126,157)"><title>high_rfm_repeat to high_rfm_repeat: 13 (86.7%)</title></rect>
+<text x="555" y="1065" text-anchor="middle" font-size="11" fill="white">13</text>
+<rect x="602" y="1050" width="90" height="22" fill="rgb(219,230,237)"><title>high_rfm_repeat to other_repeat: 2 (13.3%)</title></rect>
+<text x="647" y="1065" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="694" y="1050" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="1065" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="1050" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1065" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1050" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1065" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1090" font-size="12" text-anchor="end" fill="#182733">5. other_repeat</text>
+<rect x="234" y="1074" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="1089" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="1074" width="90" height="22" fill="rgb(192,211,223)"><title>other_repeat to lapsed_window_purchase: 4 (26.7%)</title></rect>
+<text x="371" y="1089" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="418" y="1074" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1089" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1074" width="90" height="22" fill="rgb(179,202,215)"><title>other_repeat to high_rfm_repeat: 5 (33.3%)</title></rect>
+<text x="555" y="1089" text-anchor="middle" font-size="11" fill="#182733">5</text>
+<rect x="602" y="1074" width="90" height="22" fill="rgb(166,192,208)"><title>other_repeat to other_repeat: 6 (40.0%)</title></rect>
+<text x="647" y="1089" text-anchor="middle" font-size="11" fill="#182733">6</text>
+<rect x="694" y="1074" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="1089" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="1074" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1089" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1074" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1089" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1114" font-size="12" text-anchor="end" fill="#182733">6. other_single_order</text>
+<rect x="234" y="1098" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="1113" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="1098" width="90" height="22" fill="rgb(229,237,243)"><title>other_single_order to lapsed_window_purchase: 1 (8.3%)</title></rect>
+<text x="371" y="1113" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="418" y="1098" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1113" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1098" width="90" height="22" fill="rgb(229,237,243)"><title>other_single_order to high_rfm_repeat: 1 (8.3%)</title></rect>
+<text x="555" y="1113" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="602" y="1098" width="90" height="22" fill="rgb(179,202,215)"><title>other_single_order to other_repeat: 4 (33.3%)</title></rect>
+<text x="647" y="1113" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="694" y="1098" width="90" height="22" fill="rgb(146,178,197)"><title>other_single_order to other_single_order: 6 (50.0%)</title></rect>
+<text x="739" y="1113" text-anchor="middle" font-size="11" fill="#182733">6</text>
+<rect x="786" y="1098" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1113" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1098" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1113" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1138" font-size="12" text-anchor="end" fill="#182733">7. unassigned</text>
+<rect x="234" y="1122" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to no_window_purchase: 0</title></rect>
+<rect x="326" y="1122" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="1122" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="1122" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="1122" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_repeat: 0</title></rect>
+<rect x="694" y="1122" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_single_order: 0</title></rect>
+<rect x="786" y="1122" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to unassigned: 0</title></rect>
+<rect x="878" y="1122" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to absent: 0</title></rect>
+<text x="224" y="1162" font-size="12" text-anchor="end" fill="#182733">8. absent</text>
+<rect x="234" y="1146" width="90" height="22" fill="rgb(48,107,142)"><title>absent to no_window_purchase: 4 (100.0%)</title></rect>
+<text x="279" y="1161" text-anchor="middle" font-size="11" fill="white">4</text>
+<rect x="326" y="1146" width="90" height="22" fill="rgb(245,249,252)"><title>absent to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="1161" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="1146" width="90" height="22" fill="rgb(245,249,252)"><title>absent to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1161" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1146" width="90" height="22" fill="rgb(245,249,252)"><title>absent to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="1161" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="1146" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="1161" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="1146" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="1161" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="1146" width="90" height="22" fill="rgb(245,249,252)"><title>absent to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1161" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1146" width="90" height="22" fill="rgb(245,249,252)"><title>absent to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1161" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="22" y="1230" font-size="15" text-anchor="start" fill="#182733">2025-11-01 to 2025-12-01</text>
+<text x="234" y="1253" font-size="10" text-anchor="start" fill="#182733">1. no_window_pu</text>
+<text x="326" y="1253" font-size="10" text-anchor="start" fill="#182733">2. lapsed_windo</text>
+<text x="418" y="1253" font-size="10" text-anchor="start" fill="#182733">3. recent_acqui</text>
+<text x="510" y="1253" font-size="10" text-anchor="start" fill="#182733">4. high_rfm_rep</text>
+<text x="602" y="1253" font-size="10" text-anchor="start" fill="#182733">5. other_repeat</text>
+<text x="694" y="1253" font-size="10" text-anchor="start" fill="#182733">6. other_single</text>
+<text x="786" y="1253" font-size="10" text-anchor="start" fill="#182733">7. unassigned</text>
+<text x="878" y="1253" font-size="10" text-anchor="start" fill="#182733">8. absent</text>
+<text x="224" y="1279" font-size="12" text-anchor="end" fill="#182733">1. no_window_purchase</text>
+<rect x="234" y="1263" width="90" height="22" fill="rgb(94,140,168)"><title>no_window_purchase to no_window_purchase: 26 (76.5%)</title></rect>
+<text x="279" y="1278" text-anchor="middle" font-size="11" fill="white">26</text>
+<rect x="326" y="1263" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="1278" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="1263" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1278" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1263" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="1278" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="1263" width="90" height="22" fill="rgb(233,241,246)"><title>no_window_purchase to other_repeat: 2 (5.9%)</title></rect>
+<text x="647" y="1278" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="694" y="1263" width="90" height="22" fill="rgb(210,224,233)"><title>no_window_purchase to other_single_order: 6 (17.6%)</title></rect>
+<text x="739" y="1278" text-anchor="middle" font-size="11" fill="#182733">6</text>
+<rect x="786" y="1263" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1278" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1263" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1278" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1303" font-size="12" text-anchor="end" fill="#182733">2. lapsed_window_purchase</text>
+<rect x="234" y="1287" width="90" height="22" fill="rgb(215,227,235)"><title>lapsed_window_purchase to no_window_purchase: 2 (15.4%)</title></rect>
+<text x="279" y="1302" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="326" y="1287" width="90" height="22" fill="rgb(139,173,193)"><title>lapsed_window_purchase to lapsed_window_purchase: 7 (53.8%)</title></rect>
+<text x="371" y="1302" text-anchor="middle" font-size="11" fill="#182733">7</text>
+<rect x="418" y="1287" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1302" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1287" width="90" height="22" fill="rgb(230,238,244)"><title>lapsed_window_purchase to high_rfm_repeat: 1 (7.7%)</title></rect>
+<text x="555" y="1302" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="602" y="1287" width="90" height="22" fill="rgb(200,216,227)"><title>lapsed_window_purchase to other_repeat: 3 (23.1%)</title></rect>
+<text x="647" y="1302" text-anchor="middle" font-size="11" fill="#182733">3</text>
+<rect x="694" y="1287" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="1302" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="1287" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1302" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1287" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1302" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1327" font-size="12" text-anchor="end" fill="#182733">3. recent_acquisition_single_order</text>
+<rect x="234" y="1311" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to no_window_purchase: 0</title></rect>
+<rect x="326" y="1311" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="1311" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="1311" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="1311" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to other_repeat: 0</title></rect>
+<rect x="694" y="1311" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to other_single_order: 0</title></rect>
+<rect x="786" y="1311" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to unassigned: 0</title></rect>
+<rect x="878" y="1311" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to absent: 0</title></rect>
+<text x="224" y="1351" font-size="12" text-anchor="end" fill="#182733">4. high_rfm_repeat</text>
+<rect x="234" y="1335" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="1350" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="1335" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="1350" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="1335" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1350" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1335" width="90" height="22" fill="rgb(68,121,153)"><title>high_rfm_repeat to high_rfm_repeat: 18 (90.0%)</title></rect>
+<text x="555" y="1350" text-anchor="middle" font-size="11" fill="white">18</text>
+<rect x="602" y="1335" width="90" height="22" fill="rgb(225,235,241)"><title>high_rfm_repeat to other_repeat: 2 (10.0%)</title></rect>
+<text x="647" y="1350" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="694" y="1335" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="1350" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="1335" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1350" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1335" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1350" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1375" font-size="12" text-anchor="end" fill="#182733">5. other_repeat</text>
+<rect x="234" y="1359" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="1374" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="1359" width="90" height="22" fill="rgb(233,240,245)"><title>other_repeat to lapsed_window_purchase: 1 (6.2%)</title></rect>
+<text x="371" y="1374" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="418" y="1359" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1374" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1359" width="90" height="22" fill="rgb(196,214,224)"><title>other_repeat to high_rfm_repeat: 4 (25.0%)</title></rect>
+<text x="555" y="1374" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="602" y="1359" width="90" height="22" fill="rgb(110,151,176)"><title>other_repeat to other_repeat: 11 (68.8%)</title></rect>
+<text x="647" y="1374" text-anchor="middle" font-size="11" fill="white">11</text>
+<rect x="694" y="1359" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="1374" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="1359" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1374" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1359" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1374" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1399" font-size="12" text-anchor="end" fill="#182733">6. other_single_order</text>
+<rect x="234" y="1383" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="1398" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="1383" width="90" height="22" fill="rgb(231,239,244)"><title>other_single_order to lapsed_window_purchase: 1 (7.1%)</title></rect>
+<text x="371" y="1398" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="418" y="1383" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1398" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1383" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="1398" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="1383" width="90" height="22" fill="rgb(161,188,205)"><title>other_single_order to other_repeat: 6 (42.9%)</title></rect>
+<text x="647" y="1398" text-anchor="middle" font-size="11" fill="#182733">6</text>
+<rect x="694" y="1383" width="90" height="22" fill="rgb(146,178,197)"><title>other_single_order to other_single_order: 7 (50.0%)</title></rect>
+<text x="739" y="1398" text-anchor="middle" font-size="11" fill="#182733">7</text>
+<rect x="786" y="1383" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1398" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1383" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1398" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1423" font-size="12" text-anchor="end" fill="#182733">7. unassigned</text>
+<rect x="234" y="1407" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to no_window_purchase: 0</title></rect>
+<rect x="326" y="1407" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="1407" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="1407" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="1407" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_repeat: 0</title></rect>
+<rect x="694" y="1407" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_single_order: 0</title></rect>
+<rect x="786" y="1407" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to unassigned: 0</title></rect>
+<rect x="878" y="1407" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to absent: 0</title></rect>
+<text x="224" y="1447" font-size="12" text-anchor="end" fill="#182733">8. absent</text>
+<rect x="234" y="1431" width="90" height="22" fill="rgb(114,154,179)"><title>absent to no_window_purchase: 2 (66.7%)</title></rect>
+<text x="279" y="1446" text-anchor="middle" font-size="11" fill="white">2</text>
+<rect x="326" y="1431" width="90" height="22" fill="rgb(245,249,252)"><title>absent to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="1446" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="1431" width="90" height="22" fill="rgb(179,202,215)"><title>absent to recent_acquisition_single_order: 1 (33.3%)</title></rect>
+<text x="463" y="1446" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="510" y="1431" width="90" height="22" fill="rgb(245,249,252)"><title>absent to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="1446" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="1431" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="1446" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="1431" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="1446" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="1431" width="90" height="22" fill="rgb(245,249,252)"><title>absent to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1446" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1431" width="90" height="22" fill="rgb(245,249,252)"><title>absent to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1446" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="22" y="1515" font-size="15" text-anchor="start" fill="#182733">2025-12-01 to 2026-01-01</text>
+<text x="234" y="1538" font-size="10" text-anchor="start" fill="#182733">1. no_window_pu</text>
+<text x="326" y="1538" font-size="10" text-anchor="start" fill="#182733">2. lapsed_windo</text>
+<text x="418" y="1538" font-size="10" text-anchor="start" fill="#182733">3. recent_acqui</text>
+<text x="510" y="1538" font-size="10" text-anchor="start" fill="#182733">4. high_rfm_rep</text>
+<text x="602" y="1538" font-size="10" text-anchor="start" fill="#182733">5. other_repeat</text>
+<text x="694" y="1538" font-size="10" text-anchor="start" fill="#182733">6. other_single</text>
+<text x="786" y="1538" font-size="10" text-anchor="start" fill="#182733">7. unassigned</text>
+<text x="878" y="1538" font-size="10" text-anchor="start" fill="#182733">8. absent</text>
+<text x="224" y="1564" font-size="12" text-anchor="end" fill="#182733">1. no_window_purchase</text>
+<rect x="234" y="1548" width="90" height="22" fill="rgb(68,121,153)"><title>no_window_purchase to no_window_purchase: 27 (90.0%)</title></rect>
+<text x="279" y="1563" text-anchor="middle" font-size="11" fill="white">27</text>
+<rect x="326" y="1548" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="1563" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="1548" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1563" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1548" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="1563" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="1548" width="90" height="22" fill="rgb(232,240,245)"><title>no_window_purchase to other_repeat: 2 (6.7%)</title></rect>
+<text x="647" y="1563" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="694" y="1548" width="90" height="22" fill="rgb(238,244,248)"><title>no_window_purchase to other_single_order: 1 (3.3%)</title></rect>
+<text x="739" y="1563" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="786" y="1548" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1563" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1548" width="90" height="22" fill="rgb(245,249,252)"><title>no_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1563" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1588" font-size="12" text-anchor="end" fill="#182733">2. lapsed_window_purchase</text>
+<rect x="234" y="1572" width="90" height="22" fill="rgb(157,186,203)"><title>lapsed_window_purchase to no_window_purchase: 4 (44.4%)</title></rect>
+<text x="279" y="1587" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="326" y="1572" width="90" height="22" fill="rgb(179,202,215)"><title>lapsed_window_purchase to lapsed_window_purchase: 3 (33.3%)</title></rect>
+<text x="371" y="1587" text-anchor="middle" font-size="11" fill="#182733">3</text>
+<rect x="418" y="1572" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1587" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1572" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="1587" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="1572" width="90" height="22" fill="rgb(201,217,228)"><title>lapsed_window_purchase to other_repeat: 2 (22.2%)</title></rect>
+<text x="647" y="1587" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="694" y="1572" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="1587" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="1572" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1587" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1572" width="90" height="22" fill="rgb(245,249,252)"><title>lapsed_window_purchase to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1587" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1612" font-size="12" text-anchor="end" fill="#182733">3. recent_acquisition_single_order</text>
+<rect x="234" y="1596" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="1611" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="1596" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="1611" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="1596" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1611" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1596" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="1611" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="1596" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to other_repeat: 0 (0.0%)</title></rect>
+<text x="647" y="1611" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="694" y="1596" width="90" height="22" fill="rgb(48,107,142)"><title>recent_acquisition_single_order to other_single_order: 1 (100.0%)</title></rect>
+<text x="739" y="1611" text-anchor="middle" font-size="11" fill="white">1</text>
+<rect x="786" y="1596" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1611" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1596" width="90" height="22" fill="rgb(245,249,252)"><title>recent_acquisition_single_order to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1611" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1636" font-size="12" text-anchor="end" fill="#182733">4. high_rfm_repeat</text>
+<rect x="234" y="1620" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="1635" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="1620" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="1635" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="1620" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1635" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1620" width="90" height="22" fill="rgb(91,138,166)"><title>high_rfm_repeat to high_rfm_repeat: 18 (78.3%)</title></rect>
+<text x="555" y="1635" text-anchor="middle" font-size="11" fill="white">18</text>
+<rect x="602" y="1620" width="90" height="22" fill="rgb(202,218,228)"><title>high_rfm_repeat to other_repeat: 5 (21.7%)</title></rect>
+<text x="647" y="1635" text-anchor="middle" font-size="11" fill="#182733">5</text>
+<rect x="694" y="1620" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to other_single_order: 0 (0.0%)</title></rect>
+<text x="739" y="1635" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="786" y="1620" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1635" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1620" width="90" height="22" fill="rgb(245,249,252)"><title>high_rfm_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1635" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1660" font-size="12" text-anchor="end" fill="#182733">5. other_repeat</text>
+<rect x="234" y="1644" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="1659" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="1644" width="90" height="22" fill="rgb(237,243,247)"><title>other_repeat to lapsed_window_purchase: 1 (4.2%)</title></rect>
+<text x="371" y="1659" text-anchor="middle" font-size="11" fill="#182733">1</text>
+<rect x="418" y="1644" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1659" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1644" width="90" height="22" fill="rgb(212,225,234)"><title>other_repeat to high_rfm_repeat: 4 (16.7%)</title></rect>
+<text x="555" y="1659" text-anchor="middle" font-size="11" fill="#182733">4</text>
+<rect x="602" y="1644" width="90" height="22" fill="rgb(105,148,174)"><title>other_repeat to other_repeat: 17 (70.8%)</title></rect>
+<text x="647" y="1659" text-anchor="middle" font-size="11" fill="white">17</text>
+<rect x="694" y="1644" width="90" height="22" fill="rgb(229,237,243)"><title>other_repeat to other_single_order: 2 (8.3%)</title></rect>
+<text x="739" y="1659" text-anchor="middle" font-size="11" fill="#182733">2</text>
+<rect x="786" y="1644" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1659" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1644" width="90" height="22" fill="rgb(245,249,252)"><title>other_repeat to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1659" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1684" font-size="12" text-anchor="end" fill="#182733">6. other_single_order</text>
+<rect x="234" y="1668" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to no_window_purchase: 0 (0.0%)</title></rect>
+<text x="279" y="1683" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="1668" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to lapsed_window_purchase: 0 (0.0%)</title></rect>
+<text x="371" y="1683" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="1668" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to recent_acquisition_single_order: 0 (0.0%)</title></rect>
+<text x="463" y="1683" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="1668" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to high_rfm_repeat: 0 (0.0%)</title></rect>
+<text x="555" y="1683" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="602" y="1668" width="90" height="22" fill="rgb(154,183,201)"><title>other_single_order to other_repeat: 6 (46.2%)</title></rect>
+<text x="647" y="1683" text-anchor="middle" font-size="11" fill="#182733">6</text>
+<rect x="694" y="1668" width="90" height="22" fill="rgb(139,173,193)"><title>other_single_order to other_single_order: 7 (53.8%)</title></rect>
+<text x="739" y="1683" text-anchor="middle" font-size="11" fill="#182733">7</text>
+<rect x="786" y="1668" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to unassigned: 0 (0.0%)</title></rect>
+<text x="831" y="1683" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="878" y="1668" width="90" height="22" fill="rgb(245,249,252)"><title>other_single_order to absent: 0 (0.0%)</title></rect>
+<text x="923" y="1683" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="1708" font-size="12" text-anchor="end" fill="#182733">7. unassigned</text>
+<rect x="234" y="1692" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to no_window_purchase: 0</title></rect>
+<rect x="326" y="1692" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="1692" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="1692" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="1692" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_repeat: 0</title></rect>
+<rect x="694" y="1692" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to other_single_order: 0</title></rect>
+<rect x="786" y="1692" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to unassigned: 0</title></rect>
+<rect x="878" y="1692" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to absent: 0</title></rect>
+<text x="224" y="1732" font-size="12" text-anchor="end" fill="#182733">8. absent</text>
+<rect x="234" y="1716" width="90" height="22" fill="rgb(245,249,252)"><title>absent to no_window_purchase: 0</title></rect>
+<rect x="326" y="1716" width="90" height="22" fill="rgb(245,249,252)"><title>absent to lapsed_window_purchase: 0</title></rect>
+<rect x="418" y="1716" width="90" height="22" fill="rgb(245,249,252)"><title>absent to recent_acquisition_single_order: 0</title></rect>
+<rect x="510" y="1716" width="90" height="22" fill="rgb(245,249,252)"><title>absent to high_rfm_repeat: 0</title></rect>
+<rect x="602" y="1716" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_repeat: 0</title></rect>
+<rect x="694" y="1716" width="90" height="22" fill="rgb(245,249,252)"><title>absent to other_single_order: 0</title></rect>
+<rect x="786" y="1716" width="90" height="22" fill="rgb(245,249,252)"><title>absent to unassigned: 0</title></rect>
+<rect x="878" y="1716" width="90" height="22" fill="rgb(245,249,252)"><title>absent to absent: 0</title></rect>
+</svg>

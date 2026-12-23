@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="940" viewBox="0 0 990 940" role="img" aria-labelledby="heading description" font-family="system-ui, sans-serif">
+<title id="heading">Monthly transition heatmaps</title>
+<desc id="description">Counts in cells. Shading shows the share of each origin row. Blank rows have no customers.</desc>
+<rect width="990" height="940" fill="white"/>
+<text x="22" y="31" font-size="20" text-anchor="start" fill="#182733">Monthly transition heatmaps</text>
+<text x="22" y="53" font-size="13" text-anchor="start" fill="#182733">Counts in cells. Shading shows the share of each origin row. Blank rows have no customers.</text>
+<text x="22" y="90" font-size="15" text-anchor="start" fill="#182733">2025-10-01 to 2025-11-01</text>
+<text x="234" y="113" font-size="10" text-anchor="start" fill="#182733">1. cluster_0</text>
+<text x="326" y="113" font-size="10" text-anchor="start" fill="#182733">2. cluster_1</text>
+<text x="418" y="113" font-size="10" text-anchor="start" fill="#182733">3. cluster_2</text>
+<text x="510" y="113" font-size="10" text-anchor="start" fill="#182733">4. unassigned</text>
+<text x="602" y="113" font-size="10" text-anchor="start" fill="#182733">5. absent</text>
+<text x="224" y="139" font-size="12" text-anchor="end" fill="#182733">1. cluster_0</text>
+<rect x="234" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to cluster_0: 0</title></rect>
+<rect x="326" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to cluster_1: 0</title></rect>
+<rect x="418" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to cluster_2: 0</title></rect>
+<rect x="510" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to unassigned: 0</title></rect>
+<rect x="602" y="123" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to absent: 0</title></rect>
+<text x="224" y="163" font-size="12" text-anchor="end" fill="#182733">2. cluster_1</text>
+<rect x="234" y="147" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to cluster_0: 0</title></rect>
+<rect x="326" y="147" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to cluster_1: 0</title></rect>
+<rect x="418" y="147" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to cluster_2: 0</title></rect>
+<rect x="510" y="147" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to unassigned: 0</title></rect>
+<rect x="602" y="147" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to absent: 0</title></rect>
+<text x="224" y="187" font-size="12" text-anchor="end" fill="#182733">3. cluster_2</text>
+<rect x="234" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to cluster_0: 0</title></rect>
+<rect x="326" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to cluster_1: 0</title></rect>
+<rect x="418" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to cluster_2: 0</title></rect>
+<rect x="510" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to unassigned: 0</title></rect>
+<rect x="602" y="171" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to absent: 0</title></rect>
+<text x="224" y="211" font-size="12" text-anchor="end" fill="#182733">4. unassigned</text>
+<rect x="234" y="195" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to cluster_0: 0 (0.0%)</title></rect>
+<text x="279" y="210" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="195" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to cluster_1: 0 (0.0%)</title></rect>
+<text x="371" y="210" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="195" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to cluster_2: 0 (0.0%)</title></rect>
+<text x="463" y="210" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="195" width="90" height="22" fill="rgb(48,107,142)"><title>unassigned to unassigned: 93 (100.0%)</title></rect>
+<text x="555" y="210" text-anchor="middle" font-size="11" fill="white">93</text>
+<rect x="602" y="195" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to absent: 0 (0.0%)</title></rect>
+<text x="647" y="210" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="235" font-size="12" text-anchor="end" fill="#182733">5. absent</text>
+<rect x="234" y="219" width="90" height="22" fill="rgb(245,249,252)"><title>absent to cluster_0: 0 (0.0%)</title></rect>
+<text x="279" y="234" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="219" width="90" height="22" fill="rgb(245,249,252)"><title>absent to cluster_1: 0 (0.0%)</title></rect>
+<text x="371" y="234" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="219" width="90" height="22" fill="rgb(245,249,252)"><title>absent to cluster_2: 0 (0.0%)</title></rect>
+<text x="463" y="234" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="219" width="90" height="22" fill="rgb(48,107,142)"><title>absent to unassigned: 4 (100.0%)</title></rect>
+<text x="555" y="234" text-anchor="middle" font-size="11" fill="white">4</text>
+<rect x="602" y="219" width="90" height="22" fill="rgb(245,249,252)"><title>absent to absent: 0 (0.0%)</title></rect>
+<text x="647" y="234" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="22" y="375" font-size="15" text-anchor="start" fill="#182733">2025-11-01 to 2025-12-01</text>
+<text x="234" y="398" font-size="10" text-anchor="start" fill="#182733">1. cluster_0</text>
+<text x="326" y="398" font-size="10" text-anchor="start" fill="#182733">2. cluster_1</text>
+<text x="418" y="398" font-size="10" text-anchor="start" fill="#182733">3. cluster_2</text>
+<text x="510" y="398" font-size="10" text-anchor="start" fill="#182733">4. unassigned</text>
+<text x="602" y="398" font-size="10" text-anchor="start" fill="#182733">5. absent</text>
+<text x="224" y="424" font-size="12" text-anchor="end" fill="#182733">1. cluster_0</text>
+<rect x="234" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to cluster_0: 0</title></rect>
+<rect x="326" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to cluster_1: 0</title></rect>
+<rect x="418" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to cluster_2: 0</title></rect>
+<rect x="510" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to unassigned: 0</title></rect>
+<rect x="602" y="408" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to absent: 0</title></rect>
+<text x="224" y="448" font-size="12" text-anchor="end" fill="#182733">2. cluster_1</text>
+<rect x="234" y="432" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to cluster_0: 0</title></rect>
+<rect x="326" y="432" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to cluster_1: 0</title></rect>
+<rect x="418" y="432" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to cluster_2: 0</title></rect>
+<rect x="510" y="432" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to unassigned: 0</title></rect>
+<rect x="602" y="432" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to absent: 0</title></rect>
+<text x="224" y="472" font-size="12" text-anchor="end" fill="#182733">3. cluster_2</text>
+<rect x="234" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to cluster_0: 0</title></rect>
+<rect x="326" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to cluster_1: 0</title></rect>
+<rect x="418" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to cluster_2: 0</title></rect>
+<rect x="510" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to unassigned: 0</title></rect>
+<rect x="602" y="456" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to absent: 0</title></rect>
+<text x="224" y="496" font-size="12" text-anchor="end" fill="#182733">4. unassigned</text>
+<rect x="234" y="480" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to cluster_0: 0 (0.0%)</title></rect>
+<text x="279" y="495" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="480" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to cluster_1: 0 (0.0%)</title></rect>
+<text x="371" y="495" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="480" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to cluster_2: 0 (0.0%)</title></rect>
+<text x="463" y="495" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="480" width="90" height="22" fill="rgb(48,107,142)"><title>unassigned to unassigned: 97 (100.0%)</title></rect>
+<text x="555" y="495" text-anchor="middle" font-size="11" fill="white">97</text>
+<rect x="602" y="480" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to absent: 0 (0.0%)</title></rect>
+<text x="647" y="495" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="520" font-size="12" text-anchor="end" fill="#182733">5. absent</text>
+<rect x="234" y="504" width="90" height="22" fill="rgb(245,249,252)"><title>absent to cluster_0: 0 (0.0%)</title></rect>
+<text x="279" y="519" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="504" width="90" height="22" fill="rgb(245,249,252)"><title>absent to cluster_1: 0 (0.0%)</title></rect>
+<text x="371" y="519" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="504" width="90" height="22" fill="rgb(245,249,252)"><title>absent to cluster_2: 0 (0.0%)</title></rect>
+<text x="463" y="519" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="504" width="90" height="22" fill="rgb(48,107,142)"><title>absent to unassigned: 3 (100.0%)</title></rect>
+<text x="555" y="519" text-anchor="middle" font-size="11" fill="white">3</text>
+<rect x="602" y="504" width="90" height="22" fill="rgb(245,249,252)"><title>absent to absent: 0 (0.0%)</title></rect>
+<text x="647" y="519" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="22" y="660" font-size="15" text-anchor="start" fill="#182733">2025-12-01 to 2026-01-01</text>
+<text x="234" y="683" font-size="10" text-anchor="start" fill="#182733">1. cluster_0</text>
+<text x="326" y="683" font-size="10" text-anchor="start" fill="#182733">2. cluster_1</text>
+<text x="418" y="683" font-size="10" text-anchor="start" fill="#182733">3. cluster_2</text>
+<text x="510" y="683" font-size="10" text-anchor="start" fill="#182733">4. unassigned</text>
+<text x="602" y="683" font-size="10" text-anchor="start" fill="#182733">5. absent</text>
+<text x="224" y="709" font-size="12" text-anchor="end" fill="#182733">1. cluster_0</text>
+<rect x="234" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to cluster_0: 0</title></rect>
+<rect x="326" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to cluster_1: 0</title></rect>
+<rect x="418" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to cluster_2: 0</title></rect>
+<rect x="510" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to unassigned: 0</title></rect>
+<rect x="602" y="693" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_0 to absent: 0</title></rect>
+<text x="224" y="733" font-size="12" text-anchor="end" fill="#182733">2. cluster_1</text>
+<rect x="234" y="717" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to cluster_0: 0</title></rect>
+<rect x="326" y="717" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to cluster_1: 0</title></rect>
+<rect x="418" y="717" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to cluster_2: 0</title></rect>
+<rect x="510" y="717" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to unassigned: 0</title></rect>
+<rect x="602" y="717" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_1 to absent: 0</title></rect>
+<text x="224" y="757" font-size="12" text-anchor="end" fill="#182733">3. cluster_2</text>
+<rect x="234" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to cluster_0: 0</title></rect>
+<rect x="326" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to cluster_1: 0</title></rect>
+<rect x="418" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to cluster_2: 0</title></rect>
+<rect x="510" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to unassigned: 0</title></rect>
+<rect x="602" y="741" width="90" height="22" fill="rgb(245,249,252)"><title>cluster_2 to absent: 0</title></rect>
+<text x="224" y="781" font-size="12" text-anchor="end" fill="#182733">4. unassigned</text>
+<rect x="234" y="765" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to cluster_0: 0 (0.0%)</title></rect>
+<text x="279" y="780" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="326" y="765" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to cluster_1: 0 (0.0%)</title></rect>
+<text x="371" y="780" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="418" y="765" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to cluster_2: 0 (0.0%)</title></rect>
+<text x="463" y="780" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<rect x="510" y="765" width="90" height="22" fill="rgb(48,107,142)"><title>unassigned to unassigned: 100 (100.0%)</title></rect>
+<text x="555" y="780" text-anchor="middle" font-size="11" fill="white">100</text>
+<rect x="602" y="765" width="90" height="22" fill="rgb(245,249,252)"><title>unassigned to absent: 0 (0.0%)</title></rect>
+<text x="647" y="780" text-anchor="middle" font-size="11" fill="#182733">0</text>
+<text x="224" y="805" font-size="12" text-anchor="end" fill="#182733">5. absent</text>
+<rect x="234" y="789" width="90" height="22" fill="rgb(245,249,252)"><title>absent to cluster_0: 0</title></rect>
+<rect x="326" y="789" width="90" height="22" fill="rgb(245,249,252)"><title>absent to cluster_1: 0</title></rect>
+<rect x="418" y="789" width="90" height="22" fill="rgb(245,249,252)"><title>absent to cluster_2: 0</title></rect>
+<rect x="510" y="789" width="90" height="22" fill="rgb(245,249,252)"><title>absent to unassigned: 0</title></rect>
+<rect x="602" y="789" width="90" height="22" fill="rgb(245,249,252)"><title>absent to absent: 0</title></rect>
+</svg>

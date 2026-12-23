@@ -1,8 +1,10 @@
 [project]
 name = "customer-segmentation-intelligence"
-version = "0.1.0"
+version = "1.0.0"
 description = "Reproducible customer segmentation and marketing decision support"
 readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Aswini Kumar Palo" }]
 requires-python = ">=3.12,<3.14"
 dependencies = [
     "numpy>=1.26",

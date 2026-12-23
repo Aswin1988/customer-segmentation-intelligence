@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="475" viewBox="0 0 940 475" role="img" aria-labelledby="heading description" font-family="system-ui, sans-serif">
+<title id="heading">Segment population</title>
+<desc id="description">Customers at each monthly cutoff</desc>
+<rect width="940" height="475" fill="white"/>
+<text x="22" y="31" font-size="20" text-anchor="start" fill="#182733">Segment population</text>
+<text x="22" y="53" font-size="13" text-anchor="start" fill="#182733">Customers at each monthly cutoff</text>
+<rect x="24" y="406" width="12" height="12" fill="#005a85"/>
+<text x="44" y="417" font-size="13" text-anchor="start" fill="#182733">no_window_purchase</text>
+<rect x="314" y="406" width="12" height="12" fill="#b64420"/>
+<text x="334" y="417" font-size="13" text-anchor="start" fill="#182733">lapsed_window_purchase</text>
+<rect x="604" y="406" width="12" height="12" fill="#337044"/>
+<text x="624" y="417" font-size="13" text-anchor="start" fill="#182733">recent_acquisition_single_order</text>
+<rect x="24" y="428" width="12" height="12" fill="#783e85"/>
+<text x="44" y="439" font-size="13" text-anchor="start" fill="#182733">high_rfm_repeat</text>
+<rect x="314" y="428" width="12" height="12" fill="#946200"/>
+<text x="334" y="439" font-size="13" text-anchor="start" fill="#182733">other_repeat</text>
+<rect x="604" y="428" width="12" height="12" fill="#257573"/>
+<text x="624" y="439" font-size="13" text-anchor="start" fill="#182733">other_single_order</text>
+<rect x="24" y="450" width="12" height="12" fill="#414650"/>
+<text x="44" y="461" font-size="13" text-anchor="start" fill="#182733">unassigned</text>
+<text x="92" y="344.0" font-size="11" text-anchor="end" fill="#182733">0</text>
+<path d="M 100 340.00 H 910" stroke="#e0e8ed"/>
+<text x="92" y="279.0" font-size="11" text-anchor="end" fill="#182733">13</text>
+<path d="M 100 275.00 H 910" stroke="#e0e8ed"/>
+<text x="92" y="214.0" font-size="11" text-anchor="end" fill="#182733">26</text>
+<path d="M 100 210.00 H 910" stroke="#e0e8ed"/>
+<text x="92" y="149.0" font-size="11" text-anchor="end" fill="#182733">38</text>
+<path d="M 100 145.00 H 910" stroke="#e0e8ed"/>
+<text x="92" y="84.0" font-size="11" text-anchor="end" fill="#182733">51</text>
+<path d="M 100 80.00 H 910" stroke="#e0e8ed"/>
+<text x="157.86" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-07-01</text>
+<text x="273.57" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-08-01</text>
+<text x="389.29" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-09-01</text>
+<text x="505.00" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-10-01</text>
+<text x="620.71" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-11-01</text>
+<text x="736.43" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-12-01</text>
+<text x="852.14" y="362" font-size="10" text-anchor="middle" fill="#182733">2026-01-01</text>
+<polyline points="157.86,120.78 273.57,120.78 389.29,110.59 505.00,80.00 620.71,100.39 736.43,141.18 852.14,161.57" fill="none" stroke="#005a85" stroke-width="2.5"/>
+<circle cx="157.86" cy="120.78" r="3" fill="#005a85"><title>no_window_purchase 2025-07-01 43</title></circle>
+<circle cx="273.57" cy="120.78" r="3" fill="#005a85"><title>no_window_purchase 2025-08-01 43</title></circle>
+<circle cx="389.29" cy="110.59" r="3" fill="#005a85"><title>no_window_purchase 2025-09-01 45</title></circle>
+<circle cx="505.00" cy="80.00" r="3" fill="#005a85"><title>no_window_purchase 2025-10-01 51</title></circle>
+<circle cx="620.71" cy="100.39" r="3" fill="#005a85"><title>no_window_purchase 2025-11-01 47</title></circle>
+<circle cx="736.43" cy="141.18" r="3" fill="#005a85"><title>no_window_purchase 2025-12-01 39</title></circle>
+<circle cx="852.14" cy="161.57" r="3" fill="#005a85"><title>no_window_purchase 2026-01-01 35</title></circle>
+<polyline points="157.86,299.22 273.57,278.82 389.29,258.43 505.00,283.92 620.71,283.92 736.43,294.12 852.14,238.04" fill="none" stroke="#b64420" stroke-width="2.5"/>
+<circle cx="157.86" cy="299.22" r="3" fill="#b64420"><title>lapsed_window_purchase 2025-07-01 8</title></circle>
+<circle cx="273.57" cy="278.82" r="3" fill="#b64420"><title>lapsed_window_purchase 2025-08-01 12</title></circle>
+<circle cx="389.29" cy="258.43" r="3" fill="#b64420"><title>lapsed_window_purchase 2025-09-01 16</title></circle>
+<circle cx="505.00" cy="283.92" r="3" fill="#b64420"><title>lapsed_window_purchase 2025-10-01 11</title></circle>
+<circle cx="620.71" cy="283.92" r="3" fill="#b64420"><title>lapsed_window_purchase 2025-11-01 11</title></circle>
+<circle cx="736.43" cy="294.12" r="3" fill="#b64420"><title>lapsed_window_purchase 2025-12-01 9</title></circle>
+<circle cx="852.14" cy="238.04" r="3" fill="#b64420"><title>lapsed_window_purchase 2026-01-01 20</title></circle>
+<polyline points="157.86,329.80 273.57,340.00 389.29,340.00 505.00,340.00 620.71,340.00 736.43,334.90 852.14,340.00" fill="none" stroke="#337044" stroke-width="2.5"/>
+<circle cx="157.86" cy="329.80" r="3" fill="#337044"><title>recent_acquisition_single_order 2025-07-01 2</title></circle>
+<circle cx="273.57" cy="340.00" r="3" fill="#337044"><title>recent_acquisition_single_order 2025-08-01 0</title></circle>
+<circle cx="389.29" cy="340.00" r="3" fill="#337044"><title>recent_acquisition_single_order 2025-09-01 0</title></circle>
+<circle cx="505.00" cy="340.00" r="3" fill="#337044"><title>recent_acquisition_single_order 2025-10-01 0</title></circle>
+<circle cx="620.71" cy="340.00" r="3" fill="#337044"><title>recent_acquisition_single_order 2025-11-01 0</title></circle>
+<circle cx="736.43" cy="334.90" r="3" fill="#337044"><title>recent_acquisition_single_order 2025-12-01 1</title></circle>
+<circle cx="852.14" cy="340.00" r="3" fill="#337044"><title>recent_acquisition_single_order 2026-01-01 0</title></circle>
+<polyline points="157.86,299.22 273.57,299.22 389.29,304.31 505.00,309.41 620.71,278.82 736.43,263.53 852.14,253.33" fill="none" stroke="#783e85" stroke-width="2.5"/>
+<circle cx="157.86" cy="299.22" r="3" fill="#783e85"><title>high_rfm_repeat 2025-07-01 8</title></circle>
+<circle cx="273.57" cy="299.22" r="3" fill="#783e85"><title>high_rfm_repeat 2025-08-01 8</title></circle>
+<circle cx="389.29" cy="304.31" r="3" fill="#783e85"><title>high_rfm_repeat 2025-09-01 7</title></circle>
+<circle cx="505.00" cy="309.41" r="3" fill="#783e85"><title>high_rfm_repeat 2025-10-01 6</title></circle>
+<circle cx="620.71" cy="278.82" r="3" fill="#783e85"><title>high_rfm_repeat 2025-11-01 12</title></circle>
+<circle cx="736.43" cy="263.53" r="3" fill="#783e85"><title>high_rfm_repeat 2025-12-01 15</title></circle>
+<circle cx="852.14" cy="253.33" r="3" fill="#783e85"><title>high_rfm_repeat 2026-01-01 17</title></circle>
+<polyline points="157.86,283.92 273.57,289.02 389.29,278.82 505.00,278.82 620.71,268.63 736.43,243.14 852.14,258.43" fill="none" stroke="#946200" stroke-width="2.5"/>
+<circle cx="157.86" cy="283.92" r="3" fill="#946200"><title>other_repeat 2025-07-01 11</title></circle>
+<circle cx="273.57" cy="289.02" r="3" fill="#946200"><title>other_repeat 2025-08-01 10</title></circle>
+<circle cx="389.29" cy="278.82" r="3" fill="#946200"><title>other_repeat 2025-09-01 12</title></circle>
+<circle cx="505.00" cy="278.82" r="3" fill="#946200"><title>other_repeat 2025-10-01 12</title></circle>
+<circle cx="620.71" cy="268.63" r="3" fill="#946200"><title>other_repeat 2025-11-01 14</title></circle>
+<circle cx="736.43" cy="243.14" r="3" fill="#946200"><title>other_repeat 2025-12-01 19</title></circle>
+<circle cx="852.14" cy="258.43" r="3" fill="#946200"><title>other_repeat 2026-01-01 16</title></circle>
+<polyline points="157.86,299.22 273.57,294.12 389.29,299.22 505.00,273.73 620.71,273.73 736.43,253.33 852.14,278.82" fill="none" stroke="#257573" stroke-width="2.5"/>
+<circle cx="157.86" cy="299.22" r="3" fill="#257573"><title>other_single_order 2025-07-01 8</title></circle>
+<circle cx="273.57" cy="294.12" r="3" fill="#257573"><title>other_single_order 2025-08-01 9</title></circle>
+<circle cx="389.29" cy="299.22" r="3" fill="#257573"><title>other_single_order 2025-09-01 8</title></circle>
+<circle cx="505.00" cy="273.73" r="3" fill="#257573"><title>other_single_order 2025-10-01 13</title></circle>
+<circle cx="620.71" cy="273.73" r="3" fill="#257573"><title>other_single_order 2025-11-01 13</title></circle>
+<circle cx="736.43" cy="253.33" r="3" fill="#257573"><title>other_single_order 2025-12-01 17</title></circle>
+<circle cx="852.14" cy="278.82" r="3" fill="#257573"><title>other_single_order 2026-01-01 12</title></circle>
+<polyline points="157.86,340.00 273.57,340.00 389.29,340.00 505.00,340.00 620.71,340.00 736.43,340.00 852.14,340.00" fill="none" stroke="#414650" stroke-width="2.5"/>
+<circle cx="157.86" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-07-01 0</title></circle>
+<circle cx="273.57" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-08-01 0</title></circle>
+<circle cx="389.29" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-09-01 0</title></circle>
+<circle cx="505.00" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-10-01 0</title></circle>
+<circle cx="620.71" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-11-01 0</title></circle>
+<circle cx="736.43" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-12-01 0</title></circle>
+<circle cx="852.14" cy="340.00" r="3" fill="#414650"><title>unassigned 2026-01-01 0</title></circle>
+</svg>

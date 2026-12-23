@@ -1,0 +1,36 @@
+{
+  "configuration": {
+    "n_customers": 100,
+    "observation_end": "2026-01-01",
+    "observation_start": "2025-01-01",
+    "seed": 42
+  },
+  "schema_version": "2.0",
+  "seed": 42,
+  "tables": {
+    "campaigns.csv": {
+      "rows": 323,
+      "sha256": "2befae174c8ce69661c1b93b4d89f3230599f05ddeb0d4e2a83d3a61e9f13c92"
+    },
+    "customers.csv": {
+      "rows": 100,
+      "sha256": "612d03f5515f561da81f912f53ad017fa945d131874a0732e9cbd573003f3453"
+    },
+    "digital_events.csv": {
+      "rows": 5216,
+      "sha256": "6bf8bf210e1ccb5fadb4ef86e63ee162fe22ca3fd14200eb218235fec114ca8f"
+    },
+    "identity_links.csv": {
+      "rows": 68,
+      "sha256": "a8425711525e18eeb1bfbbafa2f09c7891b5759c87514514f9a3f9d120a92e8b"
+    },
+    "order_status_history.csv": {
+      "rows": 1107,
+      "sha256": "97f96f8938269af1e57ca0a9afb066469dcc5cb756a79f6b5e49f824fdf706fb"
+    },
+    "transactions.csv": {
+      "rows": 548,
+      "sha256": "1c36f532bd45fa3f58da222fede7093dbd54799fd66f6d6980b8c3c824322832"
+    }
+  }
+}

@@ -2,6 +2,7 @@
 import csv
 from contextlib import closing
 from dataclasses import dataclass
+import hashlib
 import json
 from pathlib import Path
 
@@ -12,7 +13,7 @@ from customer_segmentation.m4 import OUTPUTS as M4
 from customer_segmentation.marketing import OUTPUTS as M5
 from customer_segmentation.migration import OUTPUTS as M6
 from customer_segmentation.pipeline import OUTPUTS as M2
-from customer_segmentation.schema import SCHEMAS, SCHEMA_VERSION, checksum
+from customer_segmentation.schema import SCHEMAS, SCHEMA_VERSION
 from customer_segmentation.segmentation import OUTPUTS as M3
 
 RAW = {f"{name}.csv": columns for name, columns in SCHEMAS.items()}
@@ -47,15 +48,36 @@ def signature(path):
 
 @st.cache_data(show_spinner=False, max_entries=48)
 def manifest_file(path, stamp):
+    file = Path(path)
     try:
-        data = json.loads(Path(path).read_text(encoding="utf-8"))
+        raw_bytes = file.read_bytes()
+        data = json.loads(raw_bytes.decode("utf-8"))
         if not isinstance(data, dict):
             raise ValueError("expected JSON object")
-        if signature(path) != stamp:
-            raise ReportError(f"{Path(path).name} changed while it was being read.")
-        return data, checksum(Path(path))
+        digest = hashlib.sha256(raw_bytes).hexdigest()
+        if signature(file) != stamp:
+            raise ReportError(f"{file.name} changed while it was being read.")
+        return data, digest
+    except ReportError:
+        raise
     except (OSError, ValueError) as exc:
-        raise ReportError(f"Invalid manifest in {Path(path).parent.name}.") from exc
+        raise ReportError(f"Invalid manifest in {file.parent.name}.") from exc
+
+
+def _hash_and_header(file, *, read_header):
+    hasher = hashlib.sha256()
+    header = None
+    with file.open("rb") as handle:
+        if read_header:
+            first_line = handle.readline()
+            hasher.update(first_line)
+            if first_line:
+                header = tuple(next(csv.reader([first_line.decode("utf-8")]), ()))
+            else:
+                header = ()
+        for block in iter(lambda: handle.read(1 << 20), b""):
+            hasher.update(block)
+    return hasher.hexdigest(), header
 
 
 @st.cache_data(show_spinner=False, max_entries=100)
@@ -63,13 +85,14 @@ def verify_file(path, stamp, digest, size, header=None):
     file = Path(path)
     if not isinstance(digest, str) or stamp[0] != (size if size is not None else stamp[0]):
         raise ReportError(f"Invalid manifest entry or size mismatch for {file.name}.")
-    if checksum(file) != digest:
+    try:
+        actual_digest, found_header = _hash_and_header(file, read_header=header is not None)
+    except (OSError, UnicodeDecodeError, csv.Error) as exc:
+        raise ReportError(f"Unable to read {file.name}.") from exc
+    if actual_digest != digest:
         raise ReportError(f"Checksum mismatch for {file.name}.")
-    if header:
-        with file.open(encoding="utf-8", newline="") as handle:
-            found = next(csv.reader(handle), ())
-        if tuple(found) != header:
-            raise ReportError(f"Schema mismatch for {file.name}.")
+    if header and found_header != header:
+        raise ReportError(f"Schema mismatch for {file.name}.")
     if signature(path) != stamp:
         raise ReportError(f"{file.name} changed during verification.")
 
@@ -195,8 +218,10 @@ def csv_chunks(path, columns, where=()):
                 for key, value in where:
                     frame = frame.loc[frame[key].eq(value).fillna(False)]
                 yield frame.loc[:, list(columns)]
-    except (OSError, ValueError) as exc:
-        raise ReportError(f"Cannot parse {Path(path).name}: {exc}") from exc
+    except OSError as exc:
+        raise ReportError(f"Cannot read {Path(path).name}.") from exc
+    except ValueError as exc:
+        raise ReportError(f"Cannot parse {Path(path).name}.") from exc
 
 
 @st.cache_data(show_spinner=False, max_entries=48)

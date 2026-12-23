@@ -1,0 +1,128 @@
+{
+  "algorithm_options": {},
+  "configuration": {
+    "algorithms": [
+      "kmeans",
+      "minibatch",
+      "gmm",
+      "agglomerative",
+      "dbscan",
+      "hdbscan"
+    ],
+    "cluster_counts": [
+      3,
+      4
+    ],
+    "representations": [
+      "cumulative",
+      "exposure"
+    ],
+    "sample_limit": 80,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "temporal_k": 4,
+    "threads": 1,
+    "transform": {
+      "correlation_limit": 0.9,
+      "log": true,
+      "min_exposure_days": 30.0,
+      "scale": true,
+      "upper_quantile": 0.99
+    }
+  },
+  "discovery_cutoff": "2026-01-01T00:00:00Z",
+  "elapsed_seconds": 1.0064660999923944,
+  "input_manifest_sha256": "ef7df3f4b25e3bb91e4abaecba638a7078a5c697229f0d6724899afdf822aeac",
+  "input_tables": {
+    "customer_features.csv": {
+      "bytes": 156583,
+      "rows": 1004,
+      "sha256": "6ffb48fba9d4f5ab3b90051d63bd43ef1a2e2f7215133479b519e71ff29ffcef"
+    },
+    "rfm_segments.csv": {
+      "bytes": 47096,
+      "rows": 1004,
+      "sha256": "5ea6f8491c1be0e2cc9cc33462455a18597f9b416313f1fecdf8427d30b1472c"
+    }
+  },
+  "numerical_libraries": [
+    {
+      "architecture": "Haswell",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.34.237.2"
+    },
+    {
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "user_api": "openmp",
+      "version": null
+    },
+    {
+      "architecture": "Haswell",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.31.dev"
+    }
+  ],
+  "observation_start": "2025-01-01T00:00:00Z",
+  "packages": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "schema_version": "1.0",
+  "tables": {
+    "cluster_assignments.csv": {
+      "bytes": 289669,
+      "sha256": "4b8b014ef31f01ce15a04281675824f1b74a8cdfa02f532c4622416d87d2f636"
+    },
+    "cluster_profiles.csv": {
+      "bytes": 41756,
+      "sha256": "ab1e3051b55e96d0bb66d91f497b728d571d30003f0915def9328861695f9edd"
+    },
+    "model_metrics.csv": {
+      "bytes": 14356,
+      "sha256": "aceea327294ed8490cc02dcc8ad88661ef29944c63f37486d99f5a81e85c1bcb"
+    },
+    "pca_discovery_cumulative.svg": {
+      "bytes": 6617,
+      "sha256": "7b44d52a4dc6e591594efc9e7d12ac5776134c01beb00593a4ae152fffd5a713"
+    },
+    "pca_discovery_exposure.svg": {
+      "bytes": 6625,
+      "sha256": "82f1c1171291e5a96575b66f743628b6773287fb96fc709e10039a629aff701b"
+    },
+    "pca_projections.csv": {
+      "bytes": 35869,
+      "sha256": "80bab5bc8b20de88c766669ca278a76aecb3a411c25a4c1e8813eef4b925a8b5"
+    },
+    "pca_temporal_cumulative.svg": {
+      "bytes": 6615,
+      "sha256": "d2ad7b2707174ebe42cbcd682b420c731ef48d8eaa4d7a1568a7b3ac4e265f53"
+    },
+    "pca_temporal_exposure.svg": {
+      "bytes": 6622,
+      "sha256": "e6589e3c9c5d5f8be18131412b3ddb39ecfd80ea7ae5edf0993314c6ca9157f0"
+    },
+    "preprocessing_metadata.json": {
+      "bytes": 4335,
+      "sha256": "d15fca863b1152460ad3a1d7f98df334e5cbafa73f18e2fc3c54619447c73bf3"
+    }
+  },
+  "temporal_train_cutoff": "2025-10-01T00:00:00Z"
+}

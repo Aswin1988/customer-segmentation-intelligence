@@ -1,0 +1,190 @@
+{
+  "discovery/cumulative": {
+    "dropped_features": {},
+    "evaluation_customers": 100,
+    "evaluation_cutoff": "2026-01-01T00:00:00Z",
+    "input_features": [
+      "observed_frequency",
+      "resolved_sessions",
+      "observed_recency_days",
+      "observed_aov_paise"
+    ],
+    "means_after_transform": [
+      1.2929242983944789,
+      1.5146712811956424,
+      4.00130194063195,
+      8.218709161903053
+    ],
+    "medians": [
+      2.5,
+      4.0,
+      50.12251736111111,
+      3889.4
+    ],
+    "pca_explained_variance_ratio": [
+      0.4463636091549128,
+      0.29744111003162815
+    ],
+    "retained_features": [
+      "observed_frequency",
+      "resolved_sessions",
+      "observed_recency_days",
+      "observed_aov_paise"
+    ],
+    "std_after_transform": [
+      0.9594747049375028,
+      1.2965512542307571,
+      1.2623543721958272,
+      0.39153790915835174
+    ],
+    "train_customers": 100,
+    "train_cutoff": "2026-01-01T00:00:00Z",
+    "upper_caps": [
+      34.08000000000004,
+      35.13000000000007,
+      365.0,
+      7980.14
+    ]
+  },
+  "discovery/exposure": {
+    "dropped_features": {},
+    "evaluation_customers": 100,
+    "evaluation_cutoff": "2026-01-01T00:00:00Z",
+    "input_features": [
+      "observed_frequency",
+      "resolved_sessions",
+      "observed_recency_days",
+      "observed_aov_paise"
+    ],
+    "means_after_transform": [
+      0.3353530122997694,
+      0.48305096272970494,
+      0.2999187448332151,
+      8.218709161903053
+    ],
+    "medians": [
+      0.2907698033620743,
+      0.4931506849315068,
+      0.18314632197602948,
+      3889.4
+    ],
+    "pca_explained_variance_ratio": [
+      0.4134861775220378,
+      0.2865315201913379
+    ],
+    "retained_features": [
+      "observed_frequency",
+      "resolved_sessions",
+      "observed_recency_days",
+      "observed_aov_paise"
+    ],
+    "std_after_transform": [
+      0.3335065904779602,
+      0.505839395791409,
+      0.2605012106126881,
+      0.39153790915835174
+    ],
+    "train_customers": 100,
+    "train_cutoff": "2026-01-01T00:00:00Z",
+    "upper_caps": [
+      2.8048732148061837,
+      5.319761727475802,
+      1.0,
+      7980.14
+    ]
+  },
+  "temporal/cumulative": {
+    "dropped_features": {},
+    "evaluation_customers": 100,
+    "evaluation_cutoff": "2026-01-01T00:00:00Z",
+    "input_features": [
+      "observed_frequency",
+      "resolved_sessions",
+      "observed_recency_days",
+      "observed_aov_paise"
+    ],
+    "means_after_transform": [
+      0.9455343280937507,
+      1.1561833743079903,
+      4.155649249226556,
+      8.259462012178254
+    ],
+    "medians": [
+      1.0,
+      2.0,
+      78.42685185185185,
+      4000.282
+    ],
+    "pca_explained_variance_ratio": [
+      0.4053529704548641,
+      0.2922598638297678
+    ],
+    "retained_features": [
+      "observed_frequency",
+      "resolved_sessions",
+      "observed_recency_days",
+      "observed_aov_paise"
+    ],
+    "std_after_transform": [
+      0.8790570429725514,
+      1.062119964874849,
+      1.2174065417444082,
+      0.38201268495717816
+    ],
+    "train_customers": 93,
+    "train_cutoff": "2025-10-01T00:00:00Z",
+    "upper_caps": [
+      21.319999999999993,
+      20.319999999999993,
+      273.0,
+      7765.4
+    ]
+  },
+  "temporal/exposure": {
+    "dropped_features": {},
+    "evaluation_customers": 100,
+    "evaluation_cutoff": "2026-01-01T00:00:00Z",
+    "input_features": [
+      "observed_frequency",
+      "resolved_sessions",
+      "observed_recency_days",
+      "observed_aov_paise"
+    ],
+    "means_after_transform": [
+      0.266610330977128,
+      0.3523246047581746,
+      0.3974191085643309,
+      8.259462012178254
+    ],
+    "medians": [
+      0.21978021978021978,
+      0.3157894736842105,
+      0.43201338013838014,
+      4000.282
+    ],
+    "pca_explained_variance_ratio": [
+      0.45167673573699785,
+      0.2740891475970994
+    ],
+    "retained_features": [
+      "observed_frequency",
+      "resolved_sessions",
+      "observed_recency_days",
+      "observed_aov_paise"
+    ],
+    "std_after_transform": [
+      0.3083437995820414,
+      0.37551357305693656,
+      0.2584853458463097,
+      0.38201268495717816
+    ],
+    "train_customers": 93,
+    "train_cutoff": "2025-10-01T00:00:00Z",
+    "upper_caps": [
+      2.665349840033384,
+      2.595874233128831,
+      1.0,
+      7765.4
+    ]
+  }
+}

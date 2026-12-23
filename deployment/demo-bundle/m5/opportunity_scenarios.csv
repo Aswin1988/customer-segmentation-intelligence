@@ -1,0 +1,91 @@
+model,segment,opportunity,category,model_eligibility,scenario,eligible_customers,incremental_response,baseline_response,order_value_paise,contribution_margin,contact_cost_paise,incentive_cost_paise,incremental_conversions,incremental_revenue_paise,marketing_cost_paise,contribution_after_costs_paise,roi,break_even_incremental_response,break_even_feasible,evidence
+rfm,At-risk customers,retention,,rule_based_baseline,low,4,0,0.05,400000,0.3,1000,0,0,0,4000.0,-4000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+rfm,At-risk customers,retention,,rule_based_baseline,base,4,0.02,0.05,400000,0.3,1000,0,0.08,32000.0,4000.0,5600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+rfm,At-risk customers,retention,,rule_based_baseline,high,4,0.04,0.05,400000,0.3,1000,0,0.16,64000.0,4000.0,15200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+rfm,Dormant customers,retention,,rule_based_baseline,low,10,0,0.05,400000,0.3,1000,0,0,0,10000.0,-10000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+rfm,Dormant customers,retention,,rule_based_baseline,base,10,0.02,0.05,400000,0.3,1000,0,0.2,80000.0,10000.0,14000.0,1.4,0.008333333333333333,True,assumed_sensitivity
+rfm,Dormant customers,retention,,rule_based_baseline,high,10,0.04,0.05,400000,0.3,1000,0,0.4,160000.0,10000.0,38000.0,3.8,0.008333333333333333,True,assumed_sensitivity
+rfm,Dormant customers,digital_journey,,rule_based_baseline,low,4,0,0.05,400000,0.3,1000,0,0,0,4000.0,-4000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+rfm,Dormant customers,digital_journey,,rule_based_baseline,base,4,0.02,0.05,400000,0.3,1000,0,0.08,32000.0,4000.0,5600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+rfm,Dormant customers,digital_journey,,rule_based_baseline,high,4,0.04,0.05,400000,0.3,1000,0,0.16,64000.0,4000.0,15200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+rfm,Non-purchasers,activation,,rule_based_baseline,low,21,0,0.05,400000,0.3,1000,0,0,0,21000.0,-21000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+rfm,Non-purchasers,activation,,rule_based_baseline,base,21,0.02,0.05,400000,0.3,1000,0,0.42,168000.0,21000.0,29400.0,1.4,0.008333333333333333,True,assumed_sensitivity
+rfm,Non-purchasers,activation,,rule_based_baseline,high,21,0.04,0.05,400000,0.3,1000,0,0.84,336000.0,21000.0,79800.0,3.8,0.008333333333333333,True,assumed_sensitivity
+rfm,Non-purchasers,digital_journey,,rule_based_baseline,low,9,0,0.05,400000,0.3,1000,0,0,0,9000.0,-9000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+rfm,Non-purchasers,digital_journey,,rule_based_baseline,base,9,0.02,0.05,400000,0.3,1000,0,0.18,72000.0,9000.0,12600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+rfm,Non-purchasers,digital_journey,,rule_based_baseline,high,9,0.04,0.05,400000,0.3,1000,0,0.36,144000.0,9000.0,34200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,repeat_purchase,,rule_based_baseline,low,9,0,0.05,400000,0.3,1000,0,0,0,9000.0,-9000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,repeat_purchase,,rule_based_baseline,base,9,0.02,0.05,400000,0.3,1000,0,0.18,72000.0,9000.0,12600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,repeat_purchase,,rule_based_baseline,high,9,0.04,0.05,400000,0.3,1000,0,0.36,144000.0,9000.0,34200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,digital_journey,,rule_based_baseline,low,5,0,0.05,400000,0.3,1000,0,0,0,5000.0,-5000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,digital_journey,,rule_based_baseline,base,5,0.02,0.05,400000,0.3,1000,0,0.1,40000.0,5000.0,7000.0,1.4,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,digital_journey,,rule_based_baseline,high,5,0.04,0.05,400000,0.3,1000,0,0.2,80000.0,5000.0,19000.0,3.8,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,cross_sell,electronics,rule_based_baseline,low,8,0,0.05,400000,0.3,1000,0,0,0,8000.0,-8000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,cross_sell,electronics,rule_based_baseline,base,8,0.02,0.05,400000,0.3,1000,0,0.16,64000.0,8000.0,11200.0,1.4,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,cross_sell,electronics,rule_based_baseline,high,8,0.04,0.05,400000,0.3,1000,0,0.32,128000.0,8000.0,30400.0,3.8,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,personalization,fashion,rule_based_baseline,low,3,0,0.05,400000,0.3,1000,0,0,0,3000.0,-3000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,personalization,fashion,rule_based_baseline,base,3,0.02,0.05,400000,0.3,1000,0,0.06,24000.0,3000.0,4200.0,1.4,0.008333333333333333,True,assumed_sensitivity
+rfm,Potential loyalists,personalization,fashion,rule_based_baseline,high,3,0.04,0.05,400000,0.3,1000,0,0.12,48000.0,3000.0,11400.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_0,cross_sell,grocery,exploratory_benchmark,low,4,0,0.05,400000,0.3,1000,0,0,0,4000.0,-4000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_0,cross_sell,grocery,exploratory_benchmark,base,4,0.02,0.05,400000,0.3,1000,0,0.08,32000.0,4000.0,5600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_0,cross_sell,grocery,exploratory_benchmark,high,4,0.04,0.05,400000,0.3,1000,0,0.16,64000.0,4000.0,15200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_0,personalization,home,exploratory_benchmark,low,4,0,0.05,400000,0.3,1000,0,0,0,4000.0,-4000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_0,personalization,home,exploratory_benchmark,base,4,0.02,0.05,400000,0.3,1000,0,0.08,32000.0,4000.0,5600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_0,personalization,home,exploratory_benchmark,high,4,0.04,0.05,400000,0.3,1000,0,0.16,64000.0,4000.0,15200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,activation,,exploratory_benchmark,low,15,0,0.05,400000,0.3,1000,0,0,0,15000.0,-15000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,activation,,exploratory_benchmark,base,15,0.02,0.05,400000,0.3,1000,0,0.3,120000.0,15000.0,21000.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,activation,,exploratory_benchmark,high,15,0.04,0.05,400000,0.3,1000,0,0.6,240000.0,15000.0,57000.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,retention,,exploratory_benchmark,low,5,0,0.05,400000,0.3,1000,0,0,0,5000.0,-5000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,retention,,exploratory_benchmark,base,5,0.02,0.05,400000,0.3,1000,0,0.1,40000.0,5000.0,7000.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,retention,,exploratory_benchmark,high,5,0.04,0.05,400000,0.3,1000,0,0.2,80000.0,5000.0,19000.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,repeat_purchase,,exploratory_benchmark,low,1,0,0.05,400000,0.3,1000,0,0,0,1000.0,-1000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,repeat_purchase,,exploratory_benchmark,base,1,0.02,0.05,400000,0.3,1000,0,0.02,8000.0,1000.0,1400.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,repeat_purchase,,exploratory_benchmark,high,1,0.04,0.05,400000,0.3,1000,0,0.04,16000.0,1000.0,3800.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,digital_journey,,exploratory_benchmark,low,14,0,0.05,400000,0.3,1000,0,0,0,14000.0,-14000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,digital_journey,,exploratory_benchmark,base,14,0.02,0.05,400000,0.3,1000,0,0.28,112000.00000000001,14000.0,19600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,digital_journey,,exploratory_benchmark,high,14,0.04,0.05,400000,0.3,1000,0,0.56,224000.00000000003,14000.0,53200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,discount_optimization,,exploratory_benchmark,low,3,0,0.05,400000,0.3,1000,0,0,0,3000.0,-3000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,discount_optimization,,exploratory_benchmark,base,3,0.02,0.05,400000,0.3,1000,0,0.06,24000.0,3000.0,4200.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,discount_optimization,,exploratory_benchmark,high,3,0.04,0.05,400000,0.3,1000,0,0.12,48000.0,3000.0,11400.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,cross_sell,fashion,exploratory_benchmark,low,1,0,0.05,400000,0.3,1000,0,0,0,1000.0,-1000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,cross_sell,fashion,exploratory_benchmark,base,1,0.02,0.05,400000,0.3,1000,0,0.02,8000.0,1000.0,1400.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,cross_sell,fashion,exploratory_benchmark,high,1,0.04,0.05,400000,0.3,1000,0,0.04,16000.0,1000.0,3800.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,personalization,grocery,exploratory_benchmark,low,1,0,0.05,400000,0.3,1000,0,0,0,1000.0,-1000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,personalization,grocery,exploratory_benchmark,base,1,0.02,0.05,400000,0.3,1000,0,0.02,8000.0,1000.0,1400.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_1,personalization,grocery,exploratory_benchmark,high,1,0.04,0.05,400000,0.3,1000,0,0.04,16000.0,1000.0,3800.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_2,discount_optimization,,exploratory_benchmark,low,9,0,0.05,400000,0.3,1000,0,0,0,9000.0,-9000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_2,discount_optimization,,exploratory_benchmark,base,9,0.02,0.05,400000,0.3,1000,0,0.18,72000.0,9000.0,12600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_2,discount_optimization,,exploratory_benchmark,high,9,0.04,0.05,400000,0.3,1000,0,0.36,144000.0,9000.0,34200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,repeat_purchase,,exploratory_benchmark,low,4,0,0.05,400000,0.3,1000,0,0,0,4000.0,-4000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,repeat_purchase,,exploratory_benchmark,base,4,0.02,0.05,400000,0.3,1000,0,0.08,32000.0,4000.0,5600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,repeat_purchase,,exploratory_benchmark,high,4,0.04,0.05,400000,0.3,1000,0,0.16,64000.0,4000.0,15200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,digital_journey,,exploratory_benchmark,low,12,0,0.05,400000,0.3,1000,0,0,0,12000.0,-12000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,digital_journey,,exploratory_benchmark,base,12,0.02,0.05,400000,0.3,1000,0,0.24,96000.0,12000.0,16800.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,digital_journey,,exploratory_benchmark,high,12,0.04,0.05,400000,0.3,1000,0,0.48,192000.0,12000.0,45600.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,cross_sell,home,exploratory_benchmark,low,5,0,0.05,400000,0.3,1000,0,0,0,5000.0,-5000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,cross_sell,home,exploratory_benchmark,base,5,0.02,0.05,400000,0.3,1000,0,0.1,40000.0,5000.0,7000.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,cross_sell,home,exploratory_benchmark,high,5,0.04,0.05,400000,0.3,1000,0,0.2,80000.0,5000.0,19000.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,personalization,fashion,exploratory_benchmark,low,3,0,0.05,400000,0.3,1000,0,0,0,3000.0,-3000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,personalization,fashion,exploratory_benchmark,base,3,0.02,0.05,400000,0.3,1000,0,0.06,24000.0,3000.0,4200.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/kmeans/k4,cluster_3,personalization,fashion,exploratory_benchmark,high,3,0.04,0.05,400000,0.3,1000,0,0.12,48000.0,3000.0,11400.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,retention,,exploratory_benchmark,low,14,0,0.05,400000,0.3,1000,0,0,0,14000.0,-14000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,retention,,exploratory_benchmark,base,14,0.02,0.05,400000,0.3,1000,0,0.28,112000.00000000001,14000.0,19600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,retention,,exploratory_benchmark,high,14,0.04,0.05,400000,0.3,1000,0,0.56,224000.00000000003,14000.0,53200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,repeat_purchase,,exploratory_benchmark,low,9,0,0.05,400000,0.3,1000,0,0,0,9000.0,-9000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,repeat_purchase,,exploratory_benchmark,base,9,0.02,0.05,400000,0.3,1000,0,0.18,72000.0,9000.0,12600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,repeat_purchase,,exploratory_benchmark,high,9,0.04,0.05,400000,0.3,1000,0,0.36,144000.0,9000.0,34200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,digital_journey,,exploratory_benchmark,low,19,0,0.05,400000,0.3,1000,0,0,0,19000.0,-19000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,digital_journey,,exploratory_benchmark,base,19,0.02,0.05,400000,0.3,1000,0,0.38,152000.0,19000.0,26600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,digital_journey,,exploratory_benchmark,high,19,0.04,0.05,400000,0.3,1000,0,0.76,304000.0,19000.0,72200.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,cross_sell,electronics,exploratory_benchmark,low,10,0,0.05,400000,0.3,1000,0,0,0,10000.0,-10000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,cross_sell,electronics,exploratory_benchmark,base,10,0.02,0.05,400000,0.3,1000,0,0.2,80000.0,10000.0,14000.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,cross_sell,electronics,exploratory_benchmark,high,10,0.04,0.05,400000,0.3,1000,0,0.4,160000.0,10000.0,38000.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,personalization,fashion,exploratory_benchmark,low,5,0,0.05,400000,0.3,1000,0,0,0,5000.0,-5000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,personalization,fashion,exploratory_benchmark,base,5,0.02,0.05,400000,0.3,1000,0,0.1,40000.0,5000.0,7000.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_0,personalization,fashion,exploratory_benchmark,high,5,0.04,0.05,400000,0.3,1000,0,0.2,80000.0,5000.0,19000.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_1,activation,,exploratory_benchmark,low,21,0,0.05,400000,0.3,1000,0,0,0,21000.0,-21000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_1,activation,,exploratory_benchmark,base,21,0.02,0.05,400000,0.3,1000,0,0.42,168000.0,21000.0,29400.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_1,activation,,exploratory_benchmark,high,21,0.04,0.05,400000,0.3,1000,0,0.84,336000.0,21000.0,79800.0,3.8,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_1,digital_journey,,exploratory_benchmark,low,9,0,0.05,400000,0.3,1000,0,0,0,9000.0,-9000.0,-1.0,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_1,digital_journey,,exploratory_benchmark,base,9,0.02,0.05,400000,0.3,1000,0,0.18,72000.0,9000.0,12600.0,1.4,0.008333333333333333,True,assumed_sensitivity
+exposure/gmm/k3,cluster_1,digital_journey,,exploratory_benchmark,high,9,0.04,0.05,400000,0.3,1000,0,0.36,144000.0,9000.0,34200.0,3.8,0.008333333333333333,True,assumed_sensitivity

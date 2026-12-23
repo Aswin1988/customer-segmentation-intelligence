@@ -2,6 +2,7 @@
 import json
 import os
 from pathlib import Path
+import re
 
 import streamlit as st
 
@@ -12,6 +13,13 @@ from customer_segmentation.dashboard.model_pages import evaluation, machine_lear
 from customer_segmentation.dashboard.ui import STYLE, heading
 
 URL = "https://github.com/Aswin1988/customer-segmentation-intelligence"
+_PATH_PATTERN = re.compile(r"(?:[A-Za-z]:\\[^\s'\"]+|[A-Za-z]:/[^\s'\"]+|(?:/[A-Za-z0-9._-]+){2,})")
+
+
+def public_error(exc):
+    if isinstance(exc, ReportError):
+        return _PATH_PATTERN.sub("<path>", str(exc))
+    return "An unexpected data or file error prevented rendering this report."
 
 
 def methodology(_data):
@@ -45,12 +53,20 @@ was evaluated retrospectively. Component IDs are local to a version. Migration w
 describe observed changes. Synthetic contact exposure, proposed interventions and
 hypothetical response rates provide no evidence of incremental effects.
 
-### Reproduce the demo
+### Reproduce or launch the demo
+
+A bounded 100-customer synthetic demo is packaged at `deployment/demo-bundle/` so the
+dashboard launches directly on a clean checkout without running training at startup.
 
 ```shell
 uv sync --locked
-uv run --locked python -m customer_segmentation.dashboard_demo
 uv run --locked streamlit run app/streamlit_app.py
+```
+
+To rebuild a fresh local copy into `reports/dashboard-demo/`:
+
+```shell
+uv run --locked python -m customer_segmentation.dashboard_demo
 ```
 """)
     st.link_button("GitHub repository", URL)
@@ -82,7 +98,8 @@ def catalog():
                     for label, mapping in config.items()}
         except (OSError, ValueError, AttributeError, TypeError) as exc:
             raise ReportError(f"Invalid dataset catalog {path.name}.") from exc
-    demo = ROOT / "reports/dashboard-demo"
+    packaged = ROOT / "deployment/demo-bundle"
+    demo = packaged if packaged.is_dir() else ROOT / "reports/dashboard-demo"
     return {
         "Synthetic demo (100)": {kind: demo / kind for kind in ("raw", "m2", "m3", "m4", "m5", "m6")},
         "Benchmark fixture (100)": {
@@ -109,12 +126,12 @@ def main():
     st.markdown(STYLE, unsafe_allow_html=True)
     with st.sidebar:
         st.markdown('<div class="csi-brand">Customer Intelligence</div>', unsafe_allow_html=True)
-        st.caption("Synthetic analytics workspace")
+        st.caption("Fictional synthetic analytics workspace — no real customer data, PII, or causal claims.")
         page = st.radio("Dashboard page", list(PAGES), key="dashboard-page", label_visibility="collapsed")
         try:
             choices = catalog()
         except ReportError as exc:
-            st.error(str(exc))
+            st.error(public_error(exc))
             return
         dataset = st.selectbox("Dataset", list(choices), key="dashboard-dataset")
     render, description = PAGES[page]
@@ -122,9 +139,11 @@ def main():
     try:
         data = open_dataset(choices[dataset]) if render != methodology else {}
         if not data and render not in (methodology, experiment):
-            st.info("No report bundles are available for this dataset. Build the bounded demo, then reload this page.")
+            st.info("No report bundles are available for this dataset. Build the bounded "
+                    "100-customer demo, or configure pre-built verified artifacts via "
+                    "CSI_DASHBOARD_CONFIG, then reload this page.")
             st.code("uv run --locked python -m customer_segmentation.dashboard_demo", language="shell")
             return
         render(data)
     except (ReportError, KeyError, ValueError, TypeError, OSError) as exc:
-        st.error(f"Unable to render this report: {exc}")
+        st.error(f"Unable to render this report: {public_error(exc)}")

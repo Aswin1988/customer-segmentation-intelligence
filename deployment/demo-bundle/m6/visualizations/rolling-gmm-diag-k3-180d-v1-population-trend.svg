@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="475" viewBox="0 0 940 475" role="img" aria-labelledby="heading description" font-family="system-ui, sans-serif">
+<title id="heading">Segment population</title>
+<desc id="description">Customers at each monthly cutoff</desc>
+<rect width="940" height="475" fill="white"/>
+<text x="22" y="31" font-size="20" text-anchor="start" fill="#182733">Segment population</text>
+<text x="22" y="53" font-size="13" text-anchor="start" fill="#182733">Customers at each monthly cutoff</text>
+<rect x="24" y="406" width="12" height="12" fill="#005a85"/>
+<text x="44" y="417" font-size="13" text-anchor="start" fill="#182733">cluster_0</text>
+<rect x="314" y="406" width="12" height="12" fill="#b64420"/>
+<text x="334" y="417" font-size="13" text-anchor="start" fill="#182733">cluster_1</text>
+<rect x="604" y="406" width="12" height="12" fill="#337044"/>
+<text x="624" y="417" font-size="13" text-anchor="start" fill="#182733">cluster_2</text>
+<rect x="24" y="428" width="12" height="12" fill="#414650"/>
+<text x="44" y="439" font-size="13" text-anchor="start" fill="#182733">unassigned</text>
+<text x="92" y="344.0" font-size="11" text-anchor="end" fill="#182733">0</text>
+<path d="M 100 340.00 H 910" stroke="#e0e8ed"/>
+<text x="92" y="279.0" font-size="11" text-anchor="end" fill="#182733">10</text>
+<path d="M 100 275.00 H 910" stroke="#e0e8ed"/>
+<text x="92" y="214.0" font-size="11" text-anchor="end" fill="#182733">20</text>
+<path d="M 100 210.00 H 910" stroke="#e0e8ed"/>
+<text x="92" y="149.0" font-size="11" text-anchor="end" fill="#182733">30</text>
+<path d="M 100 145.00 H 910" stroke="#e0e8ed"/>
+<text x="92" y="84.0" font-size="11" text-anchor="end" fill="#182733">40</text>
+<path d="M 100 80.00 H 910" stroke="#e0e8ed"/>
+<text x="157.86" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-07-01</text>
+<text x="273.57" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-08-01</text>
+<text x="389.29" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-09-01</text>
+<text x="505.00" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-10-01</text>
+<text x="620.71" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-11-01</text>
+<text x="736.43" y="362" font-size="10" text-anchor="middle" fill="#182733">2025-12-01</text>
+<text x="852.14" y="362" font-size="10" text-anchor="middle" fill="#182733">2026-01-01</text>
+<polyline points="157.86,171.00 273.57,145.00 389.29,112.50 505.00,86.50 620.71,119.00 736.43,145.00 852.14,138.50" fill="none" stroke="#005a85" stroke-width="2.5"/>
+<circle cx="157.86" cy="171.00" r="3" fill="#005a85"><title>cluster_0 2025-07-01 26</title></circle>
+<circle cx="273.57" cy="145.00" r="3" fill="#005a85"><title>cluster_0 2025-08-01 30</title></circle>
+<circle cx="389.29" cy="112.50" r="3" fill="#005a85"><title>cluster_0 2025-09-01 35</title></circle>
+<circle cx="505.00" cy="86.50" r="3" fill="#005a85"><title>cluster_0 2025-10-01 39</title></circle>
+<circle cx="620.71" cy="119.00" r="3" fill="#005a85"><title>cluster_0 2025-11-01 34</title></circle>
+<circle cx="736.43" cy="145.00" r="3" fill="#005a85"><title>cluster_0 2025-12-01 30</title></circle>
+<circle cx="852.14" cy="138.50" r="3" fill="#005a85"><title>cluster_0 2026-01-01 31</title></circle>
+<polyline points="157.86,119.00 273.57,132.00 389.29,132.00 505.00,119.00 620.71,138.50 736.43,145.00 852.14,86.50" fill="none" stroke="#b64420" stroke-width="2.5"/>
+<circle cx="157.86" cy="119.00" r="3" fill="#b64420"><title>cluster_1 2025-07-01 34</title></circle>
+<circle cx="273.57" cy="132.00" r="3" fill="#b64420"><title>cluster_1 2025-08-01 32</title></circle>
+<circle cx="389.29" cy="132.00" r="3" fill="#b64420"><title>cluster_1 2025-09-01 32</title></circle>
+<circle cx="505.00" cy="119.00" r="3" fill="#b64420"><title>cluster_1 2025-10-01 34</title></circle>
+<circle cx="620.71" cy="138.50" r="3" fill="#b64420"><title>cluster_1 2025-11-01 31</title></circle>
+<circle cx="736.43" cy="145.00" r="3" fill="#b64420"><title>cluster_1 2025-12-01 30</title></circle>
+<circle cx="852.14" cy="86.50" r="3" fill="#b64420"><title>cluster_1 2026-01-01 39</title></circle>
+<polyline points="157.86,210.00 273.57,210.00 389.29,203.50 505.00,210.00 620.71,132.00 736.43,80.00 852.14,145.00" fill="none" stroke="#337044" stroke-width="2.5"/>
+<circle cx="157.86" cy="210.00" r="3" fill="#337044"><title>cluster_2 2025-07-01 20</title></circle>
+<circle cx="273.57" cy="210.00" r="3" fill="#337044"><title>cluster_2 2025-08-01 20</title></circle>
+<circle cx="389.29" cy="203.50" r="3" fill="#337044"><title>cluster_2 2025-09-01 21</title></circle>
+<circle cx="505.00" cy="210.00" r="3" fill="#337044"><title>cluster_2 2025-10-01 20</title></circle>
+<circle cx="620.71" cy="132.00" r="3" fill="#337044"><title>cluster_2 2025-11-01 32</title></circle>
+<circle cx="736.43" cy="80.00" r="3" fill="#337044"><title>cluster_2 2025-12-01 40</title></circle>
+<circle cx="852.14" cy="145.00" r="3" fill="#337044"><title>cluster_2 2026-01-01 30</title></circle>
+<polyline points="157.86,340.00 273.57,340.00 389.29,340.00 505.00,340.00 620.71,340.00 736.43,340.00 852.14,340.00" fill="none" stroke="#414650" stroke-width="2.5"/>
+<circle cx="157.86" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-07-01 0</title></circle>
+<circle cx="273.57" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-08-01 0</title></circle>
+<circle cx="389.29" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-09-01 0</title></circle>
+<circle cx="505.00" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-10-01 0</title></circle>
+<circle cx="620.71" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-11-01 0</title></circle>
+<circle cx="736.43" cy="340.00" r="3" fill="#414650"><title>unassigned 2025-12-01 0</title></circle>
+<circle cx="852.14" cy="340.00" r="3" fill="#414650"><title>unassigned 2026-01-01 0</title></circle>
+</svg>

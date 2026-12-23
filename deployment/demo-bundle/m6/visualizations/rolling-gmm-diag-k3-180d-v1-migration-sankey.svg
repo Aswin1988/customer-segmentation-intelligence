@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="530" viewBox="0 0 990 530" role="img" aria-labelledby="heading description" font-family="system-ui, sans-serif">
+<title id="heading">Segment migration</title>
+<desc id="description">2025-12-01 to 2026-01-01 UTC. Band widths represent customers.</desc>
+<rect width="990" height="530" fill="white"/>
+<text x="22" y="31" font-size="20" text-anchor="start" fill="#182733">Segment migration</text>
+<text x="22" y="53" font-size="13" text-anchor="start" fill="#182733">2025-12-01 to 2026-01-01 UTC. Band widths represent customers.</text>
+<path d="M 258 95.00 C 415 95.00 550 95.00 706 95.00 L 706 176.00 C 550 176.00 415 176.00 258 176.00 Z" fill="#005a85" fill-opacity=".44"><title>cluster_0 to cluster_0: 27</title></path>
+<path d="M 258 176.00 C 415 176.00 550 200.00 706 200.00 L 706 206.00 C 550 206.00 415 182.00 258 182.00 Z" fill="#005a85" fill-opacity=".44"><title>cluster_0 to cluster_1: 2</title></path>
+<path d="M 258 182.00 C 415 182.00 550 329.00 706 329.00 L 706 332.00 C 550 332.00 415 185.00 258 185.00 Z" fill="#005a85" fill-opacity=".44"><title>cluster_0 to cluster_2: 1</title></path>
+<path d="M 258 197.00 C 415 197.00 550 176.00 706 176.00 L 706 188.00 C 550 188.00 415 209.00 258 209.00 Z" fill="#b64420" fill-opacity=".44"><title>cluster_1 to cluster_0: 4</title></path>
+<path d="M 258 209.00 C 415 209.00 550 206.00 706 206.00 L 706 272.00 C 550 272.00 415 275.00 258 275.00 Z" fill="#b64420" fill-opacity=".44"><title>cluster_1 to cluster_1: 22</title></path>
+<path d="M 258 275.00 C 415 275.00 550 332.00 706 332.00 L 706 344.00 C 550 344.00 415 287.00 258 287.00 Z" fill="#b64420" fill-opacity=".44"><title>cluster_1 to cluster_2: 4</title></path>
+<path d="M 258 299.00 C 415 299.00 550 272.00 706 272.00 L 706 317.00 C 550 317.00 415 344.00 258 344.00 Z" fill="#337044" fill-opacity=".44"><title>cluster_2 to cluster_1: 15</title></path>
+<path d="M 258 344.00 C 415 344.00 550 344.00 706 344.00 L 706 419.00 C 550 419.00 415 419.00 258 419.00 Z" fill="#337044" fill-opacity=".44"><title>cluster_2 to cluster_2: 25</title></path>
+<rect x="248" y="95.00" width="10" height="90.00" fill="#005a85"/>
+<text x="241" y="144.00" font-size="11" text-anchor="end" fill="#182733">cluster_0 (30)</text>
+<rect x="248" y="197.00" width="10" height="90.00" fill="#b64420"/>
+<text x="241" y="246.00" font-size="11" text-anchor="end" fill="#182733">cluster_1 (30)</text>
+<rect x="248" y="299.00" width="10" height="120.00" fill="#337044"/>
+<text x="241" y="363.00" font-size="11" text-anchor="end" fill="#182733">cluster_2 (40)</text>
+<rect x="706" y="95.00" width="10" height="93.00" fill="#005a85"/>
+<text x="723" y="145.50" font-size="11" text-anchor="start" fill="#182733">cluster_0 (31)</text>
+<rect x="706" y="200.00" width="10" height="117.00" fill="#b64420"/>
+<text x="723" y="262.50" font-size="11" text-anchor="start" fill="#182733">cluster_1 (39)</text>
+<rect x="706" y="329.00" width="10" height="90.00" fill="#337044"/>
+<text x="723" y="378.00" font-size="11" text-anchor="start" fill="#182733">cluster_2 (30)</text>
+</svg>

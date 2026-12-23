@@ -176,7 +176,7 @@ Lock and formatting checks: `uv lock --check` passed (`Resolved 41 packages`) an
 ## Known limitations and environment notes
 
 - **Ubuntu WSL local run:** `CSI-M7-Ubuntu` initially responded with Ubuntu 24.04.5 LTS and `/usr/bin/python3.12` (no `pip`, `uv`, or `python3.13`), then encountered `Wsl/Service/E_UNEXPECTED` and `CreateInstance/0x80072746` on subsequent calls. Ubuntu validation therefore relies on GitHub Actions CI once pushed.
-- **Cross-user Windows directory ACLs:** Existing local directories created previously by `TemporaryDirectory(...).rename(...)` under `CodexSandboxUsers` (`reports/dashboard-demo`, `data/synthetic/m11-final-full`, etc.) deny read access to the interactive Windows user account (`ashwin_palo\aswin`). Fresh verification bundles were generated separately without modifying those ACLs.
+- **Cross-user Windows directory ACLs:** Existing local directories created previously by `TemporaryDirectory(...).rename(...)` under `CodexSandboxUsers` (`reports/dashboard-demo`, `data/synthetic/m11-final-full`, etc.) deny read access to the interactive Windows user account. Fresh verification bundles were generated separately without modifying those ACLs.
 - **No audience overlap export:** M5 bundles report per-opportunity eligible counts without customer-level membership lists, so cross-opportunity overlap cannot be quantified in the dashboard.
 - **Cumulative replay on small demos:** On the 100-customer demo, cumulative GMM replay classifies all 100 customers as `unassigned` (surfaced explicitly in Customer Migration rather than hidden).
 - **Non-causal scope:** All data is synthetic. Contact exposures, warnings, and experiment ROI scenarios are descriptive or assumption-driven hypotheses.
