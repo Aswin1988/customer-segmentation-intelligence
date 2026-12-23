@@ -30,30 +30,46 @@ class ManifestAndPathHardeningTests(unittest.TestCase):
             original = json.dumps({"schema_version": "1.0", "tables": {}}).encode("utf-8")
             path.write_bytes(original)
             stamp = signature(path)
+            real_read_bytes = Path.read_bytes
+            read_calls = 0
+
+            def counting_read_bytes(self_path):
+                nonlocal read_calls
+                if self_path == path:
+                    read_calls += 1
+                return real_read_bytes(self_path)
+
             manifest_file.clear()
-            parsed, digest = manifest_file(str(path), stamp)
+            with patch.object(Path, "read_bytes", counting_read_bytes):
+                parsed, digest = manifest_file(str(path), stamp)
+            self.assertEqual(read_calls, 1)
             self.assertEqual(parsed, {"schema_version": "1.0", "tables": {}})
             self.assertEqual(digest, hashlib.sha256(original).hexdigest())
 
             # Simulate file mutation occurring right after read_bytes() before signature recheck.
             manifest_file.clear()
-            changed_stamp = (stamp[0] + 1, stamp[1], stamp[2])
-            real_read_bytes = Path.read_bytes
+            read_calls = 0
 
             def mutating_read_bytes(self_path):
+                nonlocal read_calls
                 data = real_read_bytes(self_path)
                 if self_path == path:
+                    read_calls += 1
                     self_path.write_bytes(original + b" ")
                 return data
 
             with patch.object(Path, "read_bytes", mutating_read_bytes):
                 with self.assertRaisesRegex(ReportError, "changed while it was being read"):
                     manifest_file(str(path), stamp)
+            self.assertEqual(read_calls, 1)
 
-            # Verify no second file read/hash call occurs by checking signature mismatch cleanly.
+            # File is now 1 byte larger, so the original stamp is strictly stale on every OS.
             manifest_file.clear()
-            with self.assertRaisesRegex(ReportError, "changed while it was being read"):
-                manifest_file(str(path), changed_stamp)
+            read_calls = 0
+            with patch.object(Path, "read_bytes", counting_read_bytes):
+                with self.assertRaisesRegex(ReportError, "changed while it was being read"):
+                    manifest_file(str(path), stamp)
+            self.assertEqual(read_calls, 1)
 
     def test_verify_file_checks_digest_and_header_in_single_pass(self):
         with tempfile.TemporaryDirectory() as directory:
