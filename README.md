@@ -135,6 +135,28 @@ Authentic captures from the live Streamlit app against the bounded 100-customer 
 | --- | --- |
 | ![Experiment Planner](docs/assets/m7-experiment-planner.png) | ![Mobile Executive Overview](docs/assets/m7-mobile-overview.png) |
 
+
+## Live Interactive Demo
+
+Explore the Customer Segmentation Intelligence dashboard
+without installing Python or downloading any datasets.
+
+**[Launch the live application](https://customer-segmentation-intelligence-lab.streamlit.app/)**
+
+The interactive dashboard includes:
+
+- Executive customer intelligence overview
+- RFM and machine learning segmentation
+- Model stability and evaluation
+- Customer migration analysis
+- Marketing campaign opportunities
+- Experiment planning and scenario analysis
+- Individual customer exploration
+
+The hosted demo uses 100 synthetic customers.
+The full 20,000-customer benchmark is reproducible locally.
+
+
 ## Installation and execution
 
 Requires **Python 3.12 or 3.13** and [`uv`](https://docs.astral.sh/uv/).
