@@ -1,0 +1,224 @@
+{
+  "input_manifest": {
+    "configuration": {
+      "n_customers": 100,
+      "observation_end": "2026-01-01",
+      "observation_start": "2025-01-01",
+      "seed": 42
+    },
+    "schema_version": "2.0",
+    "seed": 42,
+    "tables": {
+      "campaigns.csv": {
+        "rows": 323,
+        "sha256": "2befae174c8ce69661c1b93b4d89f3230599f05ddeb0d4e2a83d3a61e9f13c92"
+      },
+      "customers.csv": {
+        "rows": 100,
+        "sha256": "612d03f5515f561da81f912f53ad017fa945d131874a0732e9cbd573003f3453"
+      },
+      "digital_events.csv": {
+        "rows": 5216,
+        "sha256": "6bf8bf210e1ccb5fadb4ef86e63ee162fe22ca3fd14200eb218235fec114ca8f"
+      },
+      "identity_links.csv": {
+        "rows": 68,
+        "sha256": "a8425711525e18eeb1bfbbafa2f09c7891b5759c87514514f9a3f9d120a92e8b"
+      },
+      "order_status_history.csv": {
+        "rows": 1107,
+        "sha256": "97f96f8938269af1e57ca0a9afb066469dcc5cb756a79f6b5e49f824fdf706fb"
+      },
+      "transactions.csv": {
+        "rows": 548,
+        "sha256": "1c36f532bd45fa3f58da222fede7093dbd54799fd66f6d6980b8c3c824322832"
+      }
+    }
+  },
+  "rules_version": "m2-rfm-v1",
+  "schema_version": "1.0",
+  "snapshots": {
+    "2025-02-01T00:00:00Z": {
+      "customers": 65,
+      "recognized_revenue_paise": 11141470,
+      "segment_populations": {
+        "Champions": 1,
+        "Loyal customers": 3,
+        "Non-purchasers": 49,
+        "Potential loyalists": 12
+      }
+    },
+    "2025-03-01T00:00:00Z": {
+      "customers": 71,
+      "recognized_revenue_paise": 18883060,
+      "segment_populations": {
+        "Champions": 1,
+        "Loyal customers": 9,
+        "New customers": 1,
+        "Non-purchasers": 47,
+        "Potential loyalists": 13
+      }
+    },
+    "2025-04-01T00:00:00Z": {
+      "customers": 74,
+      "recognized_revenue_paise": 31663850,
+      "segment_populations": {
+        "Champions": 5,
+        "Loyal customers": 14,
+        "New customers": 1,
+        "Non-purchasers": 40,
+        "Potential loyalists": 14
+      }
+    },
+    "2025-05-01T00:00:00Z": {
+      "customers": 76,
+      "recognized_revenue_paise": 41234820,
+      "segment_populations": {
+        "At-risk customers": 4,
+        "Champions": 4,
+        "Loyal customers": 18,
+        "Non-purchasers": 36,
+        "Potential loyalists": 14
+      }
+    },
+    "2025-06-01T00:00:00Z": {
+      "customers": 78,
+      "recognized_revenue_paise": 54895970,
+      "segment_populations": {
+        "At-risk customers": 8,
+        "Champions": 6,
+        "Loyal customers": 20,
+        "Non-purchasers": 32,
+        "Potential loyalists": 12
+      }
+    },
+    "2025-07-01T00:00:00Z": {
+      "customers": 80,
+      "recognized_revenue_paise": 68647995,
+      "segment_populations": {
+        "At-risk customers": 17,
+        "Champions": 6,
+        "Loyal customers": 19,
+        "New customers": 2,
+        "Non-purchasers": 26,
+        "Potential loyalists": 10
+      }
+    },
+    "2025-08-01T00:00:00Z": {
+      "customers": 82,
+      "recognized_revenue_paise": 85081010,
+      "segment_populations": {
+        "At-risk customers": 13,
+        "Champions": 5,
+        "Dormant customers": 3,
+        "Loyal customers": 27,
+        "Non-purchasers": 27,
+        "Potential loyalists": 7
+      }
+    },
+    "2025-09-01T00:00:00Z": {
+      "customers": 88,
+      "recognized_revenue_paise": 99553690,
+      "segment_populations": {
+        "At-risk customers": 10,
+        "Champions": 7,
+        "Dormant customers": 3,
+        "Loyal customers": 31,
+        "Non-purchasers": 32,
+        "Potential loyalists": 5
+      }
+    },
+    "2025-10-01T00:00:00Z": {
+      "customers": 93,
+      "recognized_revenue_paise": 113853145,
+      "segment_populations": {
+        "At-risk customers": 12,
+        "Champions": 6,
+        "Dormant customers": 7,
+        "Loyal customers": 29,
+        "Non-purchasers": 32,
+        "Potential loyalists": 7
+      }
+    },
+    "2025-11-01T00:00:00Z": {
+      "customers": 97,
+      "recognized_revenue_paise": 137845520,
+      "segment_populations": {
+        "At-risk customers": 13,
+        "Champions": 13,
+        "Dormant customers": 5,
+        "Loyal customers": 28,
+        "Non-purchasers": 29,
+        "Potential loyalists": 9
+      }
+    },
+    "2025-12-01T00:00:00Z": {
+      "customers": 100,
+      "recognized_revenue_paise": 173453180,
+      "segment_populations": {
+        "At-risk customers": 9,
+        "Champions": 13,
+        "Dormant customers": 6,
+        "Loyal customers": 38,
+        "New customers": 1,
+        "Non-purchasers": 24,
+        "Potential loyalists": 9
+      }
+    },
+    "2026-01-01T00:00:00Z": {
+      "customers": 100,
+      "recognized_revenue_paise": 200031065,
+      "segment_populations": {
+        "At-risk customers": 4,
+        "Champions": 8,
+        "Dormant customers": 10,
+        "Loyal customers": 48,
+        "Non-purchasers": 21,
+        "Potential loyalists": 9
+      }
+    }
+  },
+  "tables": {
+    "customer_features.csv": {
+      "bytes": 156583,
+      "rows": 1004,
+      "sha256": "6ffb48fba9d4f5ab3b90051d63bd43ef1a2e2f7215133479b519e71ff29ffcef"
+    },
+    "rfm_scores.csv": {
+      "bytes": 56108,
+      "rows": 1004,
+      "sha256": "1967a880b1eac3729183bd2414eeea57cadb0be63dde977d59dffd8324ea6a1c"
+    },
+    "rfm_segments.csv": {
+      "bytes": 47096,
+      "rows": 1004,
+      "sha256": "5ea6f8491c1be0e2cc9cc33462455a18597f9b416313f1fecdf8427d30b1472c"
+    },
+    "segment_summary.csv": {
+      "bytes": 7655,
+      "rows": 67,
+      "sha256": "f2d4edb1468f3e4fd72dcfcacb2a286580ee41dc0e94c5beb76847ddc8b086a1"
+    }
+  },
+  "thresholds": {
+    "fitted_at_utc": "2025-02-01T00:00:00Z",
+    "frequency": [
+      1.0,
+      1.0,
+      1.0,
+      2.0
+    ],
+    "monetary": [
+      337680.0,
+      519300.0,
+      651500.0,
+      814000.0
+    ],
+    "recency": [
+      5.506585648148148,
+      10.588831018518519,
+      18.057175925925925,
+      22.342407407407407
+    ]
+  }
+}

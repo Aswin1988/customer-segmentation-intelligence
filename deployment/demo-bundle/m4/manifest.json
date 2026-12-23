@@ -1,0 +1,525 @@
+{
+  "candidates": {
+    "exposure/gmm/k3": {
+      "parameters": {
+        "covariance_type": "diag",
+        "max_iter": 200,
+        "n_components": 3,
+        "n_init": 2,
+        "reg_covar": 0.0001
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2676764393306073,
+          0.3487783039058872,
+          0.3847898152932747,
+          8.267223392444215
+        ],
+        "medians": [
+          0.21978021978021978,
+          0.3227299016772701,
+          0.380020985958486,
+          4001.625
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.2974165950466533,
+          0.3728972026380176,
+          0.26262660897229606,
+          0.39224084375471285
+        ],
+        "upper_caps": [
+          2.0814577827236023,
+          2.7970336412054113,
+          1.0,
+          7814.119999999998
+        ]
+      }
+    },
+    "exposure/gmm/k5": {
+      "parameters": {
+        "covariance_type": "diag",
+        "max_iter": 200,
+        "n_components": 5,
+        "n_init": 2,
+        "reg_covar": 0.0001
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2676764393306073,
+          0.3487783039058872,
+          0.3847898152932747,
+          8.267223392444215
+        ],
+        "medians": [
+          0.21978021978021978,
+          0.3227299016772701,
+          0.380020985958486,
+          4001.625
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.2974165950466533,
+          0.3728972026380176,
+          0.26262660897229606,
+          0.39224084375471285
+        ],
+        "upper_caps": [
+          2.0814577827236023,
+          2.7970336412054113,
+          1.0,
+          7814.119999999998
+        ]
+      }
+    },
+    "exposure/kmeans/k3": {
+      "parameters": {
+        "n_clusters": 3,
+        "n_init": 10
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2676764393306073,
+          0.3487783039058872,
+          0.3847898152932747,
+          8.267223392444215
+        ],
+        "medians": [
+          0.21978021978021978,
+          0.3227299016772701,
+          0.380020985958486,
+          4001.625
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.2974165950466533,
+          0.3728972026380176,
+          0.26262660897229606,
+          0.39224084375471285
+        ],
+        "upper_caps": [
+          2.0814577827236023,
+          2.7970336412054113,
+          1.0,
+          7814.119999999998
+        ]
+      }
+    },
+    "exposure/kmeans/k4": {
+      "parameters": {
+        "n_clusters": 4,
+        "n_init": 10
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2676764393306073,
+          0.3487783039058872,
+          0.3847898152932747,
+          8.267223392444215
+        ],
+        "medians": [
+          0.21978021978021978,
+          0.3227299016772701,
+          0.380020985958486,
+          4001.625
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.2974165950466533,
+          0.3728972026380176,
+          0.26262660897229606,
+          0.39224084375471285
+        ],
+        "upper_caps": [
+          2.0814577827236023,
+          2.7970336412054113,
+          1.0,
+          7814.119999999998
+        ]
+      }
+    },
+    "exposure/kmeans/k5": {
+      "parameters": {
+        "n_clusters": 5,
+        "n_init": 10
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2676764393306073,
+          0.3487783039058872,
+          0.3847898152932747,
+          8.267223392444215
+        ],
+        "medians": [
+          0.21978021978021978,
+          0.3227299016772701,
+          0.380020985958486,
+          4001.625
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.2974165950466533,
+          0.3728972026380176,
+          0.26262660897229606,
+          0.39224084375471285
+        ],
+        "upper_caps": [
+          2.0814577827236023,
+          2.7970336412054113,
+          1.0,
+          7814.119999999998
+        ]
+      }
+    },
+    "exposure/kmeans/k6": {
+      "parameters": {
+        "n_clusters": 6,
+        "n_init": 10
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2676764393306073,
+          0.3487783039058872,
+          0.3847898152932747,
+          8.267223392444215
+        ],
+        "medians": [
+          0.21978021978021978,
+          0.3227299016772701,
+          0.380020985958486,
+          4001.625
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.2974165950466533,
+          0.3728972026380176,
+          0.26262660897229606,
+          0.39224084375471285
+        ],
+        "upper_caps": [
+          2.0814577827236023,
+          2.7970336412054113,
+          1.0,
+          7814.119999999998
+        ]
+      }
+    },
+    "exposure/kmeans/k7": {
+      "parameters": {
+        "n_clusters": 7,
+        "n_init": 10
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2676764393306073,
+          0.3487783039058872,
+          0.3847898152932747,
+          8.267223392444215
+        ],
+        "medians": [
+          0.21978021978021978,
+          0.3227299016772701,
+          0.380020985958486,
+          4001.625
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.2974165950466533,
+          0.3728972026380176,
+          0.26262660897229606,
+          0.39224084375471285
+        ],
+        "upper_caps": [
+          2.0814577827236023,
+          2.7970336412054113,
+          1.0,
+          7814.119999999998
+        ]
+      }
+    },
+    "exposure/minibatch/k3": {
+      "parameters": {
+        "batch_size": 1024,
+        "n_clusters": 3,
+        "n_init": 5
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2676764393306073,
+          0.3487783039058872,
+          0.3847898152932747,
+          8.267223392444215
+        ],
+        "medians": [
+          0.21978021978021978,
+          0.3227299016772701,
+          0.380020985958486,
+          4001.625
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.2974165950466533,
+          0.3728972026380176,
+          0.26262660897229606,
+          0.39224084375471285
+        ],
+        "upper_caps": [
+          2.0814577827236023,
+          2.7970336412054113,
+          1.0,
+          7814.119999999998
+        ]
+      }
+    },
+    "exposure/minibatch/k5": {
+      "parameters": {
+        "batch_size": 1024,
+        "n_clusters": 5,
+        "n_init": 5
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2676764393306073,
+          0.3487783039058872,
+          0.3847898152932747,
+          8.267223392444215
+        ],
+        "medians": [
+          0.21978021978021978,
+          0.3227299016772701,
+          0.380020985958486,
+          4001.625
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.2974165950466533,
+          0.3728972026380176,
+          0.26262660897229606,
+          0.39224084375471285
+        ],
+        "upper_caps": [
+          2.0814577827236023,
+          2.7970336412054113,
+          1.0,
+          7814.119999999998
+        ]
+      }
+    }
+  },
+  "configuration": {
+    "benchmark_limit": 60,
+    "bootstrap_repetitions": 3,
+    "drift_bins": 10,
+    "fit_limit": 100,
+    "min_cluster_share": 0.03,
+    "min_coverage_pct": 95,
+    "min_resample_ari": 0.75,
+    "reference_fraction": 0.2,
+    "reference_limit": 40,
+    "seed": 42,
+    "seed_repetitions": 3,
+    "silhouette_limit": 80,
+    "smoothing": 0.5,
+    "subsample_fraction": 0.8,
+    "subsample_repetitions": 3,
+    "threads": 1
+  },
+  "elapsed_seconds": 3.350516799953766,
+  "evaluation_cutoffs": [
+    "2025-11-01T00:00:00Z",
+    "2025-12-01T00:00:00Z",
+    "2026-01-01T00:00:00Z"
+  ],
+  "fit_split": {
+    "fit_customers": 74,
+    "population": 93,
+    "reference_customers": 19,
+    "unused_customers": 0
+  },
+  "input_features_sha256": "6ffb48fba9d4f5ab3b90051d63bd43ef1a2e2f7215133479b519e71ff29ffcef",
+  "input_manifest_sha256": "ef7df3f4b25e3bb91e4abaecba638a7078a5c697229f0d6724899afdf822aeac",
+  "numerical_libraries": [
+    {
+      "architecture": "Haswell",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.34.237.2"
+    },
+    {
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "user_api": "openmp",
+      "version": null
+    },
+    {
+      "architecture": "Haswell",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.31.dev"
+    }
+  ],
+  "observation_start": "2025-01-01T00:00:00Z",
+  "packages": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "schema_version": "m4-v1",
+  "tables": {
+    "bootstrap_metrics.csv": {
+      "bytes": 43034,
+      "sha256": "60165a866585bce53e315f5443cb555c574ca1c8eb0969de975e730476e6994c"
+    },
+    "cluster_alignment.csv": {
+      "bytes": 136705,
+      "sha256": "6206e6d453e6e2bf565e7db7084f1f87c60ccf3fdaf24065d28be4d321c0fbeb"
+    },
+    "drift_metrics.csv": {
+      "bytes": 179891,
+      "sha256": "9f3484178637beeba7e7e1041f97b02cca5696022bd4cc6e111f4957734b70bb"
+    },
+    "feature_ablation.csv": {
+      "bytes": 44943,
+      "sha256": "7d344235ef52a01c7dabbe2503285462193d0d41fbd6a2e69b3ea35996f65b8b"
+    },
+    "model_comparison.csv": {
+      "bytes": 21802,
+      "sha256": "7cc462bee442c789374a6f88a5d0e04514c858b4c434a9d282c1b02dfb7bd1e4"
+    },
+    "stability_metrics.csv": {
+      "bytes": 17486,
+      "sha256": "8e0d5c1a82fbd4997f1cf9b4b45cd0e65ea8edbd67b2b80b63f9376152372feb"
+    },
+    "temporal_metrics.csv": {
+      "bytes": 25686,
+      "sha256": "d534b83ae813c54ce7dc1315e3735fad52fa9b6f8a4d2e4cada45b53d0424b89"
+    }
+  },
+  "train_cutoff": "2025-10-01T00:00:00Z",
+  "transform": {
+    "correlation_limit": 0.9,
+    "log": true,
+    "min_exposure_days": 30.0,
+    "scale": true,
+    "upper_quantile": 0.99
+  }
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="530" viewBox="0 0 990 530" role="img" aria-labelledby="heading description" font-family="system-ui, sans-serif">
+<title id="heading">Segment migration</title>
+<desc id="description">2025-12-01 to 2026-01-01 UTC. Band widths represent customers.</desc>
+<rect width="990" height="530" fill="white"/>
+<text x="22" y="31" font-size="20" text-anchor="start" fill="#182733">Segment migration</text>
+<text x="22" y="53" font-size="13" text-anchor="start" fill="#182733">2025-12-01 to 2026-01-01 UTC. Band widths represent customers.</text>
+<path d="M 258 95.00 C 415 95.00 550 95.00 706 95.00 L 706 176.00 C 550 176.00 415 176.00 258 176.00 Z" fill="#005a85" fill-opacity=".44"><title>no_window_purchase to no_window_purchase: 27</title></path>
+<path d="M 258 176.00 C 415 176.00 550 302.00 706 302.00 L 706 308.00 C 550 308.00 415 182.00 258 182.00 Z" fill="#005a85" fill-opacity=".44"><title>no_window_purchase to other_repeat: 2</title></path>
+<path d="M 258 182.00 C 415 182.00 550 410.00 706 410.00 L 706 413.00 C 550 413.00 415 185.00 258 185.00 Z" fill="#005a85" fill-opacity=".44"><title>no_window_purchase to other_single_order: 1</title></path>
+<path d="M 258 197.00 C 415 197.00 550 176.00 706 176.00 L 706 188.00 C 550 188.00 415 209.00 258 209.00 Z" fill="#b64420" fill-opacity=".44"><title>lapsed_window_purchase to no_window_purchase: 4</title></path>
+<path d="M 258 209.00 C 415 209.00 550 200.00 706 200.00 L 706 209.00 C 550 209.00 415 218.00 258 218.00 Z" fill="#b64420" fill-opacity=".44"><title>lapsed_window_purchase to lapsed_window_purchase: 3</title></path>
+<path d="M 258 218.00 C 415 218.00 550 308.00 706 308.00 L 706 314.00 C 550 314.00 415 224.00 258 224.00 Z" fill="#b64420" fill-opacity=".44"><title>lapsed_window_purchase to other_repeat: 2</title></path>
+<path d="M 258 236.00 C 415 236.00 550 413.00 706 413.00 L 706 416.00 C 550 416.00 415 239.00 258 239.00 Z" fill="#337044" fill-opacity=".44"><title>recent_acquisition_single_order to other_single_order: 1</title></path>
+<path d="M 258 251.00 C 415 251.00 550 224.00 706 224.00 L 706 278.00 C 550 278.00 415 305.00 258 305.00 Z" fill="#783e85" fill-opacity=".44"><title>high_rfm_repeat to high_rfm_repeat: 18</title></path>
+<path d="M 258 305.00 C 415 305.00 550 314.00 706 314.00 L 706 329.00 C 550 329.00 415 320.00 258 320.00 Z" fill="#783e85" fill-opacity=".44"><title>high_rfm_repeat to other_repeat: 5</title></path>
+<path d="M 258 332.00 C 415 332.00 550 209.00 706 209.00 L 706 212.00 C 550 212.00 415 335.00 258 335.00 Z" fill="#946200" fill-opacity=".44"><title>other_repeat to lapsed_window_purchase: 1</title></path>
+<path d="M 258 335.00 C 415 335.00 550 278.00 706 278.00 L 706 290.00 C 550 290.00 415 347.00 258 347.00 Z" fill="#946200" fill-opacity=".44"><title>other_repeat to high_rfm_repeat: 4</title></path>
+<path d="M 258 347.00 C 415 347.00 550 329.00 706 329.00 L 706 380.00 C 550 380.00 415 398.00 258 398.00 Z" fill="#946200" fill-opacity=".44"><title>other_repeat to other_repeat: 17</title></path>
+<path d="M 258 398.00 C 415 398.00 550 416.00 706 416.00 L 706 422.00 C 550 422.00 415 404.00 258 404.00 Z" fill="#946200" fill-opacity=".44"><title>other_repeat to other_single_order: 2</title></path>
+<path d="M 258 416.00 C 415 416.00 550 380.00 706 380.00 L 706 398.00 C 550 398.00 415 434.00 258 434.00 Z" fill="#257573" fill-opacity=".44"><title>other_single_order to other_repeat: 6</title></path>
+<path d="M 258 434.00 C 415 434.00 550 422.00 706 422.00 L 706 443.00 C 550 443.00 415 455.00 258 455.00 Z" fill="#257573" fill-opacity=".44"><title>other_single_order to other_single_order: 7</title></path>
+<rect x="248" y="95.00" width="10" height="90.00" fill="#005a85"/>
+<text x="241" y="144.00" font-size="11" text-anchor="end" fill="#182733">no_window_purchase (30)</text>
+<rect x="248" y="197.00" width="10" height="27.00" fill="#b64420"/>
+<text x="241" y="214.50" font-size="11" text-anchor="end" fill="#182733">lapsed_window_purchase (9)</text>
+<rect x="248" y="236.00" width="10" height="3.00" fill="#337044"/>
+<text x="241" y="241.50" font-size="11" text-anchor="end" fill="#182733">recent_acquisition_single_order (1)</text>
+<rect x="248" y="251.00" width="10" height="69.00" fill="#783e85"/>
+<text x="241" y="289.50" font-size="11" text-anchor="end" fill="#182733">high_rfm_repeat (23)</text>
+<rect x="248" y="332.00" width="10" height="72.00" fill="#946200"/>
+<text x="241" y="372.00" font-size="11" text-anchor="end" fill="#182733">other_repeat (24)</text>
+<rect x="248" y="416.00" width="10" height="39.00" fill="#257573"/>
+<text x="241" y="439.50" font-size="11" text-anchor="end" fill="#182733">other_single_order (13)</text>
+<rect x="706" y="95.00" width="10" height="93.00" fill="#005a85"/>
+<text x="723" y="145.50" font-size="11" text-anchor="start" fill="#182733">no_window_purchase (31)</text>
+<rect x="706" y="200.00" width="10" height="12.00" fill="#b64420"/>
+<text x="723" y="210.00" font-size="11" text-anchor="start" fill="#182733">lapsed_window_purchase (4)</text>
+<rect x="706" y="224.00" width="10" height="66.00" fill="#783e85"/>
+<text x="723" y="261.00" font-size="11" text-anchor="start" fill="#182733">high_rfm_repeat (22)</text>
+<rect x="706" y="302.00" width="10" height="96.00" fill="#946200"/>
+<text x="723" y="354.00" font-size="11" text-anchor="start" fill="#182733">other_repeat (32)</text>
+<rect x="706" y="410.00" width="10" height="33.00" fill="#257573"/>
+<text x="723" y="430.50" font-size="11" text-anchor="start" fill="#182733">other_single_order (11)</text>
+</svg>

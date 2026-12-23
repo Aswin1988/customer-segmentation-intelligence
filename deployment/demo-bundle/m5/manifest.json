@@ -1,0 +1,128 @@
+{
+  "configuration": {
+    "experiment": {
+      "alpha": 0.05,
+      "baseline": 0.05,
+      "mde": 0.02,
+      "power": 0.8,
+      "seed": 42
+    },
+    "rules": {
+      "activation_tenure_days": 30,
+      "lapsed_days": 90,
+      "min_audience": 1,
+      "min_gap": 0.05,
+      "min_posterior": 0.6
+    },
+    "scenarios": {
+      "base": {
+        "baseline_response": 0.05,
+        "contact_cost_paise": 1000,
+        "contribution_margin": 0.3,
+        "incentive_cost_paise": 0,
+        "incremental_response": 0.02,
+        "order_value_paise": 400000
+      },
+      "high": {
+        "baseline_response": 0.05,
+        "contact_cost_paise": 1000,
+        "contribution_margin": 0.3,
+        "incentive_cost_paise": 0,
+        "incremental_response": 0.04,
+        "order_value_paise": 400000
+      },
+      "low": {
+        "baseline_response": 0.05,
+        "contact_cost_paise": 1000,
+        "contribution_margin": 0.3,
+        "incentive_cost_paise": 0,
+        "incremental_response": 0,
+        "order_value_paise": 400000
+      }
+    },
+    "screen": {
+      "min_cluster_share": 0.03,
+      "min_coverage_pct": 95,
+      "min_resample_ari": 0.75,
+      "min_valid_run_share": 1
+    }
+  },
+  "customers": 100,
+  "evaluation_cutoff": "2026-01-01T00:00:00Z",
+  "input_features_sha256": "6ffb48fba9d4f5ab3b90051d63bd43ef1a2e2f7215133479b519e71ff29ffcef",
+  "input_manifest_sha256": "ef7df3f4b25e3bb91e4abaecba638a7078a5c697229f0d6724899afdf822aeac",
+  "m4_configuration": {
+    "benchmark_limit": 60,
+    "bootstrap_repetitions": 3,
+    "drift_bins": 10,
+    "fit_limit": 100,
+    "min_cluster_share": 0.03,
+    "min_coverage_pct": 95,
+    "min_resample_ari": 0.75,
+    "reference_fraction": 0.2,
+    "reference_limit": 40,
+    "seed": 42,
+    "seed_repetitions": 3,
+    "silhouette_limit": 80,
+    "smoothing": 0.5,
+    "subsample_fraction": 0.8,
+    "subsample_repetitions": 3,
+    "threads": 1
+  },
+  "m4_manifest_sha256": "f3fb4a7eb7b9376ba93372b19157ed25f0a4c0f4fc97c0c9897c92f1f598fa54",
+  "m4_transform": {
+    "correlation_limit": 0.9,
+    "log": true,
+    "min_exposure_days": 30.0,
+    "scale": true,
+    "upper_quantile": 0.99
+  },
+  "models": [
+    "rfm",
+    "exposure/kmeans/k4",
+    "exposure/gmm/k3"
+  ],
+  "packages": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "recognized_revenue_paise": 200031065,
+  "schema_version": "m5-v1",
+  "tables": {
+    "experiment_plans.csv": {
+      "bytes": 8953,
+      "rows": 30,
+      "sha256": "9e710a0eb3dd29ad05256b385892285916004d522588716c258ae0f92007e549"
+    },
+    "marketing_segment_profiles.csv": {
+      "bytes": 283054,
+      "rows": 13,
+      "sha256": "8fe8065383eb704c0e3eba45dd2f99f85aab668b38c10329ad0fedc903fd7a45"
+    },
+    "model_business_comparison.csv": {
+      "bytes": 3275,
+      "rows": 3,
+      "sha256": "ca66389ae83f7788abbbe138f6882970d59dda2ddc335a946ad2fa7d314721fb"
+    },
+    "model_eligibility.json": {
+      "bytes": 4766,
+      "rows": 3,
+      "sha256": "1827d9c872405d5bba41f641d90b59919d5ee7fbd8806772433f824f0dde6888"
+    },
+    "opportunity_scenarios.csv": {
+      "bytes": 16144,
+      "rows": 90,
+      "sha256": "1ec7e334281e2fecc18dd663fd719ac831d1f7bced3ee3213f18c9fe003851e1"
+    },
+    "segment_opportunities.csv": {
+      "bytes": 21595,
+      "rows": 30,
+      "sha256": "afa7354406264c7622f344f077344c402d8d97498e83b8f56436db0a49566045"
+    }
+  },
+  "train_cutoff": "2025-10-01T00:00:00Z"
+}

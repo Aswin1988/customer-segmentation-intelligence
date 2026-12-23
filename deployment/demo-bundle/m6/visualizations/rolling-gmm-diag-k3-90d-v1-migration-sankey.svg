@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="530" viewBox="0 0 990 530" role="img" aria-labelledby="heading description" font-family="system-ui, sans-serif">
+<title id="heading">Segment migration</title>
+<desc id="description">2025-12-01 to 2026-01-01 UTC. Band widths represent customers.</desc>
+<rect width="990" height="530" fill="white"/>
+<text x="22" y="31" font-size="20" text-anchor="start" fill="#182733">Segment migration</text>
+<text x="22" y="53" font-size="13" text-anchor="start" fill="#182733">2025-12-01 to 2026-01-01 UTC. Band widths represent customers.</text>
+<path d="M 258 95.00 C 415 95.00 550 95.00 706 95.00 L 706 275.00 C 550 275.00 415 275.00 258 275.00 Z" fill="#b64420" fill-opacity=".44"><title>cluster_1 to cluster_1: 60</title></path>
+<path d="M 258 275.00 C 415 275.00 550 302.00 706 302.00 L 706 305.00 C 550 305.00 415 278.00 258 278.00 Z" fill="#b64420" fill-opacity=".44"><title>cluster_1 to cluster_2: 1</title></path>
+<path d="M 258 290.00 C 415 290.00 550 275.00 706 275.00 L 706 290.00 C 550 290.00 415 305.00 258 305.00 Z" fill="#337044" fill-opacity=".44"><title>cluster_2 to cluster_1: 5</title></path>
+<path d="M 258 305.00 C 415 305.00 550 305.00 706 305.00 L 706 407.00 C 550 407.00 415 407.00 258 407.00 Z" fill="#337044" fill-opacity=".44"><title>cluster_2 to cluster_2: 34</title></path>
+<rect x="248" y="95.00" width="10" height="183.00" fill="#b64420"/>
+<text x="241" y="190.50" font-size="11" text-anchor="end" fill="#182733">cluster_1 (61)</text>
+<rect x="248" y="290.00" width="10" height="117.00" fill="#337044"/>
+<text x="241" y="352.50" font-size="11" text-anchor="end" fill="#182733">cluster_2 (39)</text>
+<rect x="706" y="95.00" width="10" height="195.00" fill="#b64420"/>
+<text x="723" y="196.50" font-size="11" text-anchor="start" fill="#182733">cluster_1 (65)</text>
+<rect x="706" y="302.00" width="10" height="105.00" fill="#337044"/>
+<text x="723" y="358.50" font-size="11" text-anchor="start" fill="#182733">cluster_2 (35)</text>
+</svg>

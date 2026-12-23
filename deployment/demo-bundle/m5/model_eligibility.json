@@ -1,0 +1,176 @@
+{
+  "final_model_selection": "open",
+  "models": {
+    "exposure/gmm/k3": {
+      "failures": [
+        {
+          "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/silhouette",
+          "minimum": -1,
+          "reason": "undefined",
+          "value": null
+        },
+        {
+          "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/davies_bouldin",
+          "minimum": 0,
+          "reason": "undefined",
+          "value": null
+        },
+        {
+          "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/calinski_harabasz",
+          "minimum": 0,
+          "reason": "undefined",
+          "value": null
+        },
+        {
+          "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/min_cluster_share",
+          "minimum": 0.03,
+          "reason": "below minimum",
+          "value": 0.0
+        },
+        {
+          "check": "temporal/2025-12-01T00:00:00Z/newly_acquired/min_cluster_share",
+          "minimum": 0.03,
+          "reason": "below minimum",
+          "value": 0.0
+        },
+        {
+          "check": "temporal/2026-01-01T00:00:00Z/newly_acquired/min_cluster_share",
+          "minimum": 0.03,
+          "reason": "below minimum",
+          "value": 0.0
+        }
+      ],
+      "m4_status": "fitted",
+      "m4_threshold_failures": [
+        "min_temporal_cluster_share"
+      ],
+      "parameters": {
+        "covariance_type": "diag",
+        "max_iter": 200,
+        "n_components": 3,
+        "n_init": 2,
+        "reg_covar": 0.0001
+      },
+      "reference_silhouette": 0.171230465836669,
+      "replay_status": "fitted",
+      "status": "exploratory_benchmark",
+      "training_split": {
+        "fit_customers": 74,
+        "population": 93,
+        "reference_customers": 19,
+        "unused_customers": 0
+      },
+      "valid_runs": {
+        "bootstrap": {
+          "expected": 3,
+          "mean_valid_ari": 0.8541346786576004,
+          "valid": 3
+        },
+        "initialization": {
+          "expected": 2,
+          "valid": 2
+        },
+        "subsample": {
+          "expected": 3,
+          "mean_valid_ari": 1.0,
+          "valid": 3
+        }
+      },
+      "worst_temporal_silhouette": 0.18357652879720282
+    },
+    "exposure/kmeans/k4": {
+      "failures": [
+        {
+          "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/silhouette",
+          "minimum": -1,
+          "reason": "undefined",
+          "value": null
+        },
+        {
+          "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/davies_bouldin",
+          "minimum": 0,
+          "reason": "undefined",
+          "value": null
+        },
+        {
+          "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/calinski_harabasz",
+          "minimum": 0,
+          "reason": "undefined",
+          "value": null
+        },
+        {
+          "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/min_cluster_share",
+          "minimum": 0.03,
+          "reason": "below minimum",
+          "value": 0.0
+        }
+      ],
+      "m4_status": "fitted",
+      "m4_threshold_failures": [
+        "min_temporal_cluster_share"
+      ],
+      "parameters": {
+        "n_clusters": 4,
+        "n_init": 10
+      },
+      "reference_silhouette": 0.4127038813717937,
+      "replay_status": "fitted",
+      "status": "exploratory_benchmark",
+      "training_split": {
+        "fit_customers": 74,
+        "population": 93,
+        "reference_customers": 19,
+        "unused_customers": 0
+      },
+      "valid_runs": {
+        "bootstrap": {
+          "expected": 3,
+          "mean_valid_ari": 0.7875316025027522,
+          "valid": 3
+        },
+        "initialization": {
+          "expected": 2,
+          "valid": 2
+        },
+        "subsample": {
+          "expected": 3,
+          "mean_valid_ari": 0.7916304525322184,
+          "valid": 3
+        }
+      },
+      "worst_temporal_silhouette": 0.31020385251932764
+    },
+    "rfm": {
+      "coverage_pct": 100,
+      "failures": [],
+      "status": "rule_based_baseline",
+      "thresholds": {
+        "fitted_at_utc": "2025-02-01T00:00:00Z",
+        "frequency": [
+          1.0,
+          1.0,
+          1.0,
+          2.0
+        ],
+        "monetary": [
+          337680.0,
+          519300.0,
+          651500.0,
+          814000.0
+        ],
+        "recency": [
+          5.506585648148148,
+          10.588831018518519,
+          18.057175925925925,
+          22.342407407407407
+        ]
+      }
+    }
+  },
+  "screening": {
+    "min_cluster_share": 0.03,
+    "min_coverage_pct": 95,
+    "min_resample_ari": 0.75,
+    "min_valid_run_share": 1
+  }
+}

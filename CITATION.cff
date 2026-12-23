@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software in educational or analytical work, please cite it using the metadata below."
+title: "Customer Segmentation Intelligence"
+version: "1.0.0"
+date-released: "2026-12-23"
+repository-code: "https://github.com/Aswin1988/customer-segmentation-intelligence"
+url: "https://github.com/Aswin1988/customer-segmentation-intelligence"
+abstract: >-
+  Reproducible Python framework and read-only Streamlit dashboard for moving from
+  synthetic transactional and event-level customer data to point-in-time features,
+  RFM rules, evaluated clustering models, monthly migration bridges, marketing
+  hypotheses, and experiment power/economics planning.
+keywords:
+  - customer-segmentation
+  - rfm
+  - clustering
+  - gaussian-mixture-models
+  - marketing-analytics
+  - experiment-design
+  - streamlit
+  - synthetic-data
+authors:
+  - name: "Aswini Kumar Palo"
+    alias: "Aswin1988"
+license: MIT

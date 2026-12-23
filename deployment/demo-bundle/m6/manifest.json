@@ -1,0 +1,619 @@
+{
+  "calibration_cutoff": "2025-07-01T00:00:00Z",
+  "cumulative_inputs": {
+    "m2_features_sha256": "6ffb48fba9d4f5ab3b90051d63bd43ef1a2e2f7215133479b519e71ff29ffcef",
+    "m2_manifest_sha256": "ef7df3f4b25e3bb91e4abaecba638a7078a5c697229f0d6724899afdf822aeac",
+    "m4_manifest_sha256": "f3fb4a7eb7b9376ba93372b19157ed25f0a4c0f4fc97c0c9897c92f1f598fa54"
+  },
+  "cutoffs": [
+    "2025-02-01T00:00:00Z",
+    "2025-03-01T00:00:00Z",
+    "2025-04-01T00:00:00Z",
+    "2025-05-01T00:00:00Z",
+    "2025-06-01T00:00:00Z",
+    "2025-07-01T00:00:00Z",
+    "2025-08-01T00:00:00Z",
+    "2025-09-01T00:00:00Z",
+    "2025-10-01T00:00:00Z",
+    "2025-11-01T00:00:00Z",
+    "2025-12-01T00:00:00Z",
+    "2026-01-01T00:00:00Z"
+  ],
+  "input_manifest_sha256": "9109c13cb144d208af7584756abd33fe18590d22c3ec82a055f36b77ee10a10a",
+  "input_table_sha256": {
+    "campaigns.csv": "2befae174c8ce69661c1b93b4d89f3230599f05ddeb0d4e2a83d3a61e9f13c92",
+    "customers.csv": "612d03f5515f561da81f912f53ad017fa945d131874a0732e9cbd573003f3453",
+    "digital_events.csv": "6bf8bf210e1ccb5fadb4ef86e63ee162fe22ca3fd14200eb218235fec114ca8f",
+    "identity_links.csv": "a8425711525e18eeb1bfbbafa2f09c7891b5759c87514514f9a3f9d120a92e8b",
+    "order_status_history.csv": "97f96f8938269af1e57ca0a9afb066469dcc5cb756a79f6b5e49f824fdf706fb",
+    "transactions.csv": "1c36f532bd45fa3f58da222fede7093dbd54799fd66f6d6980b8c3c824322832"
+  },
+  "models": {
+    "cumulative-exposure-gmm-diag-k3-m4-v1@2025-10-01T00:00:00Z": {
+      "calibration_cutoff": "2025-10-01T00:00:00Z",
+      "m5_default_gate": {
+        "failures": [
+          {
+            "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/silhouette",
+            "minimum": -1,
+            "reason": "undefined",
+            "value": null
+          },
+          {
+            "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/davies_bouldin",
+            "minimum": 0,
+            "reason": "undefined",
+            "value": null
+          },
+          {
+            "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/calinski_harabasz",
+            "minimum": 0,
+            "reason": "undefined",
+            "value": null
+          },
+          {
+            "check": "temporal/2025-11-01T00:00:00Z/newly_acquired/min_cluster_share",
+            "minimum": 0.03,
+            "reason": "below minimum",
+            "value": 0.0
+          },
+          {
+            "check": "temporal/2025-12-01T00:00:00Z/newly_acquired/min_cluster_share",
+            "minimum": 0.03,
+            "reason": "below minimum",
+            "value": 0.0
+          },
+          {
+            "check": "temporal/2026-01-01T00:00:00Z/newly_acquired/min_cluster_share",
+            "minimum": 0.03,
+            "reason": "below minimum",
+            "value": 0.0
+          }
+        ],
+        "m4_status": "fitted",
+        "m4_threshold_failures": [
+          "min_temporal_cluster_share"
+        ],
+        "parameters": {
+          "covariance_type": "diag",
+          "max_iter": 200,
+          "n_components": 3,
+          "n_init": 2,
+          "reg_covar": 0.0001
+        },
+        "reference_silhouette": 0.171230465836669,
+        "replay_status": "fitted",
+        "status": "exploratory_benchmark",
+        "training_split": {
+          "fit_customers": 74,
+          "population": 93,
+          "reference_customers": 19,
+          "unused_customers": 0
+        },
+        "valid_runs": {
+          "bootstrap": {
+            "expected": 3,
+            "mean_valid_ari": 0.8541346786576004,
+            "valid": 3
+          },
+          "initialization": {
+            "expected": 2,
+            "valid": 2
+          },
+          "subsample": {
+            "expected": 3,
+            "mean_valid_ari": 1.0,
+            "valid": 3
+          }
+        },
+        "worst_temporal_silhouette": 0.18357652879720282
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2676764393306073,
+          0.3487783039058872,
+          0.3847898152932747,
+          8.267223392444215
+        ],
+        "medians": [
+          0.21978021978021978,
+          0.3227299016772701,
+          0.380020985958486,
+          4001.625
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.2974165950466533,
+          0.3728972026380176,
+          0.26262660897229606,
+          0.39224084375471285
+        ],
+        "upper_caps": [
+          2.0814577827236023,
+          2.7970336412054113,
+          1.0,
+          7814.119999999998
+        ]
+      },
+      "representation": "m4-cumulative-exposure",
+      "status": "exploratory_benchmark",
+      "training_settings": {
+        "benchmark_limit": 60,
+        "bootstrap_repetitions": 3,
+        "drift_bins": 10,
+        "fit_limit": 100,
+        "min_cluster_share": 0.03,
+        "min_coverage_pct": 95,
+        "min_resample_ari": 0.75,
+        "reference_fraction": 0.2,
+        "reference_limit": 40,
+        "seed": 42,
+        "seed_repetitions": 3,
+        "silhouette_limit": 80,
+        "smoothing": 0.5,
+        "subsample_fraction": 0.8,
+        "subsample_repetitions": 3,
+        "threads": 1
+      },
+      "transform": {
+        "correlation_limit": 0.9,
+        "log": true,
+        "min_exposure_days": 30.0,
+        "scale": true,
+        "upper_quantile": 0.99
+      }
+    },
+    "rolling-gmm-diag-k3-180d-v1@2025-07-01T00:00:00Z": {
+      "calibration_complete_customers": 61,
+      "calibration_cutoff": "2025-07-01T00:00:00Z",
+      "parameters": {
+        "covariance_type": "diag",
+        "max_iter": 200,
+        "n_components": 3,
+        "n_init": 2,
+        "reg_covar": 0.0001
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.26371964088015337,
+          0.3450922969042729,
+          0.4227516095495187,
+          8.202802052642284
+        ],
+        "medians": [
+          0.16666666666666666,
+          0.3333333333333333,
+          0.5988617541152264,
+          3907.4
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.3032586902899265,
+          0.36561189167874675,
+          0.24827213290720448,
+          0.4776841510323726
+        ],
+        "upper_caps": [
+          2.1999999999999993,
+          2.5666666666666664,
+          1.0,
+          7859.790000000001
+        ]
+      },
+      "representation": "rolling-exposure-v1",
+      "seed": 42,
+      "status": "fitted",
+      "transform": {
+        "correlation_limit": 0.9,
+        "log": true,
+        "min_exposure_days": 30.0,
+        "scale": true,
+        "upper_quantile": 0.99
+      },
+      "window_days": 180
+    },
+    "rolling-gmm-diag-k3-90d-v1@2025-07-01T00:00:00Z": {
+      "calibration_complete_customers": 74,
+      "calibration_cutoff": "2025-07-01T00:00:00Z",
+      "parameters": {
+        "covariance_type": "diag",
+        "max_iter": 200,
+        "n_components": 3,
+        "n_init": 2,
+        "reg_covar": 0.0001
+      },
+      "preprocessing": {
+        "dropped_features": {},
+        "input_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "means_after_transform": [
+          0.2567319573405087,
+          0.4126597711137755,
+          0.5061168681696099,
+          8.154930062534545
+        ],
+        "medians": [
+          0.0,
+          0.3333333333333333,
+          1.0,
+          3754.0
+        ],
+        "retained_features": [
+          "observed_frequency",
+          "resolved_sessions",
+          "observed_recency_days",
+          "observed_aov_paise"
+        ],
+        "std_after_transform": [
+          0.35737010933891455,
+          0.46328307420958115,
+          0.23781838952549422,
+          0.4731995428553031
+        ],
+        "upper_caps": [
+          2.756666666666665,
+          4.089999999999999,
+          1.0,
+          7663.32
+        ]
+      },
+      "representation": "rolling-exposure-v1",
+      "seed": 42,
+      "status": "fitted",
+      "transform": {
+        "correlation_limit": 0.9,
+        "log": true,
+        "min_exposure_days": 30.0,
+        "scale": true,
+        "upper_quantile": 0.99
+      },
+      "window_days": 90
+    },
+    "rolling-rfm-180d-v1@2025-07-01T00:00:00Z": {
+      "calibration_complete_customers": 61,
+      "calibration_cutoff": "2025-07-01T00:00:00Z",
+      "representation": "rolling-order-value-v1",
+      "status": "calibrated",
+      "thresholds": {
+        "fitted_at_utc": "2025-07-01T00:00:00Z",
+        "frequency": [
+          1.0,
+          1.0,
+          2.0,
+          5.0
+        ],
+        "monetary": [
+          313700.0,
+          649280.0,
+          1141180.0,
+          1955185.0
+        ],
+        "recency": [
+          14.86318287037037,
+          40.30733796296296,
+          75.68269675925926,
+          109.27299768518519
+        ]
+      },
+      "window_days": 180
+    },
+    "rolling-rfm-90d-v1@2025-07-01T00:00:00Z": {
+      "calibration_complete_customers": 74,
+      "calibration_cutoff": "2025-07-01T00:00:00Z",
+      "representation": "rolling-order-value-v1",
+      "status": "calibrated",
+      "thresholds": {
+        "fitted_at_utc": "2025-07-01T00:00:00Z",
+        "frequency": [
+          1.0,
+          1.0,
+          3.0,
+          3.0
+        ],
+        "monetary": [
+          324888.0,
+          568548.0,
+          1073432.0,
+          1524954.0
+        ],
+        "recency": [
+          9.832842592592593,
+          20.718516203703704,
+          27.390384259259257,
+          51.14487268518518
+        ]
+      },
+      "window_days": 90
+    }
+  },
+  "observation_end": "2026-01-01T00:00:00Z",
+  "observation_start": "2025-01-01T00:00:00Z",
+  "packages": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "rolling_calibration_status": "cutoff_available",
+  "rolling_threads": 1,
+  "schema_version": "m6-v1",
+  "seed": 42,
+  "snapshots": {
+    "2025-02-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 0,
+        "90": 0
+      },
+      "customers": 65,
+      "period_journal_net_paise": 11141470,
+      "recognized_revenue_paise": 11141470
+    },
+    "2025-03-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 0,
+        "90": 0
+      },
+      "customers": 71,
+      "period_journal_net_paise": 7741590,
+      "recognized_revenue_paise": 18883060
+    },
+    "2025-04-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 0,
+        "90": 61
+      },
+      "customers": 74,
+      "period_journal_net_paise": 12780790,
+      "recognized_revenue_paise": 31663850
+    },
+    "2025-05-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 0,
+        "90": 65
+      },
+      "customers": 76,
+      "period_journal_net_paise": 9570970,
+      "recognized_revenue_paise": 41234820
+    },
+    "2025-06-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 0,
+        "90": 71
+      },
+      "customers": 78,
+      "period_journal_net_paise": 13661150,
+      "recognized_revenue_paise": 54895970
+    },
+    "2025-07-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 61,
+        "90": 74
+      },
+      "customers": 80,
+      "period_journal_net_paise": 13752025,
+      "recognized_revenue_paise": 68647995
+    },
+    "2025-08-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 65,
+        "90": 76
+      },
+      "customers": 82,
+      "period_journal_net_paise": 16433015,
+      "recognized_revenue_paise": 85081010
+    },
+    "2025-09-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 71,
+        "90": 78
+      },
+      "customers": 88,
+      "period_journal_net_paise": 14472680,
+      "recognized_revenue_paise": 99553690
+    },
+    "2025-10-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 74,
+        "90": 80
+      },
+      "customers": 93,
+      "period_journal_net_paise": 14299455,
+      "recognized_revenue_paise": 113853145
+    },
+    "2025-11-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 76,
+        "90": 82
+      },
+      "customers": 97,
+      "period_journal_net_paise": 23992375,
+      "recognized_revenue_paise": 137845520
+    },
+    "2025-12-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 79,
+        "90": 88
+      },
+      "customers": 100,
+      "period_journal_net_paise": 35607660,
+      "recognized_revenue_paise": 173453180
+    },
+    "2026-01-01T00:00:00Z": {
+      "complete_windows": {
+        "180": 80,
+        "90": 93
+      },
+      "customers": 100,
+      "period_journal_net_paise": 26577885,
+      "recognized_revenue_paise": 200031065
+    }
+  },
+  "tables": {
+    "acquisition_cohort_migration.csv": {
+      "bytes": 238844,
+      "rows": 1807,
+      "sha256": "e7e4a9edc9420b08345b350254be62dd2c5cc63fda73e46e9eb0d32136560067"
+    },
+    "behavioral_warning_signals.csv": {
+      "bytes": 34092,
+      "rows": 288,
+      "sha256": "c17a219abc39c7b4f441963067d73782a0aae4537492373febf8d0f933341d3a"
+    },
+    "customer_segment_history.csv": {
+      "bytes": 352556,
+      "rows": 2950,
+      "sha256": "ecbe3719308c1fe183d8b2c04cdcd1e0930b8c85f1abe4bbecc66455a902b469"
+    },
+    "monthly_segment_profiles.csv": {
+      "bytes": 25695,
+      "rows": 170,
+      "sha256": "c514fd9161e2848f0e3764fd294b87c08a6386bc7bafe0a268f6df7488a90d64"
+    },
+    "revenue_migration.csv": {
+      "bytes": 45051,
+      "rows": 286,
+      "sha256": "066023669f58973ffbb0b943ce0bd28957d4fd23be9bd254cf679fa0abb24304"
+    },
+    "rolling_customer_features.csv": {
+      "bytes": 442847,
+      "rows": 2008,
+      "sha256": "776aa806f90a0cc12ab0b8ec991f1a06869aa7b31da13d2a2cbe2240f54428ba"
+    },
+    "rolling_model_evaluation.csv": {
+      "bytes": 7368,
+      "rows": 42,
+      "sha256": "62a30c1c6dc1403b119f142332be542296afcf1151aa56dc4802b200d7086e94"
+    },
+    "segment_transition_counts.csv": {
+      "bytes": 134592,
+      "rows": 1143,
+      "sha256": "5234e1142fc0d16e1d9adf604e886473cf72e08c9e767df506100f10e66860f7"
+    },
+    "segment_transition_probabilities.csv": {
+      "bytes": 146545,
+      "rows": 1143,
+      "sha256": "23fd6313185dff67f9fc1a9740106e548cde66e17388fbec8cc06e60e93f6261"
+    }
+  },
+  "visualizations": {
+    "visualizations/cumulative-exposure-gmm-diag-k3-m4-v1-migration-sankey.svg": {
+      "bytes": 1122,
+      "sha256": "94a3113e81ad739e1cc758a61a1f3a3c1c2860aa276d05ba1fc1d3fba4499a17"
+    },
+    "visualizations/cumulative-exposure-gmm-diag-k3-m4-v1-population-trend.svg": {
+      "bytes": 4264,
+      "sha256": "db780404e9616e83b2f7784ce03fa9be5e298cc92e6ba84c1d9b08904c1cc2c0"
+    },
+    "visualizations/cumulative-exposure-gmm-diag-k3-m4-v1-revenue-distribution.svg": {
+      "bytes": 4228,
+      "sha256": "d3cb6bf496e12fa4621cde7835731395e4e71b53c9da57abc2ae97f59baf546b"
+    },
+    "visualizations/cumulative-exposure-gmm-diag-k3-m4-v1-transition-heatmaps.svg": {
+      "bytes": 14645,
+      "sha256": "41a56629a8638bc0b84005273b3d28fd211a0409e8d97f191645166a7d0b8bbb"
+    },
+    "visualizations/rolling-gmm-diag-k3-180d-v1-migration-sankey.svg": {
+      "bytes": 3104,
+      "sha256": "0bae89f67359c07a760c2b97095e8f0e74feb0592439977a5cd451ca8d04f06b"
+    },
+    "visualizations/rolling-gmm-diag-k3-180d-v1-population-trend.svg": {
+      "bytes": 5933,
+      "sha256": "a61c51dabc00283bd240a9ffcdb6b6daea6424e06356dd8014aacae6790716a9"
+    },
+    "visualizations/rolling-gmm-diag-k3-180d-v1-revenue-distribution.svg": {
+      "bytes": 6105,
+      "sha256": "8ed3a323cc4f438e9d45277abee3520b8409bf81bfa28314594de2abbbecf4c2"
+    },
+    "visualizations/rolling-gmm-diag-k3-180d-v1-transition-heatmaps.svg": {
+      "bytes": 34570,
+      "sha256": "d2abe4746020b1952fa27039e751aa97b9ab9a69929b172cb7a15b635446f335"
+    },
+    "visualizations/rolling-gmm-diag-k3-90d-v1-migration-sankey.svg": {
+      "bytes": 2016,
+      "sha256": "b9801f8803fb751aa842cf6ad99a4f21d7260aecea2552c211fad28c978385b2"
+    },
+    "visualizations/rolling-gmm-diag-k3-90d-v1-population-trend.svg": {
+      "bytes": 5928,
+      "sha256": "3e7c11cee3d24da86f62871bac5ad319177dfc8e9dace1c8c5d13284c00c5453"
+    },
+    "visualizations/rolling-gmm-diag-k3-90d-v1-revenue-distribution.svg": {
+      "bytes": 6067,
+      "sha256": "c9fea8b40822384763a5fd30f3d652e70b32022faeab306fe1728622a09a6f2a"
+    },
+    "visualizations/rolling-gmm-diag-k3-90d-v1-transition-heatmaps.svg": {
+      "bytes": 32315,
+      "sha256": "6ec2f74e559039d42cdbb72a39b1039e894a603944a96fd444610a78f5e74eb9"
+    },
+    "visualizations/rolling-rfm-180d-v1-migration-sankey.svg": {
+      "bytes": 5585,
+      "sha256": "5293b176ac089eb6610665c66aa31f646683e8dfdbe7bc54b999703bd8a21a26"
+    },
+    "visualizations/rolling-rfm-180d-v1-population-trend.svg": {
+      "bytes": 9495,
+      "sha256": "29021cfcc762e1ba27bcb4c5b4e4d3a56984d5fb533c5b20135bcc86f0cc3906"
+    },
+    "visualizations/rolling-rfm-180d-v1-revenue-distribution.svg": {
+      "bytes": 9750,
+      "sha256": "0188d760fb0ad47ab734eae9f5b5df91f54f05482c137fc2b3e649e1bf212335"
+    },
+    "visualizations/rolling-rfm-180d-v1-transition-heatmaps.svg": {
+      "bytes": 87931,
+      "sha256": "5644dd4be96e9bc76afba11b2dc11c0454c9a5539f00d8fd3e70ea36aa189836"
+    },
+    "visualizations/rolling-rfm-90d-v1-migration-sankey.svg": {
+      "bytes": 5810,
+      "sha256": "9cdff69d26d9046d67d8e387fd0a22662e48950a4994fefebae0b9867733c068"
+    },
+    "visualizations/rolling-rfm-90d-v1-population-trend.svg": {
+      "bytes": 9490,
+      "sha256": "efab5f901b8a38b1cb8e5edad0863b0fec83fcb337b222866b89f2020f5745a0"
+    },
+    "visualizations/rolling-rfm-90d-v1-revenue-distribution.svg": {
+      "bytes": 9777,
+      "sha256": "a7e6af6192e9697da3173023f17abe07fbbe3d594fb3cc9e32c98d849cd03bec"
+    },
+    "visualizations/rolling-rfm-90d-v1-transition-heatmaps.svg": {
+      "bytes": 87942,
+      "sha256": "6d7eef69d7847a464ecb6436bc86e989a059b4cfab30322a4d1164927f1fe72b"
+    }
+  },
+  "warning_rules": {
+    "decline_fraction": 0.5,
+    "decline_prior_minimum": 2,
+    "dormancy_days": 90
+  },
+  "windows_days": [
+    90,
+    180
+  ]
+}
